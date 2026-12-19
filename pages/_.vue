@@ -35,7 +35,7 @@
             {{item.label}}
           </nuxt-link>
         </li>
-        <li v-for="(item, index) in nav.rooms.tree" :key="'room-'+index">
+        <li v-for="(item, index) in nav.rooms.tree" v-if="!item.hide" :key="'room-'+index">
           <nuxt-link :to="item.slug">
             {{item.label}}
           </nuxt-link>
@@ -70,7 +70,7 @@ export default {
     }
   },
   head(){
-    return this.thisMetas
+    return Object.assign({ htmlAttrs: { lang: this.currentLang || 'en' } }, this.thisMetas)
 
   },
   watch: {

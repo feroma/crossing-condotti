@@ -26,7 +26,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_01.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -38,7 +38,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_01.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -50,7 +50,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_01.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
                 },
@@ -62,20 +62,9 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_02.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
-                },
-                {
-                    "layout": "default",
-                    "body": {
-                        "class": "text-white text-center h3 text-serif",
-                        "html": "<p>Design led, refreshingly sophisticated and pleasantly whimsical.</p>"
-                    },
-                    "class": [
-                        "phrase bg-gray-5"
-                    ],
-                    "col": 2
                 },
                 {
                     "layout": "hero",
@@ -85,7 +74,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_02.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -97,8 +86,19 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_02.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
+                    "col": 3
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "ext-gray-5 text-center h3 text-serif",
+                        "html": "<p>Il lusso più raffinato? Un Concierge discreto, custode di consigli e attenzioni speciali.</p>"
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
                     "col": 3
                 },
                 {
@@ -109,7 +109,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_03.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -121,7 +121,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_03.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -133,9 +133,20 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_03.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-white text-center h3 text-serif",
+                        "html": "<p>Dove il design incontra la teatralità, il gong scandisce l’atmosfera.</p>"
+                    },
+                    "class": [
+                        "phrase bg-gray-5"
+                    ],
+                    "col": 1
                 },
                 {
                     "layout": "hero",
@@ -145,7 +156,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_04.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -157,7 +168,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_04.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -169,20 +180,9 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_04.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
-                },
-                {
-                    "layout": "default",
-                    "body": {
-                        "class": "text-gray-5 text-center h3 text-serif",
-                        "html": "<p>Grounded in history, driven in aspiration.</p>"
-                    },
-                    "class": [
-                        "phrase bg-gray-2"
-                    ],
-                    "col": 1
                 },
                 {
                     "layout": "hero",
@@ -192,7 +192,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_05.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -204,7 +204,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_05.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -216,7 +216,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_05.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
                 },
@@ -228,7 +228,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_06.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -240,7 +240,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_06.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -252,7 +252,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_06.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
                 },
@@ -264,7 +264,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_07.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -276,50 +276,15 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_07.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_07.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "default",
-                    "body": {
-                        "class": "text-white text-center h3 text-serif",
-                        "html": "<p>Fetching florals, fabulous fibres.</p> "
-                    },
-                    "class": [
-                        "phrase bg-gray-5"
-                    ],
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_08.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
                 },
                 {
                     "layout": "default",
                     "body": {
                         "class": "text-gray-5 text-center h3 text-serif",
-                        "html": "<p>Old world meets 21st century comforts. Like AC.</p> "
+                        "html": "<p>Il piacere di sentirsi a casa, anche davanti a una tazza di tè</p>"
                     },
                     "class": [
                         "phrase bg-gray-2"
@@ -333,8 +298,32 @@
                         "no-arrow"
                     ],
                     "image": {
+                        "filename": "gallery/gallery_c3_07.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_08.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
                         "filename": "gallery/gallery_c2_08.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -346,7 +335,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_08.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
                 },
@@ -358,7 +347,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_09.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -370,7 +359,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_09.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -382,9 +371,20 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_09.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-gray-5 text-center h3 text-serif",
+                        "html": "<p>Qui anche il sole sembra sentirsi a casa.</p>"
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 1
                 },
                 {
                     "layout": "hero",
@@ -394,7 +394,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_10.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -406,7 +406,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_10.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -418,7 +418,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c3_10.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
                 },
@@ -430,7 +430,7 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c1_11.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 1
                 },
@@ -442,7 +442,317 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_11.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_11.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_12.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_12.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_12.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_13.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_13.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_13.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_14.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_14.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_14.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_15.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-gray-5 text-center h3 text-serif",
+                        "html": "<p>Pensata per il riposo, creata per sognare.</p>"
+                    },
+                    "class": [
+                        "phrase bg-gray-2"
+                    ],
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_15.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_15.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_16.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_16.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_16.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_17.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_17.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_17.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_18.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_18.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c3_18.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 3
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c1_19.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
+                    },
+                    "col": 1
+                },
+                {
+                    "layout": "default",
+                    "body": {
+                        "class": "text-white text-center h3 text-serif",
+                        "html": "<p>Dove il relax diventa atmosfera.</p>"
+                    },
+                    "class": [
+                        "phrase bg-gray-5"
+                    ],
+                    "col": 2
+                },
+                {
+                    "layout": "hero",
+                    "class": [
+                        "gallery-photo",
+                        "no-arrow"
+                    ],
+                    "image": {
+                        "filename": "gallery/gallery_c2_19.jpg",
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 },
@@ -450,7 +760,7 @@
                     "layout": "default",
                     "body": {
                         "class": "text-white text-center h3 text-serif",
-                        "html": "<p>Modern day\r\nMilano is where Italian lifestyle\r\nis reimagined in the eyes\r\nof the next generation.</p> "
+                        "html": "<p>Ombre e luci, in continuo equilibrio.</p>"
                     },
                     "class": [
                         "phrase bg-gray-5"
@@ -464,307 +774,8 @@
                         "no-arrow"
                     ],
                     "image": {
-                        "filename": "gallery/gallery_c3_11.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_12.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_12.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_12.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_13.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_13.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_13.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_14.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_14.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_14.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_15.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_15.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_15.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_16.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_16.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_16.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_17.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_17.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_17.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_18.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_18.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "default",
-                    "body": {
-                        "class": "text-gray-5 text-center h3 text-serif",
-                        "html": "<p>Casting light in all its forms. Sunlight, lamp light, moonlight. </p> "
-                    },
-                    "class": [
-                        "phrase bg-gray-2"
-                    ],
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c3_18.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 3
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c1_19.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 1
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
-                        "filename": "gallery/gallery_c2_19.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
-                    },
-                    "col": 2
-                },
-                {
-                    "layout": "hero",
-                    "class": [
-                        "gallery-photo",
-                        "no-arrow"
-                    ],
-                    "image": {
                         "filename": "gallery/gallery_c3_19.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 3
                 },
@@ -776,11 +787,17 @@
                     ],
                     "image": {
                         "filename": "gallery/gallery_c2_20.jpg",
-                        "description": "Crossing Condotti Photo Gallery."
+                        "description": "Galleria fotografica del Crossing Condotti"
                     },
                     "col": 2
                 }
             ]
         }
-    ]
+    ],
+    "title": "Gallery | Crossing Condotti",
+    "meta": {
+        "description": "Scoprite il Crossing Condotti attraverso la gallery: camere, suite, dettagli di design e ambienti nel cuore di Roma, vicino a Piazza di Spagna.",
+        "og:title": "Gallery | Crossing Condotti",
+        "og:description": "Scoprite il Crossing Condotti attraverso la gallery: camere, suite, dettagli di design e ambienti nel cuore di Roma, vicino a Piazza di Spagna."
+    }
 }

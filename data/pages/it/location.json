@@ -14,15 +14,15 @@
                     "title": {
                         "tag": "h1",
                         "class": "text-white text-center mb-0",
-                        "content": "Siamo proprio nel cuore del centro di Milano."
+                        "content": "Circondati da Roma, nel centro della Città Eterna"
                     },
                     "body": {
                         "class": "text-white text-center",
                         "html": ""
                     },
                     "image": {
-                        "filename": "dove-siamo.jpg",
-                        "description": "",
+                        "filename": "location_hero.jpg",
+                        "description": "Crossing Condotti, tra Piazza di Spagna e Via dei Condotti",
                         "class": "patina-1"
                     },
                     "class": [
@@ -45,38 +45,32 @@
                     "title": {
                         "tag": "h2",
                         "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
-                        "content": "Tra Fashion e Patrimoni culturali."
+                        "content": "Lasciatevi conquistare dal glamour, dalla storia e da una generosa dose di Dolce Vita."
                     },
                     "body": {
                         "class": "text-center text-gray-5",
-                        "html": "<p>Il Crossing Manzoni è ospitato in uno storico palazzo, con tutti gli stores che potete desiderare da un lato e \r\ni migliori ristoranti, locali e botteghe che si trovano proprio in questa stessa area, denominata Quadrilatero della Moda. <br><br>\r\nI viaggiatori in cerca di storia, architettura e arte potranno raggiungere tutti i luoghi più iconici, \r\nfacendo una semplice passeggiata di pochi minuti. Per coloro che desiderano aggiornare il proprio guardaroba, non c'è posto migliore del Quadrilatero!</p>"
+                        "html": "<p>Crossing Condotti si trova proprio dietro l’angolo rispetto alla celebre via dello shopping di lusso da cui prende il nome, con Piazza di Spagna a pochi passi, tra i caratteristici sampietrini del centro storico di Roma.<br><br>\nUsciti dal portone ci si ritrova immersi in un quartiere in cui il lusso delle boutique si intreccia con gli atelier e gli studi d’arte di Via Margutta.<br><br>\nPer chi ama perdersi tra storia e bellezza, la Fontana di Trevi, il Pantheon e Piazza Navona sono tutti facilmente raggiungibili, senza bisogno di una mappa. Lasciate che sia la Città Eterna a farvi da guida per scoprire, passo dopo passo, le meraviglie dell’antica Roma.</p>"
                     }
                 }
             ]
         },
         {
-            "layout": "map",
+            "layout": "default",
             "tag": "section",
             "class": [
-                "photo-section bg-white d-none d-sm-block"
+                "googlemaps-section bg-white py-3"
             ],
-            "image": {
-                "filename": "mappa.jpg",
-                "description": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci."
-            }
-        },
-        {
-            "layout": "gallery1",
-            "tag": "section",
-            "class": [
-                "gallery-section bg-gray-6 d-sm-none pt-3 mb-3"
-            ],
-            "title": "On the map",
             "items": [
                 {
-                    "filename": "mappa.jpg",
-                    "description": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci.",
-                    "class": "gal-height"
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Aprite Google Maps",
+                        "href": "https://www.google.com/maps/place/Crossing+Condotti/@41.9057825,12.4787535,17z/data=!3m1!4b1!4m7!3m6!1s0x132f6055aaa744fb:0xaf180f3e13def956!5m1!1s2018-09-30!8m2!3d41.9057785!4d12.4809422",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
                 }
             ]
         },
@@ -86,7 +80,7 @@
             "title": {
                 "tag": "h2",
                 "class": "text-gray-5 text-center mb-2",
-                "content": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci:"
+                "content": "Roma è una città ben collegata: ecco come arrivare da noi."
             },
             "class": [
                 "where-section bg-white py-3 _py-lg-5"
@@ -99,7 +93,7 @@
                     "title": {
                         "tag": "h2",
                         "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
-                        "content": "Milano è una città molto ben collegata, ecco tutte le opzioni su come raggiungerci."
+                        "content": "Roma è una città ben collegata: ecco come arrivare da noi."
                     },
                     "body": {
                         "class": "text-center text-gray-5",
@@ -125,10 +119,11 @@
                                     },
                                     "body": {
                                         "class": "text-gray-5",
-                                        "html": "<p><strong>L’Aeroporto di Milano Malpensa </strong> dista circa 50 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>la tariffa è di 110,00 euro – tempo di percorrenza da 45 minuti a 1 ora.</li>\r\n<li><strong>Trasporto pubblico</strong><br>c'è un treno chiamato Malpensa Express che parte dall'aeroporto per la \r\nstazione centrale di Milano. Parte ogni 30 minuti dalle 5:43 alle 22:43. Il costo è di 13 euro a persona (tempo di viaggio 55 minuti). Dalla stazione centrale, prendete la linea metropolitana gialla per San Donato e \r\nscendete alla stazione Montenapoleone, che si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul><p><strong>L’Aeroporto di Milano Linate </strong>dista 8 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>il prezzo è di 30/40 euro – tempo di percorrenza da 20 a 30 minuti.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete la linea metropolitana blu per San Babila e scendete alla stazione San Babila, che si trova a 600 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul><p><strong>L’Aeroporto di Bergamo Orio al Serio</strong> \r\ndista 50 km dal centro città. Per raggiungere il Crossing Manzoni avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>la tariffa è di 122 euro – tempo di percorrenza da 50 a 70 minuti.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete l'autobus per la stazione centrale di Milano (costa circa 10 euro) \r\nquindi prendete la linea metropolitana gialla per San Donato e scendete alla stazione Montenapoleone, \r\nche si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul>"
+                                        "html": "<p>L'aeroporto di <strong>Roma Fiumicino Leonardo da Vinci</strong> dista 30 km dal centro città. Per raggiungere il Crossing Condotti potete scegliere tra queste diverse possibilità:</p>\n<ul>\n<li><strong>Auto con autista privato</strong><br>Se lo desiderate, saremo lieti di organizzare il vostro trasferimento, previa richiesta prima dell’arrivo.</li>\n<li><strong>Taxi</strong><br>La tariffa è di 55 euro, più 1 euro per ogni bagaglio.</li>\n<li><strong>Mezzi pubblici</strong><br>Il treno Leonardo Express collega l’aeroporto alla stazione di Roma Termini, con partenze ogni 30 minuti e un costo di 14 euro a persona.<br>\nDa Termini è possibile proseguire in taxi (con una tariffa indicativa tra i 12 e i 18 euro) oppure in metropolitana, prendendo la linea A in direzione Battistini fino a Spagna, la cui uscita si trova a soli 100 metri dal Crossing Condotti. Il biglietto della metropolitana costa 1,50 euro.</li>\n</ul>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Icona di un aereo"
                         },
                         {
                             "title": "In treno",
@@ -146,10 +141,11 @@
                                     },
                                     "body": {
                                         "class": "text-gray-5",
-                                        "html": "<p>Per raggiungere il Crossing Manzoni dalla Stazione Centrale di Milano, che dista 2,5 km, avete diverse opzioni:</p>\r\n<ul>\r\n<li><strong>Auto con autista privato </strong><br>inviateci la richiesta con qualche giorno di anticipo e prenoteremo questo servizio per voi. </li>\r\n<li><strong>Taxi</strong><br>il costo è compreso tra 15 e 20 euro.</li>\r\n<li><strong>Trasporto pubblico</strong><br>prendete la linea metropolitana gialla per San Donato e scendete alla stazione Montenapoleone, \r\nche si trova a 300 metri dal Crossing Manzoni. Il biglietto della metropolitana costa 2,20 euro.</li>\r\n</ul>"
+                                        "html": "<p>Come raggiungere il Crossing Condotti dalla stazione di Roma Termini, che dista 2,1 km:</p>\n<ul>\n<li><strong>Auto con autista privato</strong><br>Se lo desiderate, saremo lieti di organizzare il vostro trasferimento, previa richiesta prima dell’arrivo.</li>\n<li><strong>Taxi</strong><br>Il costo indicativo è compreso tra i 12 e i 18 euro.</li>\n<li><strong>Mezzi pubblici</strong><br>Metro: il biglietto costa 1,50 euro. Prendete la linea A, direzione Battistini, fino alla fermata Spagna, la cui uscita si trova a soli 100 metri dal Crossing Condotti.<br>\nAutobus: il biglietto costa 1,50 euro. Prendete la linea ATAC 492 fino alla fermata di Piazza San Silvestro, che dista circa 450 metri dal Crossing Condotti.</li>\n</ul>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Icona di un treno"
                         },
                         {
                             "title": "In auto",
@@ -167,34 +163,21 @@
                                     },
                                     "body": {
                                         "class": "text-gray-5",
-                                        "html": "<p>Il Crossing Manzoni si trova in una zona a traffico limitato (Area C, attiva dalle 7:30 alle 19:30 - il ticket costa 7,50 euro). È possibile raggiungere la nostra struttura in auto ma non è consentito parcheggiare in strada. Il parcheggio più vicino è il \r\n<strong>\"Parcheggio Piazza Meda Duomo\"</strong> situato in Piazza Meda, a 150 metri dal Crossing Manzoni. Il costo giornaliero è di 35 euro.</p>"
+                                        "html": "<p>Crossing Condotti si trova in una zona a traffico limitato (ZTL), con divieto di accesso dalle 6:30 alle 19:00. A chi arriva in auto, consigliamo di lasciare il veicolo al parcheggio di Villa Borghese (20 euro al giorno) o a quello di Ludovisi (18 euro al giorno).</p>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Icona di un’auto"
                         }
                     ]
                 }
             ]
-        },
-        {
-            "layout": "default",
-            "tag": "section",
-            "class": [
-                "googlemaps-section bg-white py-3"
-            ],
-            "items": [
-                {
-                    "layout": "default",
-                    "tag": "div",
-                    "column": "col-12",
-                    "cta": {
-                        "label": "GUARDATE LA GOOGLE MAP",
-                        "href": "https://www.google.com/maps/place/Via+Gerolamo+Morone,+6,+20121+Milano+MI/@45.4683436,9.1924316,17z/data=!3m1!4b1!4m6!3m5!1s0x4786c6b1ea692f47:0x56f70fe97b711acb!8m2!3d45.4683436!4d9.1924316!16s%2Fg%2F11c3q4klvl?entry=ttu",
-                        "class": "text-center",
-                        "target": "_blank"
-                    }
-                }
-            ]
         }
-    ]
+    ],
+    "title": "Dove Siamo a Roma | Crossing Condotti",
+    "meta": {
+        "description": "Soggiornate nel cuore di Roma, tra Piazza di Spagna e Via dei Condotti. Scoprite i luoghi più iconici della città partendo dal Crossing Condotti.",
+        "og:title": "Dove Siamo a Roma | Crossing Condotti",
+        "og:description": "Soggiornate nel cuore di Roma, tra Piazza di Spagna e Via dei Condotti. Scoprite i luoghi più iconici della città partendo dal Crossing Condotti."
+    }
 }

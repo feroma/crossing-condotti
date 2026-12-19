@@ -354,7 +354,8 @@
                                         }
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Eat & drink icon"
                         },
                         {
                             "title": "Shopping",
@@ -583,7 +584,8 @@
                                         }
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Shopping icon"
                         },
                         {
                             "title": "Art & Culture",
@@ -814,11 +816,18 @@
                                         }
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Art & culture icon"
                         }
                     ]
                 }
             ]
         }
-    ]
+    ],
+    "title": "Things to Do in Rome: Restaurants, Bars & Shopping | Crossing Condotti",
+    "meta": {
+        "description": "Our favourite addresses in Rome: restaurants, cocktail bars, boutiques, shops and places to discover. A guide curated by the Crossing Condotti team.",
+        "og:title": "Things to Do in Rome: Restaurants, Bars & Shopping | Crossing Condotti",
+        "og:description": "Our favourite addresses in Rome: restaurants, cocktail bars, boutiques, shops and places to discover. A guide curated by the Crossing Condotti team."
+    }
 }

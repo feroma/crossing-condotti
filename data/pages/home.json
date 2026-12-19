@@ -404,7 +404,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/The_Guardian.png",
-                    "description": "Go to press page",
+                    "description": "The Guardian – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -415,7 +415,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/ultratravel-Black_01.png",
-                    "description": "Go to press page",
+                    "description": "Ultratravel – The Telegraph – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -426,7 +426,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/departureslogo.png",
-                    "description": "Go to press page",
+                    "description": "Departures – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -437,7 +437,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/sophisticatedliving.png",
-                    "description": "Go to press page",
+                    "description": "Sophisticated Living – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -448,7 +448,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/thenytimes_travel.png",
-                    "description": "Go to press page",
+                    "description": "The New York Times – Travel – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -459,7 +459,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/T-L_MASTER_LOGO.png",
-                    "description": "Go to press page",
+                    "description": "Travel + Leisure – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -470,7 +470,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/The_Telegraph_logo.png",
-                    "description": "Go to press page",
+                    "description": "The Telegraph – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -481,7 +481,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/louisvuitton.png",
-                    "description": "Go to press page",
+                    "description": "Louis Vuitton City Guide – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -492,7 +492,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/ELLE.png",
-                    "description": "Go to press page",
+                    "description": "ELLE – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -503,7 +503,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/TBAF_RVB.png",
-                    "description": "Go to press page",
+                    "description": "read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -514,7 +514,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/national-geographic-traveler.png",
-                    "description": "Go to press page",
+                    "description": "National Geographic Traveler – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -525,7 +525,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
-                    "description": "Go to press page",
+                    "description": "Condé Nast Traveler – read the press",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -542,14 +542,14 @@
             }
         }
     ],
-    "title": "Crossing Condotti",
+    "title": "Crossing Condotti | Boutique Accommodation in Rome",
     "meta": {
         "image": "crossing_manzoni_relax_area.jpg",
         "image_width": 1200,
         "image_height": 627,
-        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome",
-        "og:title": "Crossing Condotti",
+        "description": "Stay at Crossing Condotti, a design-led boutique accommodation between the Spanish Steps and Via Condotti. Discover our rooms in the heart of Rome.",
+        "og:title": "Crossing Condotti | Boutique Accommodation in Rome",
         "og:image": "crossing_manzoni_relax_area.jpg",
-        "og:description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+        "og:description": "Stay at Crossing Condotti, a design-led boutique accommodation between the Spanish Steps and Via Condotti. Discover our rooms in the heart of Rome."
     }
 }

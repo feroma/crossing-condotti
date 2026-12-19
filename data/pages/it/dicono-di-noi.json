@@ -22,7 +22,7 @@
                     },
                     "image": {
                         "filename": "dicono-di-noi.jpg",
-                        "description": "",
+                        "description": "Cosa dicono di noi",
                         "class": "patina-1"
                     },
                     "class": [
@@ -43,28 +43,34 @@
                 "layout": "bordered-title",
                 "title": {
                     "tag": "h3",
-                    "content": "LA PAROLA AI NOSTRI STIMATI OSPITI",
-                    "class": "h4 text-uppercase text-brick-light mb-0"
+                    "content": "La parola ai nostri stimati ospiti",
+                    "class": "h4 text-uppercase text-brick mb-0"
                 },
                 "class": "mt-3 mb-2"
             },
             "items": [
                 {
                     "layout": "review",
-                    "author": "Pierluigi",
-                    "body": "Posizione fantastica. Struttura stupenda. Staff spettacolare",
+                    "author": "Federica",
+                    "body": "Crossing Condotti è una casa lontano da casa. Gérald e Francesco ci hanno accolto con grazia ed eleganza, facendoci sentire a casa. Lusso ricercato, materiali di qualità, cura dei dettagli, nulla di scontato …. tutto perfetto!",
                     "class": "py-3"
                 },
                 {
                     "layout": "review",
-                    "author": "Emanuela",
-                    "body": "Location perfetta, in pieno centro ma lontano dal frastuono. ……. Tanto gusto e raffinatezza, stanza comoda ed ampia ed ogni dettaglio estremamente curato. Personale molto disponibile (mi hanno risolto un piccolo inconveniente con un abito)",
+                    "author": "Valentina",
+                    "body": "Hotel con poche suite meravigliose (più belle che in foto) a due passi da piazza di Spagna. Oltre alla bellezza e alla posizione, tornerò sicuramente per la gentilezza del personale! Il sig. Andrea …. mi ha prenotato ristoranti, tour in van e mi ha aiutata ad organizzare al meglio questa mini vacanza! Grazie x tutto!!!",
                     "class": "py-3"
                 },
                 {
                     "layout": "review",
                     "author": "Marco",
-                    "body": "Ho trovato tutto perfetto, dal gusto per l'arredamento, alla gentilezza dello staff e alla \r\nposizione. Complimenti a tutti!",
+                    "body": "… Essendo la prima volta a Roma con i bambini, ci siamo regalati il soggiorno nell'appartamento in via della Vite, a pochissima distanza da via Condotti. Si tratta di una vera e propria suite, arredata con gusto ..... Organizzazione logistica impeccabile e gentilissimo il manager del Crossing, che ha risposto quasi in tempo reale alle email … raffinatezza e stile",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Alessia",
+                    "body": "Esperienza unica nel cuore di Roma. Un ringraziamento speciale a Gerald per la professionalità e la gentilezza senza eguali. Camera ampia, curata e molto pulita.",
                     "class": "py-3"
                 }
             ]
@@ -80,8 +86,8 @@
                     "layout": "bordered-title",
                     "title": {
                         "tag": "h3",
-                        "content": "COSA DICONO “GLI ESPERTI” DELLA CROSSING COLLECTION",
-                        "class": "h4 text-uppercase text-brick-light mb-0"
+                        "content": "Cosa dicono “gli esperti” della Crossing Collection",
+                        "class": "h4 text-uppercase text-brick mb-0"
                     },
                     "class": "mt-3 mb-2"
                 },
@@ -89,21 +95,48 @@
                     "layout": "ratings",
                     "items": [
                         {
+                            "title": "MrandMrsSmith",
+                            "body": "4.7 su 5",
+                            "image": {
+                                "id": "1",
+                                "filename": "tripadvisor-rating.svg",
+                                "description": "MrandMrsSmith 4.7 su 5"
+                            }
+                        },
+                        {
+                            "title": "Tablethotels",
+                            "body": "19.3 su 20",
+                            "image": {
+                                "id": "2",
+                                "filename": "rating-193.svg",
+                                "description": "Tablethotels 19.3 su 20"
+                            }
+                        },
+                        {
+                            "title": "Booking",
+                            "body": "9.5 Eccezionale",
+                            "image": {
+                                "id": "2",
+                                "filename": "rating-94.svg",
+                                "description": "Booking 9.5 Eccezionale"
+                            }
+                        },
+                        {
+                            "title": "Expedia",
+                            "body": "9.8 Eccezionale",
+                            "image": {
+                                "id": "2",
+                                "filename": "rating-98.svg",
+                                "description": "Expedia 9.8 Eccezionale"
+                            }
+                        },
+                        {
                             "title": "Tripadvisor",
                             "body": "Eccellente",
                             "image": {
                                 "id": "1",
                                 "filename": "tripadvisor-rating.svg",
-                                "description": "Tripadvisor Excellent 5 stars"
-                            }
-                        },
-                        {
-                            "title": "Booking",
-                            "body": "Eccezionale",
-                            "image": {
-                                "id": "2",
-                                "filename": "booking-rating.svg",
-                                "description": "Booking Exceptional 9.8"
+                                "description": "Tripadvisor Eccellente – 5 pallini su 5"
                             }
                         }
                     ]
@@ -114,15 +147,24 @@
             "layout": "flex-grid",
             "tag": "section",
             "class": [
-                "press-logo-inner-section",
+                "press-logo-section",
                 "py-3",
                 "pt-0"
             ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "Cosa dicono gli “esperti” della Crossing Collection",
+                    "class": "h4 text-uppercase text-brick mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
             "items": [
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/The_Guardian.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "The Guardian – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -133,7 +175,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/ultratravel-Black_01.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "Ultratravel – The Telegraph – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -144,7 +186,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/departureslogo.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "Departures – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -155,7 +197,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/sophisticatedliving.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "Sophisticated Living – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -166,7 +208,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/thenytimes_travel.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "The New York Times – Travel – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -177,7 +219,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/T-L_MASTER_LOGO.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "Travel + Leisure – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -188,7 +230,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/The_Telegraph_logo.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "The Telegraph – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -199,7 +241,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/louisvuitton.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "Louis Vuitton City Guide – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -210,7 +252,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/ELLE.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "ELLE – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -221,7 +263,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/TBAF_RVB.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -232,7 +274,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/national-geographic-traveler.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "National Geographic Traveler – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -243,7 +285,7 @@
                 {
                     "layout": "simple-image",
                     "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
-                    "description": "Vai alla pagina stampa",
+                    "description": "Condé Nast Traveler – leggete la rassegna stampa",
                     "class": "img-fluid",
                     "link_class": "press-logo",
                     "cta": {
@@ -259,5 +301,11 @@
                 "link": true
             }
         }
-    ]
+    ],
+    "title": "Dicono di Noi e Recensioni | Crossing Condotti",
+    "meta": {
+        "description": "Scoprite cosa dicono gli ospiti del Crossing Condotti. Leggete le recensioni e le esperienze di chi ha soggiornato da noi.",
+        "og:title": "Dicono di Noi e Recensioni | Crossing Condotti",
+        "og:description": "Scoprite cosa dicono gli ospiti del Crossing Condotti. Leggete le recensioni e le esperienze di chi ha soggiornato da noi."
+    }
 }

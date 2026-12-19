@@ -22,11 +22,11 @@
                     "title": {
                         "tag": "h1",
                         "class": "h1 text-center text-gray-5 mb-3 mb-md-4",
-                        "content": "Sojourn Spaces."
+                        "content": "Camere & Suite"
                     },
                     "body": {
                         "class": "text-center text-gray-5",
-                        "html": "<p>Crossing Manzoni è situato al primo e al secondo piano di un palazzo storico, con un totale di \r\nsei stanze distribuite su due livelli. Le due stanze al primo piano (Venezia e Bagutta) hanno la loro area living e, \r\nse prenotate insieme, formano una Family Suite (Scala) che include l'uso esclusivo dello spazio <em>living/kitchenette</em>.\r\n Al secondo piano, troverete il Concierge, la zona living principale con angolo bar/<em>kitchenette</em> nascosto in una boiserie \r\n e altre quattro stanze, di cui due comunicanti.</p>"
+                        "html": "<p>Crossing Condotti si sviluppa su tre livelli in un palazzo storico romano, offrendo una serie di camere raffinate, pensate per un soggiorno chic nel cuore della città. Al piano rialzato si trova la Junior Suite, mentre il primo piano ospita il Concierge e cinque Camere Superior, due delle quali comunicanti.<br><br>\nAl secondo piano, gli ospiti scopriranno una Matrimoniale Deluxe e la Master Room che, se prenotate insieme, diventano la Penthouse Suite, con uso esclusivo dell’intero livello superiore. Per chi desidera un soggiorno ancora più indipendente e riservato, a soli 400 metri dall’edificio principale, si trova il Crossing Corso Apartment: uno spazio elegante con una camera da letto, due bagni – di cui uno en-suite – una zona pranzo-living e una cucina completamente attrezzata, pensato per vivere Roma in un contesto privato.</p>"
                     }
                 }
             ]
@@ -42,12 +42,12 @@
                 {
                     "id": "rc95",
                     "tid": "rc41",
-                    "label": "Aree Comuni",
+                    "label": "Area Comune",
                     "lang": "it",
                     "desc": "",
                     "image": {
                         "filename": "category_chat.jpg",
-                        "description": "Aree Comuni"
+                        "description": "Area Comune"
                     },
                     "child": [
                         {
@@ -64,19 +64,17 @@
                             },
                             "type": "rooms"
                         }
-                    ],
-                    "layout": "room-category",
-                    "class": "py-3"
+                    ]
                 },
                 {
                     "id": "rc1",
                     "tid": "rc98",
-                    "label": "Double Superior",
+                    "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "fino a 2 adulti + 1 bebè",
+                    "desc": "Fino a 2 Adulti + 1 Bebè",
                     "image": {
                         "filename": "category_superior.jpg",
-                        "description": "Double Superior"
+                        "description": "Matrimoniale Superior"
                     },
                     "child": [
                         {
@@ -149,19 +147,17 @@
                             },
                             "type": "rooms"
                         }
-                    ],
-                    "layout": "room-category",
-                    "class": "py-3"
+                    ]
                 },
                 {
                     "id": "rc27",
                     "tid": "rc96",
-                    "label": "Double Deluxe",
+                    "label": "Matrimoniale Deluxe",
                     "lang": "it",
-                    "desc": "Fino a 2 adulti + 1 bambino",
+                    "desc": "Fino a 2 Adulti + 1 Bambino",
                     "image": {
                         "filename": "category_deluxe.jpg",
-                        "description": "Double Deluxe"
+                        "description": "Matrimoniale Deluxe"
                     },
                     "child": [
                         {
@@ -193,9 +189,7 @@
                             },
                             "type": "rooms"
                         }
-                    ],
-                    "layout": "room-category",
-                    "class": "py-3"
+                    ]
                 },
                 {
                     "id": "rc30",
@@ -222,9 +216,7 @@
                             },
                             "type": "rooms"
                         }
-                    ],
-                    "layout": "room-category",
-                    "class": "py-3"
+                    ]
                 },
                 {
                     "id": "rc36",
@@ -251,9 +243,7 @@
                             },
                             "type": "rooms"
                         }
-                    ],
-                    "layout": "room-category",
-                    "class": "py-3"
+                    ]
                 },
                 {
                     "id": "rc25",
@@ -280,19 +270,17 @@
                             },
                             "type": "rooms"
                         }
-                    ],
-                    "layout": "room-category",
-                    "class": "py-3"
+                    ]
                 },
                 {
                     "id": "rc138",
                     "tid": "rc139",
-                    "label": "Appartamento",
+                    "label": "Apartment",
                     "lang": "it",
                     "desc": "Fino a 6 Adulti",
                     "image": {
                         "filename": "category_apartment.jpg",
-                        "description": "Appartamento"
+                        "description": "Apartment"
                     },
                     "child": [
                         {
@@ -309,11 +297,15 @@
                             },
                             "type": "rooms"
                         }
-                    ],
-                    "layout": "room-category",
-                    "class": "py-3"
+                    ]
                 }
             ]
         }
-    ]
+    ],
+    "title": "Camere e Suite a Roma Centro | Crossing Condotti",
+    "meta": {
+        "description": "Scoprite le camere e suite del Crossing Condotti, all’interno di un palazzo storico vicino a Piazza di Spagna. Ambienti ricercati, design e comfort nel cuore di Roma.",
+        "og:title": "Camere e Suite a Roma Centro | Crossing Condotti",
+        "og:description": "Scoprite le camere e suite del Crossing Condotti, all’interno di un palazzo storico vicino a Piazza di Spagna. Ambienti ricercati, design e comfort nel cuore di Roma."
+    }
 }

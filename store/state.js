@@ -10,8 +10,7 @@ export default () => ({
     gridDebug: false,
 
     currentLang: 'en',
-    //languages: ['en', 'it'],
-    languages: ['en'],
+    languages: ['en', 'it'],
     currentSlug: '/'
   },
   mediaModal: {

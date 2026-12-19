@@ -1,0 +1,267 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section mb-lg-gutter"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Sistina"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Matrimoniale Deluxe</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "sistina_01.jpg",
+                        "description": "Sistina | Matrimoniale Deluxe",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Un raffinato dialogo tra storia e design."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Ampia e luminosa, la camera dispone di un’esclusiva kitchenette pensata per concedersi, in qualsiasi momento del giorno o della notte, un tè, un caffè o una selezione di dolci artigianali. Gli arredi di design si intrecciano armoniosamente con pezzi appartenenti alla collezione dei proprietari, dando vita a un ambiente ricco di personalità e memoria. Uno specchio anni Cinquanta riflette con ironia il ritratto sopra la testata del letto. Le lampade da lettura sembrano conversare con una coppia di mori siciliani, in un gioco di dettagli e richiami dal fascino autenticamente italiano.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block _py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "sistina_02.jpg",
+                    "description": "Sistina | Matrimoniale Deluxe",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "sistina_03.jpg",
+                    "description": "Sistina | Matrimoniale Deluxe",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "sistina_04.jpg",
+                    "description": "Sistina | Matrimoniale Deluxe",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>2 Adulti + 1 Bambino</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>25mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Bar-Kitchenette, Doccia Wellness con luci LED per la cromoterapia</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "sistina_05.jpg",
+                    "description": "Sistina | Matrimoniale Deluxe"
+                },
+                {
+                    "filename": "sistina_06.jpg",
+                    "description": "Sistina | Matrimoniale Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white pt-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "sistina_07.jpg",
+                    "description": "Sistina | Matrimoniale Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Sistina Double Deluxe - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 61,
+                    "description": "Chiffonier in piuma di mogano<br />Sicilia<br />(1800)",
+                    "filename": "ART_ELEMENTS_28.svg"
+                },
+                {
+                    "id": 16,
+                    "description": "M. De Lucchi &amp; G. Fassina<br />Lampada da parete Tolomeo<br />(1986)",
+                    "filename": "ART_ELEMENTS_56.svg"
+                },
+                {
+                    "id": 59,
+                    "description": "Boqa<br />Poltrona Acapulco<br />(Anni ’50)",
+                    "filename": "ART_ELEMENTS_23.svg"
+                },
+                {
+                    "id": 60,
+                    "description": "Greta Grossman<br />Lampada da terra Gräshoppa<br />(1947)",
+                    "filename": "ART_ELEMENTS_24.svg"
+                },
+                {
+                    "id": 81,
+                    "description": "Omar Carraglia<br />Lampada Mira<br />(2012)",
+                    "filename": "ART_ELEMENTS_82.svg"
+                },
+                {
+                    "id": 82,
+                    "description": "Jacques Adnet<br />Specchio<br />(1950)",
+                    "filename": "ART_ELEMENTS_84.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Il design non colpisce soltanto lo sguardo, ma risuona nell’anima.</em>"
+            },
+            "image": {
+                "filename": "sistina_08.jpg",
+                "description": "Il design non colpisce soltanto lo sguardo, ma risuona nell’anima.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm)",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 40” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile",
+                "Accesso gratuito a internet Wi-Fi",
+                "Docking station Sonoro per iPod/iPhone con sistema audio Bluetooth e ricarica universale",
+                "Riscaldamento e aria condizionata con regolazione autonoma"
+            ],
+            "items2": [
+                "Angolo bar con bevande analcoliche gratuite",
+                "Macchina da caffè Nespresso con funzione cappuccino",
+                "Bollitore con selezione di tè e biscottini",
+                "Doccia con cromoterapia firmata Antonio Lupi",
+                "Linea cortesia L’Occitane",
+                "Ciabatte",
+                "Accappatoi",
+                "Asciugacapelli",
+                "Scaldasalviette"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Sistina Matrimoniale Deluxe a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_sistina_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Matrimoniale Deluxe “Sistina” del Crossing Condotti, nel cuore di Roma. Con kitchenette e doccia con cromoterapia.",
+        "og:title": "Sistina Matrimoniale Deluxe a Roma | Crossing Condotti",
+        "og:image": "crossing_sistina_condotti.jpg",
+        "og:description": "Scoprite la camera Matrimoniale Deluxe “Sistina” del Crossing Condotti, nel cuore di Roma. Con kitchenette e doccia con cromoterapia."
+    }
+}

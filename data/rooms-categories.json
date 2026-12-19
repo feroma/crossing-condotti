@@ -41,7 +41,7 @@
         {
             "id": "rc95",
             "tid": "rc41",
-            "label": "Aree Comuni",
+            "label": "Area Comune",
             "lang": "it",
             "desc": "",
             "image": "category_chat.jpg",
@@ -89,9 +89,9 @@
         {
             "id": "rc1",
             "tid": "rc98",
-            "label": "Double Superior",
+            "label": "Matrimoniale Superior",
             "lang": "it",
-            "desc": "fino a 2 adulti + 1 bebè",
+            "desc": "Fino a 2 Adulti + 1 Bebè",
             "image": "category_superior.jpg",
             "child": [
                 {
@@ -249,9 +249,9 @@
         {
             "id": "rc27",
             "tid": "rc96",
-            "label": "Double Deluxe",
+            "label": "Matrimoniale Deluxe",
             "lang": "it",
-            "desc": "Fino a 2 adulti + 1 bambino",
+            "desc": "Fino a 2 Adulti + 1 Bambino",
             "image": "category_deluxe.jpg",
             "child": [
                 {
@@ -471,7 +471,7 @@
         {
             "id": "rc138",
             "tid": "rc139",
-            "label": "Appartamento",
+            "label": "Apartment",
             "lang": "it",
             "desc": "Fino a 6 Adulti",
             "image": "category_apartment.jpg",

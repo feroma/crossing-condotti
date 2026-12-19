@@ -310,5 +310,11 @@
                 "link": true
             }
         }
-    ]
+    ],
+    "title": "Guest Reviews | Crossing Condotti",
+    "meta": {
+        "description": "Find out what guests say about Crossing Condotti. Read the reviews and experiences of those who have stayed with us.",
+        "og:title": "Guest Reviews | Crossing Condotti",
+        "og:description": "Find out what guests say about Crossing Condotti. Read the reviews and experiences of those who have stayed with us."
+    }
 }

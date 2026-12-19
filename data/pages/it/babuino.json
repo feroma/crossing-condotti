@@ -17,15 +17,15 @@
                     "title": {
                         "tag": "h1",
                         "class": "text-white text-center mb-2",
-                        "content": "Montenapoleone"
+                        "content": "Babuino"
                     },
                     "body": {
                         "class": "h5 text-center text-white text-uppercase",
-                        "html": "<p>MATRIMONIALE / TWIN DELUXE</p>"
+                        "html": "<p>Matrimoniale/Twin Superior</p>"
                     },
                     "image": {
-                        "filename": "4b-Montenapoleone-Double-Twin-Deluxe--4_Crossing_Manzoni_0408.jpg",
-                        "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
+                        "filename": "babuino_01.jpg",
+                        "description": "Babuino | Matrimoniale/Twin Superior",
                         "class": "patina-1"
                     },
                     "book_row": true
@@ -46,36 +46,30 @@
                     "title": {
                         "tag": "h2",
                         "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
-                        "content": "Nei colori della tempesta."
+                        "content": "Roma, sto arrivando!"
                     },
                     "body": {
                         "class": "text-center text-gray-5",
-                        "html": "<p>Questa stanza è uno spazio reso elegante dalle tonalità scure dell’inchiostro e dagli affascinanti motivi geometrici. Le opere d’arte sono sculture che si sono servite della natura per plasmare l’uomo. \r\n Il cabinet e i comodini realizzati in legno su disegno contribuiscono a creare una calda atmosfera.</p>"
+                        "html": "<p>Un elegante scrittoio d’epoca vi accoglie nella vostra camera, dove una serie di stampe antiche decora le pareti. Abbandonatevi alla morbidezza dei cuscini e alla freschezza delle lenzuola, mentre sorseggiate un caffè… la vostra vacanza ha inizio.</p>"
                     }
                 }
             ]
         },
         {
-            "layout": "grid1",
+            "layout": "grid5",
             "tag": "section",
             "class": [
-                "photo-section bg-white _d-none _d-sm-block"
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
             ],
             "items": [
                 {
-                    "filename": "montenapoleone_03.jpg",
-                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
-                    "class": "full-height"
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Lasciatevi avvolgere dalla bellezza.</span>",
+                    "class": "sentence-wrapper bordered-bottom bordered-top"
                 },
                 {
-                    "filename": "montenapoleone_02.jpg",
-                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
-                    "class": "pb-gutter half-height"
-                },
-                {
-                    "filename": "montenapoleone_01.jpg",
-                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE.",
-                    "class": "pt-gutter half-height"
+                    "filename": "babuino_02.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "_full-height"
                 }
             ]
         },
@@ -88,36 +82,39 @@
             "items": [
                 {
                     "title": "Ospiti",
-                    "html": "<p>3 Adulti</p>"
+                    "html": "<p>2 Adulti + 1 Baby</p>"
                 },
                 {
                     "title": "Dimensioni",
-                    "html": "<p>22 mq</p>"
+                    "html": "<p>19mq</p>"
                 },
                 {
                     "title": "Always Free",
                     "html": "<p>Bevande, Snacks, Wi-Fi</p>"
-                },
-                {
-                    "title": "Plus",
-                    "html": "<p>Doccia Wellness e <em>Hammam</em> completo di luci LED per la cromoterapia</p>"
                 }
             ]
         },
         {
-            "layout": "grid2",
+            "layout": "grid1",
             "tag": "section",
             "class": [
-                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+                "photo-section bg-white _py-sm-gutter _d-none _d-sm-block"
             ],
             "items": [
                 {
-                    "filename": "montenapoleone_07.jpg",
-                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                    "filename": "babuino_03.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "full-height"
                 },
                 {
-                    "filename": "montenapoleone_08.jpg",
-                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                    "filename": "babuino_04.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "babuino_05.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "pb-gutter half-height"
                 }
             ]
         },
@@ -129,15 +126,16 @@
             ],
             "items": [
                 {
-                    "filename": "montenapoleone_06.jpg",
-                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                    "filename": "babuino_06.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior"
                 },
                 {
-                    "filename": "montenapoleone_05.jpg",
-                    "description": "Montenapoleone. MATRIMONIALE / TWIN DELUXE."
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">La camera è arredata con una selezione di iconiche lampade di design. Dalla Tolomeo alla Tizio, entrambe di Artemide, fino alla Parentesi di Flos. Nel cuore di Roma, il design si racconta qui attraverso alcuni dei suoi pezzi più rappresentativi.</span>",
+                    "class": "sentence-wrapper bordered-bottom"
                 },
                 {
-                    "html": "Il bagno è un piacere per i sensi, con un termosifone dal design altamente scultoreo a forma di pianeta e una doccia hammam con cromoterapia."
+                    "filename": "babuino_07.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior"
                 }
             ]
         },
@@ -154,7 +152,7 @@
                     "column": "col-12",
                     "cta": {
                         "label": "Planimetria",
-                        "href": "/planimetrie/Montenapoleone Deluxe Room - Floor Plan.jpg",
+                        "href": "/planimetrie/Babuino Superior Room - Floor Plan.jpg",
                         "class": "text-center",
                         "target": "_blank"
                     }
@@ -173,29 +171,29 @@
             "p_class": "text-sm-center mb-0",
             "items": [
                 {
-                    "id": "1",
-                    "filename": "furniture_05.svg",
-                    "description": "Bernard Schottlander<br>Lampada da parete Mantis BS5<br>(1951)"
+                    "id": 17,
+                    "description": "Scrittoio in piuma di mogano<br />Sicilia<br />(1800)",
+                    "filename": "ART_ELEMENTS_58.svg"
                 },
                 {
-                    "id": "2",
-                    "filename": "furniture_04.svg",
-                    "description": "Wunderkammern Art Gallery<br>Lampada da parete <br>(1970s)"
+                    "id": 15,
+                    "description": "A. Castiglioni/P. Manzù<br />Lampada a sospensione Parentesi<br />(1971)",
+                    "filename": "ART_ELEMENTS_40.svg"
                 },
                 {
-                    "id": "3",
-                    "filename": "furniture_03.svg",
-                    "description": "Divano in legno<br>realizzato su disegno"
+                    "id": 14,
+                    "description": "Richard Sapper<br />Lampada da tavolo Tizio<br />(1972)",
+                    "filename": "ART_ELEMENTS_53.svg"
                 },
                 {
-                    "id": "4",
-                    "filename": "furniture_02.svg",
-                    "description": "James Bassant<br>Lampada da parete Zeppo<br>(2018)"
+                    "id": 16,
+                    "description": "M. De Lucchi &amp; G. Fassina<br />Lampada da parete Tolomeo<br />(1986)",
+                    "filename": "ART_ELEMENTS_56.svg"
                 },
                 {
-                    "id": "5",
-                    "filename": "furniture_01.svg",
-                    "description": "Andrea Parisio & Giuseppe Pezzano<br>Specchio Ovale <br>(2020)"
+                    "id": 13,
+                    "description": "Poul Kjærholm<br />Sedia PK1<br />(1955)",
+                    "filename": "ART_ELEMENTS_51.svg"
                 }
             ]
         },
@@ -208,15 +206,11 @@
             "title": {
                 "tag": "h2",
                 "class": "text-gray-5 mb-2",
-                "html": "<em>Mater terra</em> di Alessio Barchitta"
-            },
-            "body": {
-                "class": "text-gray-5",
-                "html": "<p>Artista emergente, nato in Sicilia, formatosi proprio qui a Milano, all'Accademia di Belle Arti di Brera. \r\nLe due sculture rappresentano il suo stesso volto ed esplorano temi legati all'autenticità e alla sostenibilità. \r\nL'artista ha sperimentato materiali e tonalità differenti per i due calchi: \r\nil primo è realizzato con polvere di mattoni mentre il secondo è realizzato con polvere di pietra di tufo.</p>"
+                "html": "<em>L’antico, un fascino senza tempo!</em>"
             },
             "image": {
-                "filename": "montenapoleone_04",
-                "description": "Mater terra by Alessio Barchitta",
+                "filename": "babuino_08.jpg",
+                "description": "L’antico, un fascino senza tempo!",
                 "class": ""
             }
         },
@@ -226,28 +220,26 @@
                 "amenities-section bg-white  py-2 py-sm-5"
             ],
             "tag": "section",
-            "title": "Dotazioni",
+            "title": "Dotazioni e servizi",
             "items1": [
                 "Letto matrimoniale (180cm)/Due letti singoli",
-                "Divano letto singolo",
                 "Materasso e cuscini anallergici Simmons",
                 "Asse e ferro da stiro",
-                "TV LCD 50” con SKY canali sport e cinema",
+                "TV LCD 36” con SKY canali sport e cinema",
                 "Telefono con linea esterna diretta",
                 "Cassaforte per computer portatile"
             ],
             "items2": [
                 "Accesso gratuito a internet Wi-Fi",
                 "Riscaldamento e aria condizionata con regolazione autonoma",
-                "Cabina doccia con <em>hammam</em> e cromoterapia",
-                "Linea cortesia Diptyque",
-                "Accappatoi e Ciabatte",
-                "Asciugacapelli",
-                "Scaldasalviette"
+                "Linea cortesia L’Occitane",
+                "Ciabatte",
+                "Accappatoi",
+                "Asciugacapelli"
             ],
             "body": {
                 "class": "text-gray-5 text-center",
-                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente</p>\r\n<p>Accesso alla <em>kitchenette</em>, accessoriata con macchina Nespresso per caffé e cappuccino, frigorifero rifornito di bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali. </p>"
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente.</p> <p>Accesso alla kitchenette con macchina Nespresso per caffé e cappuccino, frigorifero con bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali.</p>"
             }
         },
         {
@@ -256,8 +248,18 @@
                 "room-list-section bg-white py-2"
             ],
             "tag": "section",
-            "title": "Vorresti qualcos'altro?",
-            "body": "Esplora un'altra camera"
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
         }
-    ]
+    ],
+    "title": "Babuino Matrimoniale/Twin Superior a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_condotti_babuino.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Matrimoniale/Twin Superior “Babuino” del Crossing Condotti, nel cuore di Roma. Stampe antiche e lampade iconiche.",
+        "og:title": "Babuino Matrimoniale/Twin Superior a Roma | Crossing Condotti",
+        "og:image": "crossing_condotti_babuino.jpg",
+        "og:description": "Scoprite la camera Matrimoniale/Twin Superior “Babuino” del Crossing Condotti, nel cuore di Roma. Stampe antiche e lampade iconiche."
+    }
 }

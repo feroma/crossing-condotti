@@ -117,5 +117,11 @@
                 }
             ]
         }
-    ]
+    ],
+    "title": "Contact Us | Crossing Condotti",
+    "meta": {
+        "description": "Would you like to stay at Crossing Condotti, in the heart of Rome? Contact us for information, availability and bookings.",
+        "og:title": "Contact Us | Crossing Condotti",
+        "og:description": "Would you like to stay at Crossing Condotti, in the heart of Rome? Contact us for information, availability and bookings."
+    }
 }

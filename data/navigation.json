@@ -32,7 +32,7 @@
             "slug": "/it/la-nostra-roma-da-non-perdere",
             "id": "cm5",
             "tid": "cm6",
-            "label": "Milano Da Non Perdere",
+            "label": "Roma da non perdere",
             "lang": "it"
         },
         {
@@ -60,7 +60,7 @@
             "slug": "/it/dicono-di-noi",
             "id": "cm11",
             "tid": "cm12",
-            "label": "Cosa Dicono di noi",
+            "label": "Cosa dicono di noi",
             "lang": "it"
         },
         {
@@ -136,7 +136,7 @@
             {
                 "id": "rca",
                 "tid": "rcb",
-                "label": "Le Camere",
+                "label": "Camere",
                 "lang": "it",
                 "desc": "",
                 "image": "",
@@ -174,7 +174,7 @@
             {
                 "id": "rc95",
                 "tid": "rc41",
-                "label": "Aree Comuni",
+                "label": "Area Comune",
                 "lang": "it",
                 "desc": "",
                 "image": "category_chat.jpg",
@@ -222,9 +222,9 @@
             {
                 "id": "rc1",
                 "tid": "rc98",
-                "label": "Double Superior",
+                "label": "Matrimoniale Superior",
                 "lang": "it",
-                "desc": "fino a 2 adulti + 1 bebè",
+                "desc": "Fino a 2 Adulti + 1 Bebè",
                 "image": "category_superior.jpg",
                 "child": [
                     {
@@ -382,9 +382,9 @@
             {
                 "id": "rc27",
                 "tid": "rc96",
-                "label": "Double Deluxe",
+                "label": "Matrimoniale Deluxe",
                 "lang": "it",
-                "desc": "Fino a 2 adulti + 1 bambino",
+                "desc": "Fino a 2 Adulti + 1 Bambino",
                 "image": "category_deluxe.jpg",
                 "child": [
                     {
@@ -604,7 +604,7 @@
             {
                 "id": "rc138",
                 "tid": "rc139",
-                "label": "Appartamento",
+                "label": "Apartment",
                 "lang": "it",
                 "desc": "Fino a 6 Adulti",
                 "image": "category_apartment.jpg",
@@ -702,7 +702,7 @@
                 "cat_info": {
                     "id": "rc95",
                     "tid": "rc41",
-                    "label": "Aree Comuni",
+                    "label": "Area Comune",
                     "lang": "it",
                     "desc": "",
                     "image": "category_chat.jpg"
@@ -746,9 +746,9 @@
                 "cat_info": {
                     "id": "rc1",
                     "tid": "rc98",
-                    "label": "Double Superior",
+                    "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "fino a 2 adulti + 1 bebè",
+                    "desc": "Fino a 2 Adulti + 1 Bebè",
                     "image": "category_superior.jpg"
                 },
                 "type": "rooms"
@@ -790,9 +790,9 @@
                 "cat_info": {
                     "id": "rc1",
                     "tid": "rc98",
-                    "label": "Double Superior",
+                    "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "fino a 2 adulti + 1 bebè",
+                    "desc": "Fino a 2 Adulti + 1 Bebè",
                     "image": "category_superior.jpg"
                 },
                 "type": "rooms"
@@ -834,9 +834,9 @@
                 "cat_info": {
                     "id": "rc1",
                     "tid": "rc98",
-                    "label": "Double Superior",
+                    "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "fino a 2 adulti + 1 bebè",
+                    "desc": "Fino a 2 Adulti + 1 Bebè",
                     "image": "category_superior.jpg"
                 },
                 "type": "rooms"
@@ -878,9 +878,9 @@
                 "cat_info": {
                     "id": "rc1",
                     "tid": "rc98",
-                    "label": "Double Superior",
+                    "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "fino a 2 adulti + 1 bebè",
+                    "desc": "Fino a 2 Adulti + 1 Bebè",
                     "image": "category_superior.jpg"
                 },
                 "type": "rooms"
@@ -922,9 +922,9 @@
                 "cat_info": {
                     "id": "rc1",
                     "tid": "rc98",
-                    "label": "Double Superior",
+                    "label": "Matrimoniale Superior",
                     "lang": "it",
-                    "desc": "fino a 2 adulti + 1 bebè",
+                    "desc": "Fino a 2 Adulti + 1 Bebè",
                     "image": "category_superior.jpg"
                 },
                 "type": "rooms"
@@ -967,9 +967,9 @@
                 "cat_info": {
                     "id": "rc27",
                     "tid": "rc96",
-                    "label": "Double Deluxe",
+                    "label": "Matrimoniale Deluxe",
                     "lang": "it",
-                    "desc": "Fino a 2 adulti + 1 bambino",
+                    "desc": "Fino a 2 Adulti + 1 Bambino",
                     "image": "category_deluxe.jpg"
                 },
                 "type": "rooms"
@@ -1012,9 +1012,9 @@
                 "cat_info": {
                     "id": "rc27",
                     "tid": "rc96",
-                    "label": "Double Deluxe",
+                    "label": "Matrimoniale Deluxe",
                     "lang": "it",
-                    "desc": "Fino a 2 adulti + 1 bambino",
+                    "desc": "Fino a 2 Adulti + 1 Bambino",
                     "image": "category_deluxe.jpg"
                 },
                 "type": "rooms"
@@ -1188,7 +1188,7 @@
                 "cat_info": {
                     "id": "rc138",
                     "tid": "rc139",
-                    "label": "Appartamento",
+                    "label": "Apartment",
                     "lang": "it",
                     "desc": "Fino a 6 Adulti",
                     "image": "category_apartment.jpg"
@@ -1247,9 +1247,10 @@
             "it": [
                 "Chiamateci:",
                 "Seguiteci:",
-                "Proud partner of:"
+                "Proud partner di:"
             ]
-        }
+        },
+        "address_it": "<a href=\"https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111\" target=\"_blank\">Via Mario de’ Fiori, 28<br>\n                  00187 – Roma, Italia</a>"
     },
     "collection": {
         "title": {
@@ -1260,7 +1261,7 @@
             "html": "Crossing Collection is a Mediterranean hospitality philosophy interpreted in many forms.\r\n\t\t\t\tWe host guests in boutique accommodation in Milan and Rome, in a luxury villa positioned directly on the \r\n\t\t\t\tcoastline in Sicily and on a family sailing holiday in Greece and Sicily. We are family owned and operated."
         },
         "description_it": {
-            "html": "Progetti di ospitalità che si manifestano in diverse forme e luoghi: guesthouses a Milano e a Roma, \r\n\t\t\t\tuna villa nella costa orientale della Sicilia, catamarani e barche a vela nelle isole Sporadi (Grecia) e nelle isole Eolie (Sicilia)."
+            "html": "Progetti di ospitalità che si manifestano in diverse forme e luoghi: accommodations a Milano e a Roma, una villa sulla costa orientale della Sicilia, catamarani e barche a vela nelle isole Sporadi (Grecia) e nelle isole Eolie (Sicilia)."
         },
         "items_en": [
             {
@@ -1288,15 +1289,15 @@
         "items_it": [
             {
                 "title": "Crossing Manzoni",
-                "logo": "collection/Crossing_Condotti.svg",
-                "description": "Boutique Lodging in Milan",
-                "filename": "collection/condotti_foto.jpg",
+                "logo": "collection/Crossing_Manzoni.svg",
+                "description": "Boutique Lodging a Milano",
+                "filename": "collection/manzoni_foto.jpg",
                 "url": "https://www.crossingmanzoni.it"
             },
             {
                 "title": "Crossing The Rock",
                 "logo": "collection/Crossing_the_Rock.svg",
-                "description": "Villa in Sicily",
+                "description": "Villa in Sicilia",
                 "filename": "collection/rock_foto.jpg",
                 "url": "https://www.crossingtherock.com/"
             },

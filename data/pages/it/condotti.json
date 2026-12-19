@@ -17,15 +17,15 @@
                     "title": {
                         "tag": "h1",
                         "class": "text-white text-center mb-2",
-                        "content": "Spiga"
+                        "content": "Condotti"
                     },
                     "body": {
                         "class": "h5 text-center text-white text-uppercase",
-                        "html": "<p>MATRIMONIALE / TWIN DELUXE</p>"
+                        "html": "<p>Matrimoniale Superior</p>"
                     },
                     "image": {
-                        "filename": "spiga_00.jpg",
-                        "description": "Spiga | MATRIMONIALE / TWIN DELUXE",
+                        "filename": "condotti_01.jpg",
+                        "description": "Condotti | Matrimoniale Superior",
                         "class": "patina-1"
                     },
                     "book_row": true
@@ -46,31 +46,36 @@
                     "title": {
                         "tag": "h2",
                         "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
-                        "content": "Intensamente avvolgente."
+                        "content": "Conversare, riposare e svegliarsi felici."
                     },
                     "body": {
                         "class": "text-center text-gray-5",
-                        "html": "<p>Il grigio inchiostro incontra il marrone terroso in un amalgama di texture, luci ed ombre. Spiga è una stanza da vivere uno strato alla volta: la carta da parati è una fibra naturale di banano intrecciato che corre lungo il muro quasi fosse una falsa cornice decorativa fino a posarsi sopra l'architrave della porta.</p>"
+                        "html": "<p>Uno spazio intimo dove rilassarsi e lasciarsi andare dopo una giornata, tra shopping, visite culturali e impegni di lavoro. Al mattino, la luce naturale filtra dalle due ampie finestre e accompagna dolcemente il risveglio, prima di tornare a vivere la città.</p>"
                     }
                 }
             ]
         },
         {
-            "layout": "grid4",
+            "layout": "grid1",
             "tag": "section",
             "class": [
                 "photo-section bg-white _d-none _d-sm-block"
             ],
             "items": [
                 {
-                    "filename": "spiga_02.jpg",
-                    "description": "Spiga | MATRIMONIALE / TWIN DELUXE",
+                    "filename": "condotti_02.jpg",
+                    "description": "Condotti | Matrimoniale Superior",
                     "class": "full-height"
                 },
                 {
-                    "filename": "spiga_03.jpg",
-                    "description": "Spiga | MATRIMONIALE / TWIN DELUXE",
-                    "class": "full-height"
+                    "filename": "condotti_03.jpg",
+                    "description": "Condotti | Matrimoniale Superior",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "condotti_04.jpg",
+                    "description": "Condotti | Matrimoniale Superior",
+                    "class": "pb-gutter half-height"
                 }
             ]
         },
@@ -83,36 +88,32 @@
             "items": [
                 {
                     "title": "Ospiti",
-                    "html": "<p>3 Adulti</p>"
+                    "html": "<p>Due Adulti + 1 baby</p>"
                 },
                 {
                     "title": "Dimensioni",
-                    "html": "<p>22 mq</p>"
+                    "html": "<p>22mq</p>"
                 },
                 {
                     "title": "Always Free",
                     "html": "<p>Bevande, Snacks, Wi-Fi</p>"
-                },
-                {
-                    "title": "Plus",
-                    "html": "<p>Doccia Wellness e Hammam completo di luci LED per la cromoterapia</p>"
                 }
             ]
         },
         {
-            "layout": "grid4",
+            "layout": "grid5",
             "tag": "section",
             "class": [
-                "photo-section bg-white py-gutter _d-none _d-sm-block"
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
             ],
             "items": [
                 {
-                    "filename": "spiga_04.jpg",
-                    "description": "Spiga | MATRIMONIALE / TWIN DELUXE"
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Dettagli di design definiscono uno spazio unico e personale.</span>",
+                    "class": "sentence-wrapper _bordered-bottom bordered-top"
                 },
                 {
-                    "filename": "spiga_05.jpg",
-                    "description": "Spiga | MATRIMONIALE / TWIN DELUXE"
+                    "filename": "condotti_05.jpg",
+                    "description": "Condotti | Matrimoniale Superior"
                 }
             ]
         },
@@ -120,19 +121,20 @@
             "layout": "grid3",
             "tag": "section",
             "class": [
-                "photo-section bg-white py-gutter _d-none _d-sm-block"
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
             ],
             "items": [
                 {
-                    "filename": "spiga_06.jpg",
-                    "description": "Spiga | MATRIMONIALE / TWIN DELUXE"
+                    "filename": "condotti_06.jpg",
+                    "description": "Condotti | Matrimoniale Superior"
                 },
                 {
-                    "html": "I dettagli della camera sono particolarmente raffinati e si abbinano\r\n\t\t\t perfettamente al bagno con le sue tonalità cremose ed eteree. \r\n\t\t\t Il comfort qui è fondamentale e questo bagno include una doccia <em>hammam</em> con cromoterapia."
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Un’atmosfera che vi avvolge e da cui sarà difficile separarsi.</span>",
+                    "class": "sentence-wrapper bordered-bottom _bordered-top"
                 },
                 {
-                    "filename": "spiga_07.jpg",
-                    "description": "Spiga | MATRIMONIALE / TWIN DELUXE"
+                    "filename": "condotti_07.jpg",
+                    "description": "Condotti | Matrimoniale Superior"
                 }
             ]
         },
@@ -149,7 +151,7 @@
                     "column": "col-12",
                     "cta": {
                         "label": "Planimetria",
-                        "href": "/planimetrie/Spiga Deluxe Room - Floor Plan.jpg",
+                        "href": "/planimetrie/Condotti Superior Room - Floor Plan.jpg",
                         "class": "text-center",
                         "target": "_blank"
                     }
@@ -168,34 +170,29 @@
             "p_class": "text-sm-center mb-0",
             "items": [
                 {
-                    "id": "1",
-                    "filename": "furniture2_06.svg",
-                    "description": "Lars Tornøe<br>Lampada da tavolo Kizu<br>(2015)"
+                    "id": 58,
+                    "description": "Cassettone<br />in piuma di mogano &ndash; Sicilia<br />(1800)",
+                    "filename": "ART_ELEMENTS_19.svg"
                 },
                 {
-                    "id": "2",
-                    "filename": "furniture2_03.svg",
-                    "description": "Molto Luce<br>Lampada da parete Anio W <br>(2020) "
+                    "id": 54,
+                    "description": "Autore sconosciuto<br />Lampada da terra vintage a tre bracci<br />(anni ’50)",
+                    "filename": "ART_ELEMENTS_15.svg"
                 },
                 {
-                    "id": "3",
-                    "filename": "furniture2_01.svg",
-                    "description": "Divano in legno realizzato su disegno<br>\r\ne rivestito con velluto Colefax and Fowler <br>\r\n(dal 1930)"
+                    "id": 55,
+                    "description": "Bernard-Albin Gras<br />Lampada Gras n. 210<br />(1921)",
+                    "filename": "ART_ELEMENTS_16.svg"
                 },
                 {
-                    "id": "4",
-                    "filename": "furniture2_04.svg",
-                    "description": "Hvidt & Mølgaard <br>Lampada da terra Tripod HM8 <br>(1953)"
+                    "id": 57,
+                    "description": "Michael Anastassiades<br />Lampada a sospensione IC 2 Light<br />(2014)",
+                    "filename": "ART_ELEMENTS_18.svg"
                 },
                 {
-                    "id": "5",
-                    "filename": "furniture2_05.svg",
-                    "description": "House Doctor<br>Sgabello in ferro e rattan intrecciato"
-                },
-                {
-                    "id": "6",
-                    "filename": "furniture2_02.svg",
-                    "description": "Esben Klint <br>Sospensione EK61 Opal<br>(Disegnata nel 1961)"
+                    "id": 56,
+                    "description": "Hans J. Wegner<br />Poltrona Shell<br />(1963)",
+                    "filename": "ART_ELEMENTS_17.svg"
                 }
             ]
         },
@@ -208,11 +205,11 @@
             "title": {
                 "tag": "h2",
                 "class": "text-gray-5 mb-2",
-                "html": "<em>Florealmente Radiosi</em>"
+                "html": "<em>Il design è anche una poltrona in cui rilassarsi!</em>"
             },
             "image": {
-                "filename": "spiga_08.jpg",
-                "description": "Florealmente Radiosi",
+                "filename": "condotti_08.jpg",
+                "description": "Il design è anche una poltrona in cui rilassarsi!",
                 "class": ""
             }
         },
@@ -222,30 +219,26 @@
                 "amenities-section bg-white  py-2 py-sm-5"
             ],
             "tag": "section",
-            "title": "Dotazioni",
+            "title": "Dotazioni e servizi",
             "items1": [
-                "Letto matrimoniale (180cm)/Due letti singoli",
-                "Divano letto singolo",
+                "Letto matrimoniale (180cm)",
                 "Materasso e cuscini anallergici Simmons",
                 "Asse e ferro da stiro",
-                "TV LCD 50” con SKY canali sport e cinema",
+                "TV LCD 43” con SKY canali sport e cinema",
                 "Telefono con linea esterna diretta",
-                "Cassaforte per computer portatile",
-                "Piano-Scrivania"
+                "Cassaforte per computer portatile"
             ],
             "items2": [
                 "Accesso gratuito a internet Wi-Fi",
                 "Riscaldamento e aria condizionata con regolazione autonoma",
-                "Cabina doccia con <em>hammam</em> e cromoterapia",
-                "Linea cortesia Diptyque",
-                "Accappatoi",
+                "Linea cortesia L’Occitane",
                 "Ciabatte",
-                "Asciugacapelli",
+                "Accappatoi e Asciugacapelli",
                 "Scaldasalviette"
             ],
             "body": {
                 "class": "text-gray-5 text-center",
-                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente</p>\r\n<p>Accesso alla <em>kitchenette</em>, accessoriata con macchina Nespresso per caffé e cappuccino, frigorifero rifornito di bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali. \r\n</p>"
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente.</p> <p>Accesso alla kitchenette con macchina Nespresso per caffé e cappuccino, frigorifero con bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali.</p>"
             }
         },
         {
@@ -254,8 +247,18 @@
                 "room-list-section bg-white py-2"
             ],
             "tag": "section",
-            "title": "Vorresti qualcos'altro?",
-            "body": "Esplora un'altra camera"
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
         }
-    ]
+    ],
+    "title": "Condotti Matrimoniale Superior a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_condotti_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Matrimoniale Superior “Condotti” del Crossing Condotti, nel cuore di Roma. Luce naturale e icone del design vi attendono.",
+        "og:title": "Condotti Matrimoniale Superior a Roma | Crossing Condotti",
+        "og:image": "crossing_condotti_condotti.jpg",
+        "og:description": "Scoprite la camera Matrimoniale Superior “Condotti” del Crossing Condotti, nel cuore di Roma. Luce naturale e icone del design vi attendono."
+    }
 }

@@ -24,11 +24,11 @@
                     "title": {
                         "tag": "h1",
                         "class": "h1 text-white mb-3 mb-md-4",
-                        "content": "Contattateci, non siate timidi!"
+                        "content": "Contattateci,<br>non siate timidi!"
                     },
                     "body": {
                         "class": "text-gray-1",
-                        "html": "<p>Passate a trovarci, telefonateci, mandateci un messaggio. Vi aiuteremo a pianificare il vostro soggiorno e ci prenderemo cura delle vostre richieste. \r\nQuesta è la parte divertente del nostro lavoro! </p>"
+                        "html": "<p>Passate a trovarci, telefonateci, mandateci un messaggio. Vi aiuteremo a pianificare il vostro soggiorno e ci prenderemo cura delle vostre richieste. Questa è la parte divertente del nostro lavoro!</p>"
                     }
                 },
                 {
@@ -40,11 +40,11 @@
                     "title": {
                         "class": "",
                         "text_class": "text-white text-uppercase",
-                        "content": "TELEFONATECI"
+                        "content": "Telefonateci"
                     },
                     "body": {
                         "class": "text-gray-2",
-                        "content": "Clicca qui per telefonarci:"
+                        "content": "Cliccate qui per telefonarci:"
                     },
                     "value": {
                         "class": "text-white h4 font-weight-bold",
@@ -61,15 +61,36 @@
                     "title": {
                         "class": "",
                         "text_class": "text-white text-uppercase",
-                        "content": "DOVE TROVARCI"
+                        "content": "Contattateci"
                     },
                     "body": {
                         "class": "text-gray-2",
-                        "content": "Clicca qui per vedere dove siamo:"
+                        "content": "Cliccate qui per contattarci su WhatsApp:"
                     },
                     "value": {
                         "class": "text-white h4 font-weight-bold",
-                        "content": "<a href=\"https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111\" target=\"_blank\">Via Mario de' Fiori, 28<br>\r\n                  00187 - Rome, Italy</a>"
+                        "content": "<a target=\"_blank\" href=\"https://wa.me/390669920633\">+39 06 69920633</a>"
+                    },
+                    "icon": "whatsapp"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Dove trovarci"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Cliccate qui per vedere dove siamo:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111\" target=\"_blank\">Via Mario de’ Fiori, 28<br>00187 – Roma – Italia</a>"
                     },
                     "icon": "pin"
                 },
@@ -82,11 +103,11 @@
                     "title": {
                         "class": "",
                         "text_class": "text-white text-uppercase",
-                        "content": "SCRIVETECI"
+                        "content": "Scriveteci"
                     },
                     "body": {
                         "class": "text-gray-2",
-                        "content": "Clicca qui per inviarci una email:"
+                        "content": "Cliccate qui per inviarci una email:"
                     },
                     "value": {
                         "class": "text-white h4 font-weight-bold",
@@ -96,5 +117,11 @@
                 }
             ]
         }
-    ]
+    ],
+    "title": "Contatti | Crossing Condotti",
+    "meta": {
+        "description": "Desiderate soggiornare al Crossing Condotti, nel cuore di Roma? Contattateci per informazioni, disponibilità e prenotazioni.",
+        "og:title": "Contatti | Crossing Condotti",
+        "og:description": "Desiderate soggiornare al Crossing Condotti, nel cuore di Roma? Contattateci per informazioni, disponibilità e prenotazioni."
+    }
 }

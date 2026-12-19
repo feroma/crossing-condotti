@@ -1,0 +1,264 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Borgognona"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Matrimoniale/Twin Deluxe</p>"
+                    },
+                    "image": {
+                        "filename": "borgognona_01.jpg",
+                        "description": "Borgognona | Matrimoniale/Twin Deluxe",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "La bellezza è nella luce."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>La luce filtra dalle ampie finestre e accarezza gli arredi. A caratterizzare la camera Borgognona sono le applique, sopra i due comodini, realizzati da artigiani locali, e una coppia di zuppiere provenienti dalla collezione di famiglia. Ogni volta che lo desiderate, la kitchenette è a vostra disposizione per concedervi uno snack o una pausa caffè: un momento di puro relax nel cuore di Roma.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borgognona_02.jpg",
+                    "description": "Borgognona | Matrimoniale/Twin Deluxe",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "borgognona_03.jpg",
+                    "description": "Borgognona | Matrimoniale/Twin Deluxe",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "borgognona_04.jpg",
+                    "description": "Borgognona | Matrimoniale/Twin Deluxe",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>Due Adulti + 1 bambino</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>26mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Bar-Kitchenette, Cromoterapia</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borgognona_05.jpg",
+                    "description": "Borgognona | Matrimoniale/Twin Deluxe"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Rilassatevi sull'iconica sedia a dondolo RAR di Eames, dal fascino anni '50, accanto alla lampada DCW Mantis di Bernard Schottlander. Gli oggetti di design di questa camera creano un angolo senza tempo dove trovare rifugio dopo una lunga giornata alla scoperta di Roma.</span>",
+                    "class": "sentence-wrapper bordered-top"
+                },
+                {
+                    "filename": "borgognona_06.jpg",
+                    "description": "Borgognona | Matrimoniale/Twin Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borgognona_07.jpg",
+                    "description": "Borgognona | Matrimoniale/Twin Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Borgognona Deluxe Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 66,
+                    "description": "Coppia di zuppiere Napoli<br />(1700)",
+                    "filename": "ART_ELEMENTS_36.svg"
+                },
+                {
+                    "id": 65,
+                    "description": "Bernard Schottlander<br />Lampada da terra DCW Mantis<br />(1951)",
+                    "filename": "ART_ELEMENTS_35.svg"
+                },
+                {
+                    "id": 62,
+                    "description": "Davide Groppi<br />Lampada Hako 2 Light<br />(2000)",
+                    "filename": "ART_ELEMENTS_32.svg"
+                },
+                {
+                    "id": 64,
+                    "description": "Mario Nanni<br />Lampade Viabizzuno Cylinder<br />(2015)",
+                    "filename": "ART_ELEMENTS_34.svg"
+                },
+                {
+                    "id": 63,
+                    "description": "Charles & Ray Eames Poltrona RAR<br />(1950)",
+                    "filename": "ART_ELEMENTS_33.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Un ritratto dal passato.</em>"
+            },
+            "image": {
+                "filename": "borgognona_08.jpg",
+                "description": "Un ritratto dal passato.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm) /due letti singoli",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 40” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile",
+                "Accesso gratuito a internet Wi-Fi",
+                "Docking station Sonoro per iPod/iPhone con sistema audio Bluetooth e ricarica universale"
+            ],
+            "items2": [
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Bar-kitchenette con bevande analcoliche gratuite",
+                "Macchina da caffè Nespresso con funzione cappuccino",
+                "Bollitore e snack dolci",
+                "Doccia walk-in con cromoterapia firmata Antonio Lupi",
+                "Linea cortesia L’Occitane",
+                "Ciabatte e Accappatoi",
+                "Asciugacapelli e Scaldasalviette"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Borgognona Matrimoniale Twin Deluxe a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_borgognona_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Matrimoniale/Twin Deluxe Borgognona del Crossing Condotti, nel cuore di Roma. Luce naturale e icone del design.",
+        "og:title": "Borgognona Matrimoniale Twin Deluxe a Roma | Crossing Condotti",
+        "og:image": "crossing_borgognona_condotti.jpg",
+        "og:description": "Scoprite la camera Matrimoniale/Twin Deluxe Borgognona del Crossing Condotti, nel cuore di Roma. Luce naturale e icone del design."
+    }
+}

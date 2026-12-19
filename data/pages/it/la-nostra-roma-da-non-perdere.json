@@ -1,0 +1,833 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "Nel cuore di tutto…"
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "favorites_hero.jpg",
+                        "description": "",
+                        "class": "img-op patina-3"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow img-op"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Tra Piazza di Spagna e Via dei Condotti!"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Condotti si trova nel cuore del centro storico di Roma, dove storia, bellezza e lifestyle si incontrano. Qui Roma si svela ad ogni angolo: dalle stradine ricche di fascino alle boutique più esclusive, dai ristoranti ai cocktail bar, fino ai monumenti più iconici della Città Eterna. Una posizione ideale per esplorare Roma a piedi e lasciarsi conquistare dal fascino della città, giorno dopo giorno.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "map",
+            "tag": "section",
+            "class": [
+                "no-bg-col bg-white _d-none _d-sm-block"
+            ],
+            "image": {
+                "filename": "location_map.jpg",
+                "description": "Mappa dei nostri indirizzi preferiti a Roma"
+            }
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "accordion",
+                    "items": [
+                        {
+                            "title": "Eat & Drink",
+                            "icon": "icons/zone_icon_1.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc1",
+                                            "title": "PER COLAZIONE",
+                                            "childs": [
+                                                "eat_1",
+                                                "eat_2",
+                                                "eat_3"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc2",
+                                            "title": "PAUSA GOLOSA",
+                                            "childs": [
+                                                "eat_4",
+                                                "eat_5",
+                                                "eat_6"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc3",
+                                            "title": "PER PRANZO",
+                                            "childs": [
+                                                "eat_7",
+                                                "eat_8",
+                                                "eat_9"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc4",
+                                            "title": "PER APERITIVO",
+                                            "childs": [
+                                                "eat_10",
+                                                "eat_11",
+                                                "eat_12"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc5",
+                                            "title": "PER CENA",
+                                            "childs": [
+                                                "eat_13",
+                                                "eat_14",
+                                                "eat_15",
+                                                "eat_16",
+                                                "eat_17",
+                                                "eat_18"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc6",
+                                            "title": "PER IL DOPO CENA",
+                                            "childs": [
+                                                "eat_19",
+                                                "eat_20"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc7",
+                                            "title": "OPZIONE VEGETARIANA",
+                                            "childs": [
+                                                "eat_21"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "GRAN CAFFÈ LA CAFFETTIERA",
+                                            "address": "Piazza di Pietra 65",
+                                            "gmaps": "https://goo.gl/maps/GVKiGx2HGzT2",
+                                            "description": "Per una colazione con vista sul Tempio di Adriano. Al Gran Caffè vi aspetta il gusto autentico del caffè napoletano, nel cuore di Roma."
+                                        },
+                                        "eat_2": {
+                                            "title": "LA BUVETTE",
+                                            "address": "Via Vittoria 44",
+                                            "gmaps": "https://www.google.it/maps/place/La+Buvette/@41.9069026,12.4779593,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6055bd98a7a7:0x5e1a5e47da3e687e!8m2!3d41.9069026!4d12.4801533",
+                                            "description": "A pochi passi dal Crossing Condotti, nel cuore del centro storico di Roma, La Buvette è il luogo ideale per concedersi una piacevole colazione all’aperto. Fuori dai classici itinerari turistici, questo caffè offre un’autentica esperienza romana, tra prodotti di alta qualità, ottimo caffè e un servizio attento."
+                                        },
+                                        "eat_3": {
+                                            "title": "GINGER – SPAGNA",
+                                            "address": "Via Borgognona 43-46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Borgognona+43-46,+Rome",
+                                            "description": "Nascosto in una raffinata stradina parallela a Via dei Condotti, questo locale unisce un design minimalista a un'accogliente area con tavoli all'aperto. All'interno, pareti bianche e luminose fanno da sfondo a colorate esposizioni di frutta fresca, creando un'atmosfera rilassata e piacevole. È l'indirizzo ideale per chi cerca una colazione sana a Roma, con un menu ricco di smoothie, milkshake e tante altre proposte healthy."
+                                        },
+                                        "eat_4": {
+                                            "title": "CIAMPINI",
+                                            "address": "Piazza San Lorenzo in Lucina 29",
+                                            "gmaps": "https://www.google.it/maps/place/Ciampini+Roma/@41.9037414,12.4758413,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6056ab4baba9:0x4aac0f2340f1917!8m2!3d41.9037414!4d12.4780353",
+                                            "description": "È l’indirizzo giusto per assaggiare un autentico panino romano, proprio nel cuore della città. A pochi passi da Palazzo Montecitorio, sede della Camera dei Deputati, questo locale è spesso animato da una vivace folla di turisti e politici, in fila per concedersi una pausa pranzo veloce e gustosa."
+                                        },
+                                        "eat_5": {
+                                            "title": "FATA MORGANA – CROCE",
+                                            "address": "Via della Croce 46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+46,+Rome",
+                                            "description": "Tra le migliori gelaterie artigianali del centro di Roma, è una tappa da non perdere per chi ama sperimentare gusti insoliti e abbinamenti sorprendenti. Dai coni aromatizzati alla foglia di tabacco ai gusti al riso nero, panettone, lavanda o rosmarino, qui la tradizione lascia spazio alla creatività. Il nostro consiglio? Lasciatevi tentare dai gusti più originali e poi fateci sapere qual è il vostro preferito!"
+                                        },
+                                        "eat_6": {
+                                            "title": "IL FORNAIO DELLA SARDEGNA",
+                                            "address": "Via delle Carrozze 85",
+                                            "gmaps": "https://www.google.com/maps/search/Via+delle+Carrozze+85,+Rome",
+                                            "description": "Informale, genuino e tutto da scoprire: questo indirizzo è perfetto per una pausa veloce, senza rinunciare ai sapori autentici. Qui si possono gustare focacce artigianali, pizze croccanti, taglieri della tradizione sarda con salumi e formaggi tipici, accompagnati da una selezione di vini e dolci appena sfornati. Un insieme di sapori e profumi che evoca il calore della cucina di casa e le tradizioni familiari."
+                                        },
+                                        "eat_7": {
+                                            "title": "GINGER – CORTE LAICA",
+                                            "address": "Via Del Corso 173",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Corso+173,+Rome",
+                                            "description": "All’interno del magnifico Palazzo Raggi, questo locale dal design ricercato è il posto ideale per una pausa pranzo all’insegna del gusto e del benessere. Il menu propone piatti freschi e genuini, dalle bowl ricche di ingredienti alle insalate, fino alle pietanze calde dai sapori mediterranei, preparate con prodotti biologici e di stagione."
+                                        },
+                                        "eat_8": {
+                                            "title": "DILLÀ",
+                                            "address": "Via Mario de' Fiori 41",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+41,+Rome",
+                                            "description": "A pochi passi dal Crossing Condotti, Dillà è un ristorante intimo e accogliente, con un menu ricercato e un’atmosfera elegante. A pranzo propone antipasti sfiziosi, primi piatti di pasta ispirati alla tradizione romana e mediterranea, gustose portate di carne e pesce e creazioni stagionali più originali, preparate con ingredienti freschi."
+                                        },
+                                        "eat_9": {
+                                            "title": "Antica Enoteca",
+                                            "address": "Via della Croce 76/b",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+76/b,+Rome",
+                                            "description": "Nel cuore dei vicoli del centro storico di Roma, questo caratteristico wine bar è il posto giusto per assaporare la cucina tradizionale romana e scoprire un'ampia selezione di vini. A rendere l'esperienza ancora più speciale è il personale, apprezzato per la sua autentica ospitalità e capace di trasmettere tutto il calore di un locale dal fascino senza tempo, molto amato da romani e turisti."
+                                        },
+                                        "eat_10": {
+                                            "title": "SALOTTO 42",
+                                            "address": "Piazza di Pietra 42",
+                                            "gmaps": "https://www.google.it/maps/place/Salotto42/@41.900114,12.477109,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60523e52dbb3:0xaedd4cc9aa4c2adc!8m2!3d41.900114!4d12.479303",
+                                            "description": "Un indirizzo perfetto per concedersi un aperitivo romano nel cuore della città. Qui, nelle prime ore della sera, è facile incontrare volti noti della scena romana, riuniti per un drink a fine giornata. Gli interni, ispirati al fascino del passato, mescolano arredi degli anni Venti e Cinquanta, creando un'atmosfera dal carattere unico. Prendetevi il vostro tempo, ordinate un aperitivo e godetevi la vista sul Tempio di Adriano."
+                                        },
+                                        "eat_11": {
+                                            "title": "SETTIMO",
+                                            "address": "Via Lombardia 47",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Lombardia+47,+Rome",
+                                            "description": "Al settimo piano del Sofitel Villa Borghese, questo elegante rooftop bar e ristorante regala una delle viste più spettacolari di Roma. Lasciatevi conquistare da un cocktail signature, un calice di vino pregiato o un classico Spritz, mentre il sole tramonta sulla città, sui giardini di Villa Borghese e sulla cupola di San Pietro, all'orizzonte. La cornice perfetta per un aperitivo panoramico a Roma."
+                                        },
+                                        "eat_12": {
+                                            "title": "GIGI RIGOLATTO",
+                                            "address": "Piazza della Minerva 69",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Minerva+69,+Rome",
+                                            "description": "Situato sulla terrazza dell'hotel Orient Express La Minerva, questo rooftop unisce una proposta gastronomica raffinata a una vista straordinaria sulla Città Eterna e sulla cupola del Pantheon. La carta dei cocktail esplora il mondo della mixology contemporanea, con creazioni originali e sorprendenti, da assaporare e da scoprire."
+                                        },
+                                        "eat_13": {
+                                            "title": "Molto",
+                                            "address": "Viale dei Parioli 122",
+                                            "gmaps": "https://www.google.it/maps/place/Molto/@41.927664,12.484235,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61202efd354b:0xc33da1e6e2b7f2be!8m2!3d41.927664!4d12.486429",
+                                            "description": "Con un'atmosfera elegante e ricercata, Molto è un'ottima scelta per chi desidera concedersi un'esperienza gastronomica di alto livello a Roma. Il ristorante è specializzato in piatti preparati al girarrosto, con una selezione che spazia dal pollo ruspante al coniglio, dall'anatra al maialino da latte, fino alla selvaggina, alla quaglia e al cosciotto d'agnello."
+                                        },
+                                        "eat_14": {
+                                            "title": "Renato e Luisa",
+                                            "address": "Via dei Barbieri 25",
+                                            "gmaps": "https://www.google.it/maps/place/Renato+e+Luisa+Quelli+della+Taverna/@41.8953127,12.473552,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604ede567681:0xe789e5f097687196!8m2!3d41.8953127!4d12.475746",
+                                            "description": "Da Renato e Luisa si respira un'atmosfera informale e familiare. Qui i sapori della tradizione e le antiche ricette vengono reinterpretati con leggerezza e creatività, senza perdere la loro autenticità. Prendetevi il tempo di assaporare le specialità di stagione, accompagnati da olio extravergine d'oliva, pane, grissini e dolci fatti in casa."
+                                        },
+                                        "eat_15": {
+                                            "title": "Il Gabriello",
+                                            "address": "Via Vittoria 51",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Vittoria+51,+Rome",
+                                            "description": "A pochi passi dal Crossing Condotti, il Gabriello è una trattoria accogliente dove la cucina italiana e mediterranea trova un'interpretazione autentica e ricca di gusto. I piatti si ispirano alla tradizione romana e ai sapori della costa, da gustare sotto le calde volte in mattoni, in un ambiente intimo e dal fascino autentico."
+                                        },
+                                        "eat_16": {
+                                            "title": "Ditirambo",
+                                            "address": "Piazza della Cancelleria 74",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Cancelleria+74,+Rome",
+                                            "description": "A due passi da Piazza Navona, Ditirambo è un indirizzo storico molto amato da chi cerca una cucina romana e italiana con un tocco ricercato. La pasta fatta in casa e gli ingredienti di stagione sono protagonisti del menu, mentre la carta dei vini propone un'attenta selezione di etichette italiane e internazionali."
+                                        },
+                                        "eat_17": {
+                                            "title": "Roscioli Salumeria con Cucina",
+                                            "address": "Via del Giubbonari 21",
+                                            "gmaps": "https://www.google.com/maps/search/Via+del+Giubbonari+21,+Rome",
+                                            "description": "Celebre salumeria con cucina a pochi passi da Campo de' Fiori, Roscioli è un indirizzo imperdibile per gli amanti della gastronomia romana. In un ambiente vivace e informale, si possono assaporare grandi classici come carbonara, amatriciana e cacio e pepe, preparati con particolare attenzione alla qualità delle materie prime. Qui la cucina tradizionale romana incontra una ricca selezione di salumi, formaggi e vini pregiati."
+                                        },
+                                        "eat_18": {
+                                            "title": "Nonna Betta",
+                                            "address": "Via Del Portico d'Ottavia 16",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Portico+d%27Ottavia+16,+Rome",
+                                            "description": "Nel cuore del Ghetto Ebraico di Roma, Nonna Betta porta in tavola i sapori autentici della tradizione ebraico-romanesca. Tra le specialità da provare spiccano i celebri carciofi alla giudia, fritti due volte e le reinterpretazioni kosher dei grandi classici romani, come la carbonara preparata con carne di manzo stagionata al posto del guanciale. Il menu propone anche altre specialità realizzate con ingredienti freschi, nel rispetto della tradizione kosher."
+                                        },
+                                        "eat_19": {
+                                            "title": "Gregory's",
+                                            "address": "Via Gregoriana 54/a",
+                                            "gmaps": "https://www.google.it/maps/place/Gregory%27s+Jazz+club/@41.904352,12.482958,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ab3dc7cc65:0xace20af2dc09bcc0!8m2!3d41.904352!4d12.485152",
+                                            "description": "Questo whisky bar nel cuore di Roma è il posto ideale per gli amanti della musica dal vivo. Ogni sera propone concerti e performance musicali di artisti diversi, per accompagnare un buon drink con le note della musica dal vivo."
+                                        },
+                                        "eat_20": {
+                                            "title": "LA MÉNAGÈRE",
+                                            "address": "Via Mario de' Fiori 98",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+98,+Rome",
+                                            "description": "A pochi minuti dal Crossing Condotti, La Ménagère è un locale cosmopolita che combina eleganza classica e stile contemporaneo. Perfetto per un drink dopo cena, propone cocktail creativi, musica di sottofondo e una boutique ricercata con oggetti per la casa, libri e composizioni floreali. Un luogo tutto da esplorare, dove design, gusto e atmosfera si incontrano."
+                                        },
+                                        "eat_21": {
+                                            "title": "IL MARGUTTA VEGGY FOOD & ART",
+                                            "address": "Via Margutta 118",
+                                            "gmaps": "https://www.google.it/maps/place/Il+Margutta+veggy+food+%26+art/@41.909483,12.476181,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60ff4ae485db:0xa5d648bb92d279dc!8m2!3d41.909483!4d12.478375",
+                                            "description": "Il Margutta è una vera istituzione della cucina vegetariana a Roma, con una storia che inizia nel 1979. Si trova in Via Margutta, una delle strade più suggestive della città, conosciuta per i suoi antiquari, le gallerie d'arte e gli atelier degli artisti."
+                                        },
+                                        "shop_1": {
+                                            "title": "Antica Barberia Peppino",
+                                            "address": "Via della Vite 64",
+                                            "gmaps": "https://www.google.it/maps/place/Antica+Barberia/@41.904075,12.4798031,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60547c19eb01:0xcb1327c80ec993e1!8m2!3d41.904075!4d12.4819918",
+                                            "description": "Una barberia storica, attiva dal 1957, a pochi passi da Piazza di Spagna. È qui che la tradizione dell'arte del barbiere incontra lo stile romano: un indirizzo amato anche dalla nobiltà della città, per concedersi un taglio di capelli o una modellatura della barba."
+                                        },
+                                        "shop_2": {
+                                            "title": "Antico Forno Roscioli",
+                                            "address": "Via dei Chiavari 34",
+                                            "gmaps": "https://www.google.it/maps/place/Antico+Forno+Roscioli/@41.8945658,12.4742452,15z/data=!4m5!3m4!1s0x0:0xefe9c24bc22bb313!8m2!3d41.8945658!4d12.4742452",
+                                            "description": "Tra i forni storici di Roma, l'Antico Forno Roscioli è una tappa imperdibile per gli amanti della tradizione gastronomica romana. La sua specialità? La celebre pizza rossa romana, sottile e fragrante. La qualità dei prodotti è ciò che rende questo indirizzo speciale: una volta provato, sarà difficile non tornarci!"
+                                        },
+                                        "shop_3": {
+                                            "title": "Salsamenteria fratelli Fabbi",
+                                            "address": "Via della Croce 27",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Croce,+27,+00187+Roma+RM/@41.9082933,12.4651016,17z/data=!4m5!3m4!1s0x132f6055b113eeff:0x2707f83b3eb0e4ea!8m2!3d41.9062316!4d12.4801036",
+                                            "description": "Stock up on gourmet meats, cheeses, truffles and much more at the Salsamenteria fratelli Fabbi."
+                                        },
+                                        "shop_4": {
+                                            "title": "Castroni",
+                                            "address": "Via Cola di Rienzo 196",
+                                            "gmaps": "https://www.google.it/maps/place/Castroni/@41.9073405,12.4631382,15z/data=!4m2!3m1!1s0x0:0xf5aebb0887274504?ved=2ahUKEwiUxZWD3MfeAhVRJBoKHd1lCysQ_BIwCnoECAAQCA",
+                                            "description": "Dal 1932, Castroni porta a Roma sapori e specialità da tutto il mondo. Caffè appena tostato, oli, vini, prodotti esotici, dolci, tè, bevande e liquori: è uno dei negozi di gastronomia più iconici della città. Se siete alla ricerca di un souvenir gourmet da portare a casa, Gérald e Francesco saranno felici di consigliarvi e aiutarvi a scegliere qualcosa di speciale."
+                                        },
+                                        "shop_5": {
+                                            "title": "Piccadilly",
+                                            "address": "Via Sistina 92",
+                                            "gmaps": "https://www.google.it/maps/place/Piccadilly+0+-+12/@41.9049959,12.4854416,15z/data=!4m2!3m1!1s0x0:0x594f05fe9710813a?ved=2ahUKEwiEnNT5o8feAhWMyIUKHQ6TAtsQ_BIwCnoECAAQCA",
+                                            "description": "A pochi passi dal Teatro Sistina, Piccadilly è una boutique specializzata in abbigliamento per bambini, molto amata dalle famiglie romane per gli acquisti in occasione di eventi speciali. Da generazioni, la clientela locale sceglie questo indirizzo per trovare capi ricercati: dai cappottini con collo in velluto ai kilt, fino alle tutine più particolari per i più piccoli."
+                                        },
+                                        "shop_6": {
+                                            "title": "Nia",
+                                            "address": "Via Vittoria 48",
+                                            "gmaps": "https://www.google.it/maps/place/Nia/@41.906972,12.480022,15z/data=!4m5!3m4!1s0x0:0x377207856b6a66c1!8m2!3d41.906972!4d12.480022",
+                                            "description": "Da oltre 30 anni, Nia è un indirizzo di riferimento per una clientela internazionale alla ricerca di uno shopping ricercato nel cuore di Roma. Situata in una dimora storica di Via Vittoria, questa boutique propone una selezione di abbigliamento, capi sartoriali, marchi affermati e brand emergenti."
+                                        },
+                                        "art_1": {
+                                            "title": "Appia Antica",
+                                            "address": "Via Appia Antica",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Appia+Antica,+Rome",
+                                            "description": "L'Appia Antica, conosciuta anche come la Regina Viarum, è un tratto di storia romana a cielo aperto, costellato di rovine, antiche dimore e catacombe. Una passeggiata nel suo parco archeologico e naturale è il modo perfetto per concedersi una pausa dal ritmo frenetico del centro città. Mausolei, sepolcri, torri e tombe raccontano ancora oggi la grandezza dell'antica Roma, in uno scenario davvero unico."
+                                        },
+                                        "art_2": {
+                                            "title": "Chiesa di Sant'Ignazio di Loyola, Chiesa del Gesù e Basilica di San Clemente",
+                                            "address": "Via del Caravita 8, Via degli Astalli 16 e Via Labicana 95",
+                                            "gmaps": "https://www.google.com/maps/dir/Via+del+Caravita+8,+Roma/Via+degli+Astalli+16,+Roma/Via+Labicana+95,+Roma",
+                                            "description": "Roma conta oltre 900 chiese, ognuna con una storia e una bellezza tutte da scoprire. Se proprio non avete tempo per visitarle tutte, queste tre meritano sicuramente di essere incluse nel vostro itinerario, per scoprire il patrimonio artistico e architettonico della città."
+                                        },
+                                        "art_3": {
+                                            "title": "Galleria Doria Pamphilj",
+                                            "address": "Via del Corso 305",
+                                            "gmaps": "https://www.google.com/maps/place/Via+del+Corso,+305,+00186+Roma+RM/@41.8979852,12.4793733,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604d7bec6b2d:0x2ac7cd7b13459297!8m2!3d41.8979852!4d12.481562",
+                                            "description": "All'interno di Palazzo Doria Pamphilj si nasconde una delle collezioni d'arte private più straordinarie di Roma. Dipinti, arredi e sculture di grande valore accompagnano i visitatori in un viaggio tra secoli di storia e bellezza. Il nostro consiglio? Fermatevi a osservare i nomi degli artisti: vi imbatterete in nomi davvero illustri, come Tintoretto, Tiziano, Raffaello, Caravaggio, Bernini e Velázquez."
+                                        },
+                                        "art_4": {
+                                            "title": "Palazzo Altemps",
+                                            "address": "Piazza S. Apollinare 46",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+di+S.+Apollinare,+46,+00186+Roma+RM/@41.9011206,12.470908,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6050700a6d89:0x15fba8a6cb300dfa!8m2!3d41.9011206!4d12.4730967",
+                                            "description": "A pochi passi da Piazza Navona, Palazzo Altemps ospita una delle quattro sedi del Museo Nazionale Romano. Questo magnifico palazzo storico, con i suoi ambienti ricchi di fascino, custodisce una straordinaria collezione di sculture antiche e racconta la storia del collezionismo tra Rinascimento ed età moderna."
+                                        },
+                                        "art_5": {
+                                            "title": "Vicus Caprarius",
+                                            "address": "Vicolo del Puttarello 25",
+                                            "gmaps": "https://www.google.com/maps/place/Vicolo+del+Puttarello,+25,+00187+Roma+RM/@41.9003924,12.4818893,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ad2afddf89:0xc30ffa7ea5a0c5c3!8m2!3d41.9003924!4d12.484078",
+                                            "description": "Sotto le strade del quartiere di Trevi si nasconde un mondo tutto da esplorare. Il Vicus Caprarius è un'affascinante area archeologica sotterranea che permette di attraversare diverse epoche della storia di Roma. A pochi passi dalla celebre Fontana di Trevi, questo percorso svela un volto inaspettato della città. Un'esperienza insolita da non perdere, anche per chi pensa di conoscere bene Roma."
+                                        },
+                                        "art_6": {
+                                            "title": "Palazzo Valentini",
+                                            "address": "Via Quattro Novembre 119a",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Quattro+Novembre+119a,+Rome",
+                                            "description": "A pochi passi dalla Colonna Traiana, Palazzo Valentini è uno storico edificio rinascimentale che custodisce un tesoro nascosto. Costruito nel XVI secolo, oggi ospita uffici istituzionali e un'affascinante area archeologica sotterranea, dove è possibile ammirare i resti di antiche domus romane."
+                                        },
+                                        "art_7": {
+                                            "title": "Basilica di San Pietro in Vincoli",
+                                            "address": "Piazza di San Pietro in Vincoli 4/A",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+di+San+Pietro+in+Vincoli+4/A,+Rome",
+                                            "description": "Fondata nel V secolo, la Basilica di San Pietro in Vincoli è una delle chiese più affascinanti di Roma. Ma il vero capolavoro da non perdere è il monumentale Mosè di Michelangelo, realizzato per la tomba di Papa Giulio II e considerato una delle opere più straordinarie del Rinascimento italiano."
+                                        }
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Icona di eat & drink"
+                        },
+                        {
+                            "title": "Shopping",
+                            "icon": "icons/zone_icon_2.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc8",
+                                            "title": "Shopping",
+                                            "childs": [
+                                                "shop_1",
+                                                "shop_2",
+                                                "shop_4",
+                                                "shop_5",
+                                                "shop_6"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "GRAN CAFFÈ LA CAFFETTIERA",
+                                            "address": "Piazza di Pietra 65",
+                                            "gmaps": "https://goo.gl/maps/GVKiGx2HGzT2",
+                                            "description": "Per una colazione con vista sul Tempio di Adriano. Al Gran Caffè vi aspetta il gusto autentico del caffè napoletano, nel cuore di Roma."
+                                        },
+                                        "eat_2": {
+                                            "title": "LA BUVETTE",
+                                            "address": "Via Vittoria 44",
+                                            "gmaps": "https://www.google.it/maps/place/La+Buvette/@41.9069026,12.4779593,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6055bd98a7a7:0x5e1a5e47da3e687e!8m2!3d41.9069026!4d12.4801533",
+                                            "description": "A pochi passi dal Crossing Condotti, nel cuore del centro storico di Roma, La Buvette è il luogo ideale per concedersi una piacevole colazione all’aperto. Fuori dai classici itinerari turistici, questo caffè offre un’autentica esperienza romana, tra prodotti di alta qualità, ottimo caffè e un servizio attento."
+                                        },
+                                        "eat_3": {
+                                            "title": "GINGER – SPAGNA",
+                                            "address": "Via Borgognona 43-46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Borgognona+43-46,+Rome",
+                                            "description": "Nascosto in una raffinata stradina parallela a Via dei Condotti, questo locale unisce un design minimalista a un'accogliente area con tavoli all'aperto. All'interno, pareti bianche e luminose fanno da sfondo a colorate esposizioni di frutta fresca, creando un'atmosfera rilassata e piacevole. È l'indirizzo ideale per chi cerca una colazione sana a Roma, con un menu ricco di smoothie, milkshake e tante altre proposte healthy."
+                                        },
+                                        "eat_4": {
+                                            "title": "CIAMPINI",
+                                            "address": "Piazza San Lorenzo in Lucina 29",
+                                            "gmaps": "https://www.google.it/maps/place/Ciampini+Roma/@41.9037414,12.4758413,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6056ab4baba9:0x4aac0f2340f1917!8m2!3d41.9037414!4d12.4780353",
+                                            "description": "È l’indirizzo giusto per assaggiare un autentico panino romano, proprio nel cuore della città. A pochi passi da Palazzo Montecitorio, sede della Camera dei Deputati, questo locale è spesso animato da una vivace folla di turisti e politici, in fila per concedersi una pausa pranzo veloce e gustosa."
+                                        },
+                                        "eat_5": {
+                                            "title": "FATA MORGANA – CROCE",
+                                            "address": "Via della Croce 46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+46,+Rome",
+                                            "description": "Tra le migliori gelaterie artigianali del centro di Roma, è una tappa da non perdere per chi ama sperimentare gusti insoliti e abbinamenti sorprendenti. Dai coni aromatizzati alla foglia di tabacco ai gusti al riso nero, panettone, lavanda o rosmarino, qui la tradizione lascia spazio alla creatività. Il nostro consiglio? Lasciatevi tentare dai gusti più originali e poi fateci sapere qual è il vostro preferito!"
+                                        },
+                                        "eat_6": {
+                                            "title": "IL FORNAIO DELLA SARDEGNA",
+                                            "address": "Via delle Carrozze 85",
+                                            "gmaps": "https://www.google.com/maps/search/Via+delle+Carrozze+85,+Rome",
+                                            "description": "Informale, genuino e tutto da scoprire: questo indirizzo è perfetto per una pausa veloce, senza rinunciare ai sapori autentici. Qui si possono gustare focacce artigianali, pizze croccanti, taglieri della tradizione sarda con salumi e formaggi tipici, accompagnati da una selezione di vini e dolci appena sfornati. Un insieme di sapori e profumi che evoca il calore della cucina di casa e le tradizioni familiari."
+                                        },
+                                        "eat_7": {
+                                            "title": "GINGER – CORTE LAICA",
+                                            "address": "Via Del Corso 173",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Corso+173,+Rome",
+                                            "description": "All’interno del magnifico Palazzo Raggi, questo locale dal design ricercato è il posto ideale per una pausa pranzo all’insegna del gusto e del benessere. Il menu propone piatti freschi e genuini, dalle bowl ricche di ingredienti alle insalate, fino alle pietanze calde dai sapori mediterranei, preparate con prodotti biologici e di stagione."
+                                        },
+                                        "eat_8": {
+                                            "title": "DILLÀ",
+                                            "address": "Via Mario de' Fiori 41",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+41,+Rome",
+                                            "description": "A pochi passi dal Crossing Condotti, Dillà è un ristorante intimo e accogliente, con un menu ricercato e un’atmosfera elegante. A pranzo propone antipasti sfiziosi, primi piatti di pasta ispirati alla tradizione romana e mediterranea, gustose portate di carne e pesce e creazioni stagionali più originali, preparate con ingredienti freschi."
+                                        },
+                                        "eat_9": {
+                                            "title": "Antica Enoteca",
+                                            "address": "Via della Croce 76/b",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+76/b,+Rome",
+                                            "description": "Nel cuore dei vicoli del centro storico di Roma, questo caratteristico wine bar è il posto giusto per assaporare la cucina tradizionale romana e scoprire un'ampia selezione di vini. A rendere l'esperienza ancora più speciale è il personale, apprezzato per la sua autentica ospitalità e capace di trasmettere tutto il calore di un locale dal fascino senza tempo, molto amato da romani e turisti."
+                                        },
+                                        "eat_10": {
+                                            "title": "SALOTTO 42",
+                                            "address": "Piazza di Pietra 42",
+                                            "gmaps": "https://www.google.it/maps/place/Salotto42/@41.900114,12.477109,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60523e52dbb3:0xaedd4cc9aa4c2adc!8m2!3d41.900114!4d12.479303",
+                                            "description": "Un indirizzo perfetto per concedersi un aperitivo romano nel cuore della città. Qui, nelle prime ore della sera, è facile incontrare volti noti della scena romana, riuniti per un drink a fine giornata. Gli interni, ispirati al fascino del passato, mescolano arredi degli anni Venti e Cinquanta, creando un'atmosfera dal carattere unico. Prendetevi il vostro tempo, ordinate un aperitivo e godetevi la vista sul Tempio di Adriano."
+                                        },
+                                        "eat_11": {
+                                            "title": "SETTIMO",
+                                            "address": "Via Lombardia 47",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Lombardia+47,+Rome",
+                                            "description": "Al settimo piano del Sofitel Villa Borghese, questo elegante rooftop bar e ristorante regala una delle viste più spettacolari di Roma. Lasciatevi conquistare da un cocktail signature, un calice di vino pregiato o un classico Spritz, mentre il sole tramonta sulla città, sui giardini di Villa Borghese e sulla cupola di San Pietro, all'orizzonte. La cornice perfetta per un aperitivo panoramico a Roma."
+                                        },
+                                        "eat_12": {
+                                            "title": "GIGI RIGOLATTO",
+                                            "address": "Piazza della Minerva 69",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Minerva+69,+Rome",
+                                            "description": "Situato sulla terrazza dell'hotel Orient Express La Minerva, questo rooftop unisce una proposta gastronomica raffinata a una vista straordinaria sulla Città Eterna e sulla cupola del Pantheon. La carta dei cocktail esplora il mondo della mixology contemporanea, con creazioni originali e sorprendenti, da assaporare e da scoprire."
+                                        },
+                                        "eat_13": {
+                                            "title": "Molto",
+                                            "address": "Viale dei Parioli 122",
+                                            "gmaps": "https://www.google.it/maps/place/Molto/@41.927664,12.484235,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61202efd354b:0xc33da1e6e2b7f2be!8m2!3d41.927664!4d12.486429",
+                                            "description": "Con un'atmosfera elegante e ricercata, Molto è un'ottima scelta per chi desidera concedersi un'esperienza gastronomica di alto livello a Roma. Il ristorante è specializzato in piatti preparati al girarrosto, con una selezione che spazia dal pollo ruspante al coniglio, dall'anatra al maialino da latte, fino alla selvaggina, alla quaglia e al cosciotto d'agnello."
+                                        },
+                                        "eat_14": {
+                                            "title": "Renato e Luisa",
+                                            "address": "Via dei Barbieri 25",
+                                            "gmaps": "https://www.google.it/maps/place/Renato+e+Luisa+Quelli+della+Taverna/@41.8953127,12.473552,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604ede567681:0xe789e5f097687196!8m2!3d41.8953127!4d12.475746",
+                                            "description": "Da Renato e Luisa si respira un'atmosfera informale e familiare. Qui i sapori della tradizione e le antiche ricette vengono reinterpretati con leggerezza e creatività, senza perdere la loro autenticità. Prendetevi il tempo di assaporare le specialità di stagione, accompagnati da olio extravergine d'oliva, pane, grissini e dolci fatti in casa."
+                                        },
+                                        "eat_15": {
+                                            "title": "Il Gabriello",
+                                            "address": "Via Vittoria 51",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Vittoria+51,+Rome",
+                                            "description": "A pochi passi dal Crossing Condotti, il Gabriello è una trattoria accogliente dove la cucina italiana e mediterranea trova un'interpretazione autentica e ricca di gusto. I piatti si ispirano alla tradizione romana e ai sapori della costa, da gustare sotto le calde volte in mattoni, in un ambiente intimo e dal fascino autentico."
+                                        },
+                                        "eat_16": {
+                                            "title": "Ditirambo",
+                                            "address": "Piazza della Cancelleria 74",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Cancelleria+74,+Rome",
+                                            "description": "A due passi da Piazza Navona, Ditirambo è un indirizzo storico molto amato da chi cerca una cucina romana e italiana con un tocco ricercato. La pasta fatta in casa e gli ingredienti di stagione sono protagonisti del menu, mentre la carta dei vini propone un'attenta selezione di etichette italiane e internazionali."
+                                        },
+                                        "eat_17": {
+                                            "title": "Roscioli Salumeria con Cucina",
+                                            "address": "Via del Giubbonari 21",
+                                            "gmaps": "https://www.google.com/maps/search/Via+del+Giubbonari+21,+Rome",
+                                            "description": "Celebre salumeria con cucina a pochi passi da Campo de' Fiori, Roscioli è un indirizzo imperdibile per gli amanti della gastronomia romana. In un ambiente vivace e informale, si possono assaporare grandi classici come carbonara, amatriciana e cacio e pepe, preparati con particolare attenzione alla qualità delle materie prime. Qui la cucina tradizionale romana incontra una ricca selezione di salumi, formaggi e vini pregiati."
+                                        },
+                                        "eat_18": {
+                                            "title": "Nonna Betta",
+                                            "address": "Via Del Portico d'Ottavia 16",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Portico+d%27Ottavia+16,+Rome",
+                                            "description": "Nel cuore del Ghetto Ebraico di Roma, Nonna Betta porta in tavola i sapori autentici della tradizione ebraico-romanesca. Tra le specialità da provare spiccano i celebri carciofi alla giudia, fritti due volte e le reinterpretazioni kosher dei grandi classici romani, come la carbonara preparata con carne di manzo stagionata al posto del guanciale. Il menu propone anche altre specialità realizzate con ingredienti freschi, nel rispetto della tradizione kosher."
+                                        },
+                                        "eat_19": {
+                                            "title": "Gregory's",
+                                            "address": "Via Gregoriana 54/a",
+                                            "gmaps": "https://www.google.it/maps/place/Gregory%27s+Jazz+club/@41.904352,12.482958,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ab3dc7cc65:0xace20af2dc09bcc0!8m2!3d41.904352!4d12.485152",
+                                            "description": "Questo whisky bar nel cuore di Roma è il posto ideale per gli amanti della musica dal vivo. Ogni sera propone concerti e performance musicali di artisti diversi, per accompagnare un buon drink con le note della musica dal vivo."
+                                        },
+                                        "eat_20": {
+                                            "title": "LA MÉNAGÈRE",
+                                            "address": "Via Mario de' Fiori 98",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+98,+Rome",
+                                            "description": "A pochi minuti dal Crossing Condotti, La Ménagère è un locale cosmopolita che combina eleganza classica e stile contemporaneo. Perfetto per un drink dopo cena, propone cocktail creativi, musica di sottofondo e una boutique ricercata con oggetti per la casa, libri e composizioni floreali. Un luogo tutto da esplorare, dove design, gusto e atmosfera si incontrano."
+                                        },
+                                        "eat_21": {
+                                            "title": "IL MARGUTTA VEGGY FOOD & ART",
+                                            "address": "Via Margutta 118",
+                                            "gmaps": "https://www.google.it/maps/place/Il+Margutta+veggy+food+%26+art/@41.909483,12.476181,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60ff4ae485db:0xa5d648bb92d279dc!8m2!3d41.909483!4d12.478375",
+                                            "description": "Il Margutta è una vera istituzione della cucina vegetariana a Roma, con una storia che inizia nel 1979. Si trova in Via Margutta, una delle strade più suggestive della città, conosciuta per i suoi antiquari, le gallerie d'arte e gli atelier degli artisti."
+                                        },
+                                        "shop_1": {
+                                            "title": "Antica Barberia Peppino",
+                                            "address": "Via della Vite 64",
+                                            "gmaps": "https://www.google.it/maps/place/Antica+Barberia/@41.904075,12.4798031,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60547c19eb01:0xcb1327c80ec993e1!8m2!3d41.904075!4d12.4819918",
+                                            "description": "Una barberia storica, attiva dal 1957, a pochi passi da Piazza di Spagna. È qui che la tradizione dell'arte del barbiere incontra lo stile romano: un indirizzo amato anche dalla nobiltà della città, per concedersi un taglio di capelli o una modellatura della barba."
+                                        },
+                                        "shop_2": {
+                                            "title": "Antico Forno Roscioli",
+                                            "address": "Via dei Chiavari 34",
+                                            "gmaps": "https://www.google.it/maps/place/Antico+Forno+Roscioli/@41.8945658,12.4742452,15z/data=!4m5!3m4!1s0x0:0xefe9c24bc22bb313!8m2!3d41.8945658!4d12.4742452",
+                                            "description": "Tra i forni storici di Roma, l'Antico Forno Roscioli è una tappa imperdibile per gli amanti della tradizione gastronomica romana. La sua specialità? La celebre pizza rossa romana, sottile e fragrante. La qualità dei prodotti è ciò che rende questo indirizzo speciale: una volta provato, sarà difficile non tornarci!"
+                                        },
+                                        "shop_3": {
+                                            "title": "Salsamenteria fratelli Fabbi",
+                                            "address": "Via della Croce 27",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Croce,+27,+00187+Roma+RM/@41.9082933,12.4651016,17z/data=!4m5!3m4!1s0x132f6055b113eeff:0x2707f83b3eb0e4ea!8m2!3d41.9062316!4d12.4801036",
+                                            "description": "Stock up on gourmet meats, cheeses, truffles and much more at the Salsamenteria fratelli Fabbi."
+                                        },
+                                        "shop_4": {
+                                            "title": "Castroni",
+                                            "address": "Via Cola di Rienzo 196",
+                                            "gmaps": "https://www.google.it/maps/place/Castroni/@41.9073405,12.4631382,15z/data=!4m2!3m1!1s0x0:0xf5aebb0887274504?ved=2ahUKEwiUxZWD3MfeAhVRJBoKHd1lCysQ_BIwCnoECAAQCA",
+                                            "description": "Dal 1932, Castroni porta a Roma sapori e specialità da tutto il mondo. Caffè appena tostato, oli, vini, prodotti esotici, dolci, tè, bevande e liquori: è uno dei negozi di gastronomia più iconici della città. Se siete alla ricerca di un souvenir gourmet da portare a casa, Gérald e Francesco saranno felici di consigliarvi e aiutarvi a scegliere qualcosa di speciale."
+                                        },
+                                        "shop_5": {
+                                            "title": "Piccadilly",
+                                            "address": "Via Sistina 92",
+                                            "gmaps": "https://www.google.it/maps/place/Piccadilly+0+-+12/@41.9049959,12.4854416,15z/data=!4m2!3m1!1s0x0:0x594f05fe9710813a?ved=2ahUKEwiEnNT5o8feAhWMyIUKHQ6TAtsQ_BIwCnoECAAQCA",
+                                            "description": "A pochi passi dal Teatro Sistina, Piccadilly è una boutique specializzata in abbigliamento per bambini, molto amata dalle famiglie romane per gli acquisti in occasione di eventi speciali. Da generazioni, la clientela locale sceglie questo indirizzo per trovare capi ricercati: dai cappottini con collo in velluto ai kilt, fino alle tutine più particolari per i più piccoli."
+                                        },
+                                        "shop_6": {
+                                            "title": "Nia",
+                                            "address": "Via Vittoria 48",
+                                            "gmaps": "https://www.google.it/maps/place/Nia/@41.906972,12.480022,15z/data=!4m5!3m4!1s0x0:0x377207856b6a66c1!8m2!3d41.906972!4d12.480022",
+                                            "description": "Da oltre 30 anni, Nia è un indirizzo di riferimento per una clientela internazionale alla ricerca di uno shopping ricercato nel cuore di Roma. Situata in una dimora storica di Via Vittoria, questa boutique propone una selezione di abbigliamento, capi sartoriali, marchi affermati e brand emergenti."
+                                        },
+                                        "art_1": {
+                                            "title": "Appia Antica",
+                                            "address": "Via Appia Antica",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Appia+Antica,+Rome",
+                                            "description": "L'Appia Antica, conosciuta anche come la Regina Viarum, è un tratto di storia romana a cielo aperto, costellato di rovine, antiche dimore e catacombe. Una passeggiata nel suo parco archeologico e naturale è il modo perfetto per concedersi una pausa dal ritmo frenetico del centro città. Mausolei, sepolcri, torri e tombe raccontano ancora oggi la grandezza dell'antica Roma, in uno scenario davvero unico."
+                                        },
+                                        "art_2": {
+                                            "title": "Chiesa di Sant'Ignazio di Loyola, Chiesa del Gesù e Basilica di San Clemente",
+                                            "address": "Via del Caravita 8, Via degli Astalli 16 e Via Labicana 95",
+                                            "gmaps": "https://www.google.com/maps/dir/Via+del+Caravita+8,+Roma/Via+degli+Astalli+16,+Roma/Via+Labicana+95,+Roma",
+                                            "description": "Roma conta oltre 900 chiese, ognuna con una storia e una bellezza tutte da scoprire. Se proprio non avete tempo per visitarle tutte, queste tre meritano sicuramente di essere incluse nel vostro itinerario, per scoprire il patrimonio artistico e architettonico della città."
+                                        },
+                                        "art_3": {
+                                            "title": "Galleria Doria Pamphilj",
+                                            "address": "Via del Corso 305",
+                                            "gmaps": "https://www.google.com/maps/place/Via+del+Corso,+305,+00186+Roma+RM/@41.8979852,12.4793733,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604d7bec6b2d:0x2ac7cd7b13459297!8m2!3d41.8979852!4d12.481562",
+                                            "description": "All'interno di Palazzo Doria Pamphilj si nasconde una delle collezioni d'arte private più straordinarie di Roma. Dipinti, arredi e sculture di grande valore accompagnano i visitatori in un viaggio tra secoli di storia e bellezza. Il nostro consiglio? Fermatevi a osservare i nomi degli artisti: vi imbatterete in nomi davvero illustri, come Tintoretto, Tiziano, Raffaello, Caravaggio, Bernini e Velázquez."
+                                        },
+                                        "art_4": {
+                                            "title": "Palazzo Altemps",
+                                            "address": "Piazza S. Apollinare 46",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+di+S.+Apollinare,+46,+00186+Roma+RM/@41.9011206,12.470908,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6050700a6d89:0x15fba8a6cb300dfa!8m2!3d41.9011206!4d12.4730967",
+                                            "description": "A pochi passi da Piazza Navona, Palazzo Altemps ospita una delle quattro sedi del Museo Nazionale Romano. Questo magnifico palazzo storico, con i suoi ambienti ricchi di fascino, custodisce una straordinaria collezione di sculture antiche e racconta la storia del collezionismo tra Rinascimento ed età moderna."
+                                        },
+                                        "art_5": {
+                                            "title": "Vicus Caprarius",
+                                            "address": "Vicolo del Puttarello 25",
+                                            "gmaps": "https://www.google.com/maps/place/Vicolo+del+Puttarello,+25,+00187+Roma+RM/@41.9003924,12.4818893,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ad2afddf89:0xc30ffa7ea5a0c5c3!8m2!3d41.9003924!4d12.484078",
+                                            "description": "Sotto le strade del quartiere di Trevi si nasconde un mondo tutto da esplorare. Il Vicus Caprarius è un'affascinante area archeologica sotterranea che permette di attraversare diverse epoche della storia di Roma. A pochi passi dalla celebre Fontana di Trevi, questo percorso svela un volto inaspettato della città. Un'esperienza insolita da non perdere, anche per chi pensa di conoscere bene Roma."
+                                        },
+                                        "art_6": {
+                                            "title": "Palazzo Valentini",
+                                            "address": "Via Quattro Novembre 119a",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Quattro+Novembre+119a,+Rome",
+                                            "description": "A pochi passi dalla Colonna Traiana, Palazzo Valentini è uno storico edificio rinascimentale che custodisce un tesoro nascosto. Costruito nel XVI secolo, oggi ospita uffici istituzionali e un'affascinante area archeologica sotterranea, dove è possibile ammirare i resti di antiche domus romane."
+                                        },
+                                        "art_7": {
+                                            "title": "Basilica di San Pietro in Vincoli",
+                                            "address": "Piazza di San Pietro in Vincoli 4/A",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+di+San+Pietro+in+Vincoli+4/A,+Rome",
+                                            "description": "Fondata nel V secolo, la Basilica di San Pietro in Vincoli è una delle chiese più affascinanti di Roma. Ma il vero capolavoro da non perdere è il monumentale Mosè di Michelangelo, realizzato per la tomba di Papa Giulio II e considerato una delle opere più straordinarie del Rinascimento italiano."
+                                        }
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Icona shopping"
+                        },
+                        {
+                            "title": "Arte & Cultura",
+                            "icon": "icons/zone_icon_3.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc9",
+                                            "title": "Arte & Cultura",
+                                            "childs": [
+                                                "art_1",
+                                                "art_2",
+                                                "art_3",
+                                                "art_4",
+                                                "art_5",
+                                                "art_6",
+                                                "art_7"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "GRAN CAFFÈ LA CAFFETTIERA",
+                                            "address": "Piazza di Pietra 65",
+                                            "gmaps": "https://goo.gl/maps/GVKiGx2HGzT2",
+                                            "description": "Per una colazione con vista sul Tempio di Adriano. Al Gran Caffè vi aspetta il gusto autentico del caffè napoletano, nel cuore di Roma."
+                                        },
+                                        "eat_2": {
+                                            "title": "LA BUVETTE",
+                                            "address": "Via Vittoria 44",
+                                            "gmaps": "https://www.google.it/maps/place/La+Buvette/@41.9069026,12.4779593,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6055bd98a7a7:0x5e1a5e47da3e687e!8m2!3d41.9069026!4d12.4801533",
+                                            "description": "A pochi passi dal Crossing Condotti, nel cuore del centro storico di Roma, La Buvette è il luogo ideale per concedersi una piacevole colazione all’aperto. Fuori dai classici itinerari turistici, questo caffè offre un’autentica esperienza romana, tra prodotti di alta qualità, ottimo caffè e un servizio attento."
+                                        },
+                                        "eat_3": {
+                                            "title": "GINGER – SPAGNA",
+                                            "address": "Via Borgognona 43-46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Borgognona+43-46,+Rome",
+                                            "description": "Nascosto in una raffinata stradina parallela a Via dei Condotti, questo locale unisce un design minimalista a un'accogliente area con tavoli all'aperto. All'interno, pareti bianche e luminose fanno da sfondo a colorate esposizioni di frutta fresca, creando un'atmosfera rilassata e piacevole. È l'indirizzo ideale per chi cerca una colazione sana a Roma, con un menu ricco di smoothie, milkshake e tante altre proposte healthy."
+                                        },
+                                        "eat_4": {
+                                            "title": "CIAMPINI",
+                                            "address": "Piazza San Lorenzo in Lucina 29",
+                                            "gmaps": "https://www.google.it/maps/place/Ciampini+Roma/@41.9037414,12.4758413,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6056ab4baba9:0x4aac0f2340f1917!8m2!3d41.9037414!4d12.4780353",
+                                            "description": "È l’indirizzo giusto per assaggiare un autentico panino romano, proprio nel cuore della città. A pochi passi da Palazzo Montecitorio, sede della Camera dei Deputati, questo locale è spesso animato da una vivace folla di turisti e politici, in fila per concedersi una pausa pranzo veloce e gustosa."
+                                        },
+                                        "eat_5": {
+                                            "title": "FATA MORGANA – CROCE",
+                                            "address": "Via della Croce 46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+46,+Rome",
+                                            "description": "Tra le migliori gelaterie artigianali del centro di Roma, è una tappa da non perdere per chi ama sperimentare gusti insoliti e abbinamenti sorprendenti. Dai coni aromatizzati alla foglia di tabacco ai gusti al riso nero, panettone, lavanda o rosmarino, qui la tradizione lascia spazio alla creatività. Il nostro consiglio? Lasciatevi tentare dai gusti più originali e poi fateci sapere qual è il vostro preferito!"
+                                        },
+                                        "eat_6": {
+                                            "title": "IL FORNAIO DELLA SARDEGNA",
+                                            "address": "Via delle Carrozze 85",
+                                            "gmaps": "https://www.google.com/maps/search/Via+delle+Carrozze+85,+Rome",
+                                            "description": "Informale, genuino e tutto da scoprire: questo indirizzo è perfetto per una pausa veloce, senza rinunciare ai sapori autentici. Qui si possono gustare focacce artigianali, pizze croccanti, taglieri della tradizione sarda con salumi e formaggi tipici, accompagnati da una selezione di vini e dolci appena sfornati. Un insieme di sapori e profumi che evoca il calore della cucina di casa e le tradizioni familiari."
+                                        },
+                                        "eat_7": {
+                                            "title": "GINGER – CORTE LAICA",
+                                            "address": "Via Del Corso 173",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Corso+173,+Rome",
+                                            "description": "All’interno del magnifico Palazzo Raggi, questo locale dal design ricercato è il posto ideale per una pausa pranzo all’insegna del gusto e del benessere. Il menu propone piatti freschi e genuini, dalle bowl ricche di ingredienti alle insalate, fino alle pietanze calde dai sapori mediterranei, preparate con prodotti biologici e di stagione."
+                                        },
+                                        "eat_8": {
+                                            "title": "DILLÀ",
+                                            "address": "Via Mario de' Fiori 41",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+41,+Rome",
+                                            "description": "A pochi passi dal Crossing Condotti, Dillà è un ristorante intimo e accogliente, con un menu ricercato e un’atmosfera elegante. A pranzo propone antipasti sfiziosi, primi piatti di pasta ispirati alla tradizione romana e mediterranea, gustose portate di carne e pesce e creazioni stagionali più originali, preparate con ingredienti freschi."
+                                        },
+                                        "eat_9": {
+                                            "title": "Antica Enoteca",
+                                            "address": "Via della Croce 76/b",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+76/b,+Rome",
+                                            "description": "Nel cuore dei vicoli del centro storico di Roma, questo caratteristico wine bar è il posto giusto per assaporare la cucina tradizionale romana e scoprire un'ampia selezione di vini. A rendere l'esperienza ancora più speciale è il personale, apprezzato per la sua autentica ospitalità e capace di trasmettere tutto il calore di un locale dal fascino senza tempo, molto amato da romani e turisti."
+                                        },
+                                        "eat_10": {
+                                            "title": "SALOTTO 42",
+                                            "address": "Piazza di Pietra 42",
+                                            "gmaps": "https://www.google.it/maps/place/Salotto42/@41.900114,12.477109,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60523e52dbb3:0xaedd4cc9aa4c2adc!8m2!3d41.900114!4d12.479303",
+                                            "description": "Un indirizzo perfetto per concedersi un aperitivo romano nel cuore della città. Qui, nelle prime ore della sera, è facile incontrare volti noti della scena romana, riuniti per un drink a fine giornata. Gli interni, ispirati al fascino del passato, mescolano arredi degli anni Venti e Cinquanta, creando un'atmosfera dal carattere unico. Prendetevi il vostro tempo, ordinate un aperitivo e godetevi la vista sul Tempio di Adriano."
+                                        },
+                                        "eat_11": {
+                                            "title": "SETTIMO",
+                                            "address": "Via Lombardia 47",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Lombardia+47,+Rome",
+                                            "description": "Al settimo piano del Sofitel Villa Borghese, questo elegante rooftop bar e ristorante regala una delle viste più spettacolari di Roma. Lasciatevi conquistare da un cocktail signature, un calice di vino pregiato o un classico Spritz, mentre il sole tramonta sulla città, sui giardini di Villa Borghese e sulla cupola di San Pietro, all'orizzonte. La cornice perfetta per un aperitivo panoramico a Roma."
+                                        },
+                                        "eat_12": {
+                                            "title": "GIGI RIGOLATTO",
+                                            "address": "Piazza della Minerva 69",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Minerva+69,+Rome",
+                                            "description": "Situato sulla terrazza dell'hotel Orient Express La Minerva, questo rooftop unisce una proposta gastronomica raffinata a una vista straordinaria sulla Città Eterna e sulla cupola del Pantheon. La carta dei cocktail esplora il mondo della mixology contemporanea, con creazioni originali e sorprendenti, da assaporare e da scoprire."
+                                        },
+                                        "eat_13": {
+                                            "title": "Molto",
+                                            "address": "Viale dei Parioli 122",
+                                            "gmaps": "https://www.google.it/maps/place/Molto/@41.927664,12.484235,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61202efd354b:0xc33da1e6e2b7f2be!8m2!3d41.927664!4d12.486429",
+                                            "description": "Con un'atmosfera elegante e ricercata, Molto è un'ottima scelta per chi desidera concedersi un'esperienza gastronomica di alto livello a Roma. Il ristorante è specializzato in piatti preparati al girarrosto, con una selezione che spazia dal pollo ruspante al coniglio, dall'anatra al maialino da latte, fino alla selvaggina, alla quaglia e al cosciotto d'agnello."
+                                        },
+                                        "eat_14": {
+                                            "title": "Renato e Luisa",
+                                            "address": "Via dei Barbieri 25",
+                                            "gmaps": "https://www.google.it/maps/place/Renato+e+Luisa+Quelli+della+Taverna/@41.8953127,12.473552,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604ede567681:0xe789e5f097687196!8m2!3d41.8953127!4d12.475746",
+                                            "description": "Da Renato e Luisa si respira un'atmosfera informale e familiare. Qui i sapori della tradizione e le antiche ricette vengono reinterpretati con leggerezza e creatività, senza perdere la loro autenticità. Prendetevi il tempo di assaporare le specialità di stagione, accompagnati da olio extravergine d'oliva, pane, grissini e dolci fatti in casa."
+                                        },
+                                        "eat_15": {
+                                            "title": "Il Gabriello",
+                                            "address": "Via Vittoria 51",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Vittoria+51,+Rome",
+                                            "description": "A pochi passi dal Crossing Condotti, il Gabriello è una trattoria accogliente dove la cucina italiana e mediterranea trova un'interpretazione autentica e ricca di gusto. I piatti si ispirano alla tradizione romana e ai sapori della costa, da gustare sotto le calde volte in mattoni, in un ambiente intimo e dal fascino autentico."
+                                        },
+                                        "eat_16": {
+                                            "title": "Ditirambo",
+                                            "address": "Piazza della Cancelleria 74",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Cancelleria+74,+Rome",
+                                            "description": "A due passi da Piazza Navona, Ditirambo è un indirizzo storico molto amato da chi cerca una cucina romana e italiana con un tocco ricercato. La pasta fatta in casa e gli ingredienti di stagione sono protagonisti del menu, mentre la carta dei vini propone un'attenta selezione di etichette italiane e internazionali."
+                                        },
+                                        "eat_17": {
+                                            "title": "Roscioli Salumeria con Cucina",
+                                            "address": "Via del Giubbonari 21",
+                                            "gmaps": "https://www.google.com/maps/search/Via+del+Giubbonari+21,+Rome",
+                                            "description": "Celebre salumeria con cucina a pochi passi da Campo de' Fiori, Roscioli è un indirizzo imperdibile per gli amanti della gastronomia romana. In un ambiente vivace e informale, si possono assaporare grandi classici come carbonara, amatriciana e cacio e pepe, preparati con particolare attenzione alla qualità delle materie prime. Qui la cucina tradizionale romana incontra una ricca selezione di salumi, formaggi e vini pregiati."
+                                        },
+                                        "eat_18": {
+                                            "title": "Nonna Betta",
+                                            "address": "Via Del Portico d'Ottavia 16",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Portico+d%27Ottavia+16,+Rome",
+                                            "description": "Nel cuore del Ghetto Ebraico di Roma, Nonna Betta porta in tavola i sapori autentici della tradizione ebraico-romanesca. Tra le specialità da provare spiccano i celebri carciofi alla giudia, fritti due volte e le reinterpretazioni kosher dei grandi classici romani, come la carbonara preparata con carne di manzo stagionata al posto del guanciale. Il menu propone anche altre specialità realizzate con ingredienti freschi, nel rispetto della tradizione kosher."
+                                        },
+                                        "eat_19": {
+                                            "title": "Gregory's",
+                                            "address": "Via Gregoriana 54/a",
+                                            "gmaps": "https://www.google.it/maps/place/Gregory%27s+Jazz+club/@41.904352,12.482958,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ab3dc7cc65:0xace20af2dc09bcc0!8m2!3d41.904352!4d12.485152",
+                                            "description": "Questo whisky bar nel cuore di Roma è il posto ideale per gli amanti della musica dal vivo. Ogni sera propone concerti e performance musicali di artisti diversi, per accompagnare un buon drink con le note della musica dal vivo."
+                                        },
+                                        "eat_20": {
+                                            "title": "LA MÉNAGÈRE",
+                                            "address": "Via Mario de' Fiori 98",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+98,+Rome",
+                                            "description": "A pochi minuti dal Crossing Condotti, La Ménagère è un locale cosmopolita che combina eleganza classica e stile contemporaneo. Perfetto per un drink dopo cena, propone cocktail creativi, musica di sottofondo e una boutique ricercata con oggetti per la casa, libri e composizioni floreali. Un luogo tutto da esplorare, dove design, gusto e atmosfera si incontrano."
+                                        },
+                                        "eat_21": {
+                                            "title": "IL MARGUTTA VEGGY FOOD & ART",
+                                            "address": "Via Margutta 118",
+                                            "gmaps": "https://www.google.it/maps/place/Il+Margutta+veggy+food+%26+art/@41.909483,12.476181,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60ff4ae485db:0xa5d648bb92d279dc!8m2!3d41.909483!4d12.478375",
+                                            "description": "Il Margutta è una vera istituzione della cucina vegetariana a Roma, con una storia che inizia nel 1979. Si trova in Via Margutta, una delle strade più suggestive della città, conosciuta per i suoi antiquari, le gallerie d'arte e gli atelier degli artisti."
+                                        },
+                                        "shop_1": {
+                                            "title": "Antica Barberia Peppino",
+                                            "address": "Via della Vite 64",
+                                            "gmaps": "https://www.google.it/maps/place/Antica+Barberia/@41.904075,12.4798031,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60547c19eb01:0xcb1327c80ec993e1!8m2!3d41.904075!4d12.4819918",
+                                            "description": "Una barberia storica, attiva dal 1957, a pochi passi da Piazza di Spagna. È qui che la tradizione dell'arte del barbiere incontra lo stile romano: un indirizzo amato anche dalla nobiltà della città, per concedersi un taglio di capelli o una modellatura della barba."
+                                        },
+                                        "shop_2": {
+                                            "title": "Antico Forno Roscioli",
+                                            "address": "Via dei Chiavari 34",
+                                            "gmaps": "https://www.google.it/maps/place/Antico+Forno+Roscioli/@41.8945658,12.4742452,15z/data=!4m5!3m4!1s0x0:0xefe9c24bc22bb313!8m2!3d41.8945658!4d12.4742452",
+                                            "description": "Tra i forni storici di Roma, l'Antico Forno Roscioli è una tappa imperdibile per gli amanti della tradizione gastronomica romana. La sua specialità? La celebre pizza rossa romana, sottile e fragrante. La qualità dei prodotti è ciò che rende questo indirizzo speciale: una volta provato, sarà difficile non tornarci!"
+                                        },
+                                        "shop_3": {
+                                            "title": "Salsamenteria fratelli Fabbi",
+                                            "address": "Via della Croce 27",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Croce,+27,+00187+Roma+RM/@41.9082933,12.4651016,17z/data=!4m5!3m4!1s0x132f6055b113eeff:0x2707f83b3eb0e4ea!8m2!3d41.9062316!4d12.4801036",
+                                            "description": "Stock up on gourmet meats, cheeses, truffles and much more at the Salsamenteria fratelli Fabbi."
+                                        },
+                                        "shop_4": {
+                                            "title": "Castroni",
+                                            "address": "Via Cola di Rienzo 196",
+                                            "gmaps": "https://www.google.it/maps/place/Castroni/@41.9073405,12.4631382,15z/data=!4m2!3m1!1s0x0:0xf5aebb0887274504?ved=2ahUKEwiUxZWD3MfeAhVRJBoKHd1lCysQ_BIwCnoECAAQCA",
+                                            "description": "Dal 1932, Castroni porta a Roma sapori e specialità da tutto il mondo. Caffè appena tostato, oli, vini, prodotti esotici, dolci, tè, bevande e liquori: è uno dei negozi di gastronomia più iconici della città. Se siete alla ricerca di un souvenir gourmet da portare a casa, Gérald e Francesco saranno felici di consigliarvi e aiutarvi a scegliere qualcosa di speciale."
+                                        },
+                                        "shop_5": {
+                                            "title": "Piccadilly",
+                                            "address": "Via Sistina 92",
+                                            "gmaps": "https://www.google.it/maps/place/Piccadilly+0+-+12/@41.9049959,12.4854416,15z/data=!4m2!3m1!1s0x0:0x594f05fe9710813a?ved=2ahUKEwiEnNT5o8feAhWMyIUKHQ6TAtsQ_BIwCnoECAAQCA",
+                                            "description": "A pochi passi dal Teatro Sistina, Piccadilly è una boutique specializzata in abbigliamento per bambini, molto amata dalle famiglie romane per gli acquisti in occasione di eventi speciali. Da generazioni, la clientela locale sceglie questo indirizzo per trovare capi ricercati: dai cappottini con collo in velluto ai kilt, fino alle tutine più particolari per i più piccoli."
+                                        },
+                                        "shop_6": {
+                                            "title": "Nia",
+                                            "address": "Via Vittoria 48",
+                                            "gmaps": "https://www.google.it/maps/place/Nia/@41.906972,12.480022,15z/data=!4m5!3m4!1s0x0:0x377207856b6a66c1!8m2!3d41.906972!4d12.480022",
+                                            "description": "Da oltre 30 anni, Nia è un indirizzo di riferimento per una clientela internazionale alla ricerca di uno shopping ricercato nel cuore di Roma. Situata in una dimora storica di Via Vittoria, questa boutique propone una selezione di abbigliamento, capi sartoriali, marchi affermati e brand emergenti."
+                                        },
+                                        "art_1": {
+                                            "title": "Appia Antica",
+                                            "address": "Via Appia Antica",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Appia+Antica,+Rome",
+                                            "description": "L'Appia Antica, conosciuta anche come la Regina Viarum, è un tratto di storia romana a cielo aperto, costellato di rovine, antiche dimore e catacombe. Una passeggiata nel suo parco archeologico e naturale è il modo perfetto per concedersi una pausa dal ritmo frenetico del centro città. Mausolei, sepolcri, torri e tombe raccontano ancora oggi la grandezza dell'antica Roma, in uno scenario davvero unico."
+                                        },
+                                        "art_2": {
+                                            "title": "Chiesa di Sant'Ignazio di Loyola, Chiesa del Gesù e Basilica di San Clemente",
+                                            "address": "Via del Caravita 8, Via degli Astalli 16 e Via Labicana 95",
+                                            "gmaps": "https://www.google.com/maps/dir/Via+del+Caravita+8,+Roma/Via+degli+Astalli+16,+Roma/Via+Labicana+95,+Roma",
+                                            "description": "Roma conta oltre 900 chiese, ognuna con una storia e una bellezza tutte da scoprire. Se proprio non avete tempo per visitarle tutte, queste tre meritano sicuramente di essere incluse nel vostro itinerario, per scoprire il patrimonio artistico e architettonico della città."
+                                        },
+                                        "art_3": {
+                                            "title": "Galleria Doria Pamphilj",
+                                            "address": "Via del Corso 305",
+                                            "gmaps": "https://www.google.com/maps/place/Via+del+Corso,+305,+00186+Roma+RM/@41.8979852,12.4793733,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604d7bec6b2d:0x2ac7cd7b13459297!8m2!3d41.8979852!4d12.481562",
+                                            "description": "All'interno di Palazzo Doria Pamphilj si nasconde una delle collezioni d'arte private più straordinarie di Roma. Dipinti, arredi e sculture di grande valore accompagnano i visitatori in un viaggio tra secoli di storia e bellezza. Il nostro consiglio? Fermatevi a osservare i nomi degli artisti: vi imbatterete in nomi davvero illustri, come Tintoretto, Tiziano, Raffaello, Caravaggio, Bernini e Velázquez."
+                                        },
+                                        "art_4": {
+                                            "title": "Palazzo Altemps",
+                                            "address": "Piazza S. Apollinare 46",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+di+S.+Apollinare,+46,+00186+Roma+RM/@41.9011206,12.470908,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6050700a6d89:0x15fba8a6cb300dfa!8m2!3d41.9011206!4d12.4730967",
+                                            "description": "A pochi passi da Piazza Navona, Palazzo Altemps ospita una delle quattro sedi del Museo Nazionale Romano. Questo magnifico palazzo storico, con i suoi ambienti ricchi di fascino, custodisce una straordinaria collezione di sculture antiche e racconta la storia del collezionismo tra Rinascimento ed età moderna."
+                                        },
+                                        "art_5": {
+                                            "title": "Vicus Caprarius",
+                                            "address": "Vicolo del Puttarello 25",
+                                            "gmaps": "https://www.google.com/maps/place/Vicolo+del+Puttarello,+25,+00187+Roma+RM/@41.9003924,12.4818893,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ad2afddf89:0xc30ffa7ea5a0c5c3!8m2!3d41.9003924!4d12.484078",
+                                            "description": "Sotto le strade del quartiere di Trevi si nasconde un mondo tutto da esplorare. Il Vicus Caprarius è un'affascinante area archeologica sotterranea che permette di attraversare diverse epoche della storia di Roma. A pochi passi dalla celebre Fontana di Trevi, questo percorso svela un volto inaspettato della città. Un'esperienza insolita da non perdere, anche per chi pensa di conoscere bene Roma."
+                                        },
+                                        "art_6": {
+                                            "title": "Palazzo Valentini",
+                                            "address": "Via Quattro Novembre 119a",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Quattro+Novembre+119a,+Rome",
+                                            "description": "A pochi passi dalla Colonna Traiana, Palazzo Valentini è uno storico edificio rinascimentale che custodisce un tesoro nascosto. Costruito nel XVI secolo, oggi ospita uffici istituzionali e un'affascinante area archeologica sotterranea, dove è possibile ammirare i resti di antiche domus romane."
+                                        },
+                                        "art_7": {
+                                            "title": "Basilica di San Pietro in Vincoli",
+                                            "address": "Piazza di San Pietro in Vincoli 4/A",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+di+San+Pietro+in+Vincoli+4/A,+Rome",
+                                            "description": "Fondata nel V secolo, la Basilica di San Pietro in Vincoli è una delle chiese più affascinanti di Roma. Ma il vero capolavoro da non perdere è il monumentale Mosè di Michelangelo, realizzato per la tomba di Papa Giulio II e considerato una delle opere più straordinarie del Rinascimento italiano."
+                                        }
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Icona arte e cultura"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "title": "Cosa Fare a Roma: Ristoranti, Bar e Shopping | Crossing Condotti",
+    "meta": {
+        "description": "I nostri indirizzi preferiti a Roma: ristoranti, cocktail bar, boutique, negozi e luoghi da scoprire. Una guida selezionata dal team del Crossing Condotti.",
+        "og:title": "Cosa Fare a Roma: Ristoranti, Bar e Shopping | Crossing Condotti",
+        "og:description": "I nostri indirizzi preferiti a Roma: ristoranti, cocktail bar, boutique, negozi e luoghi da scoprire. Una guida selezionata dal team del Crossing Condotti."
+    }
+}

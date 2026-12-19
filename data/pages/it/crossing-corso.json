@@ -1,0 +1,290 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Crossing Corso"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Apartment</p>"
+                    },
+                    "image": {
+                        "filename": "corso_01.jpg",
+                        "description": "Crossing Corso | Apartment",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Il vostro pied-à-terre nel cuore di Roma."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Il Crossing Corso nasce dall'incontro tra l'intimità di una dimora privata e l'eccellenza dell'ospitalità firmata Crossing.<br><br>\nSituato in uno storico palazzo tutelato dalla Soprintendenza delle Belle Arti, a pochi passi da Via dei Condotti, il Crossing Corso offre il privilegio di vivere Roma con la libertà di una residenza senza rinunciare alle attenzioni di un hotel di charme.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "corso_02.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Affacciato sulla zona living, il soppalco è uno spazio ideale per concedersi una pausa, leggere un libro o rilassarsi dopo una giornata alla scoperta della città.</span>",
+                    "class": "sentence-wrapper  bordered-top"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "corso_03.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">La cucina completamente attrezzata offre la libertà di dedicarsi al piacere della preparazione, lasciandosi ispirare dai sapori autentici del mercato romano. E se invece desiderate semplicemente godervi il vostro soggiorno, il nostro Concierge sarà lieto di organizzare una cena privata con chef, che preparerà per voi un’esperienza gastronomica da assaporare comodamente nella privacy della vostra residenza. A voi la scelta: scoprire il piacere della cucina italiana o lasciarvi accompagnare da un’esperienza culinaria pensata per voi?</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "corso_04.jpg",
+                    "description": "Crossing Corso | Apartment"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>6 Adulti</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>65mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Layout",
+                    "html": "<p>Camera matrimoniale/Area Living /Soppalco/Cucina/Due bagni</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "corso_05.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "filename": "corso_06.jpg",
+                    "description": "Crossing Corso | Apartment"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "corso_07.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Eleganza e stile creano l’atmosfera, ma per dormire bene ci vuole qualcosa in più! Biancheria da letto di alta qualità, un ampio armadio in cui sistemare tutto ciò che avete portato con voi e la quiete del cortile interno su cui si affaccia la camera. A fine giornata, non vi resterà che tuffarvi nel letto: vi addormenterete prima ancora di rendervene conto.</span>",
+                    "class": "sentence-wrapper bordered-bottom _bordered-top"
+                },
+                {
+                    "filename": "corso_08.jpg",
+                    "description": "Crossing Corso | Apartment"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Crossing Corso Superior Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 123,
+                    "description": "Cassettone<br />in piuma di mogano &ndash; Sicilia<br />(1800)",
+                    "filename": "corso_01.svg"
+                },
+                {
+                    "id": 135,
+                    "description": "Charles &amp; Ray Eames<br />Elefante<br />(1945)",
+                    "filename": "corso_02.svg"
+                },
+                {
+                    "id": 134,
+                    "description": "Jaime Hayon<br />Lampada Formakami<br />(2015)",
+                    "filename": "corso_03.svg"
+                },
+                {
+                    "id": 137,
+                    "description": "Davide Groppi<br />Lampada Neuro<br />(2013)",
+                    "filename": "corso_04.svg"
+                },
+                {
+                    "id": 136,
+                    "description": "Jeff Fischer<br />Carta da parati Dune<br />Hermès",
+                    "filename": "corso_05.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Un omaggio alle lontane isole della Papua Nuova Guinea.</em>"
+            },
+            "image": {
+                "filename": "corso_09.jpg",
+                "description": "Un omaggio alle lontane isole della Papua Nuova Guinea.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm)",
+                "Ampio armadio",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Soggiorno con divano letto",
+                "Soppalco con due letti singoli futon",
+                "TV LCD 43” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Computer portatile e stampante",
+                "Cassaforte",
+                "Accesso gratuito a internet Wi-Fi"
+            ],
+            "items2": [
+                "Cucina con frigorifero, congelatore e bevande analcoliche gratuite",
+                "Forno e microonde",
+                "Lavastoviglie",
+                "Piano cottura a gas",
+                "Utensili da cucina e posate",
+                "Macchina da caffè Nespresso con funzione cappuccino",
+                "Bollitore",
+                "Snack dolci e salati",
+                "2x Bagno con doccia",
+                "Linea cortesia L’Occitane",
+                "Ciabatte e Accappatoi",
+                "Asciugacapelli e Scaldasalviette"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Crossing Corso Apartment a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_corso_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite l’appartamento Crossing Corso a due passi del Crossing Condotti, nel cuore di Roma. Soppalco, cucina e due bagni.",
+        "og:title": "Crossing Corso Apartment a Roma | Crossing Condotti",
+        "og:image": "crossing_corso_condotti.jpg",
+        "og:description": "Scoprite l’appartamento Crossing Corso a due passi del Crossing Condotti, nel cuore di Roma. Soppalco, cucina e due bagni."
+    }
+}

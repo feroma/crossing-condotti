@@ -78,6 +78,10 @@ export default {
   router: {
     base
   },
+  // Le camere nascoste dagli elenchi (hide: true) non vengono trovate dal crawler: le genero comunque
+  generate: {
+    routes: ['/borgognona', '/it/borgognona']
+  },
   robots: [
     {
       UserAgent: '*',

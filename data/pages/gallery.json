@@ -793,5 +793,11 @@
                 }
             ]
         }
-    ]
+    ],
+    "title": "Gallery | Crossing Condotti",
+    "meta": {
+        "description": "Discover Crossing Condotti through our gallery: rooms, suites, design details and spaces in the heart of Rome, near the Spanish Steps.",
+        "og:title": "Gallery | Crossing Condotti",
+        "og:description": "Discover Crossing Condotti through our gallery: rooms, suites, design details and spaces in the heart of Rome, near the Spanish Steps."
+    }
 }
