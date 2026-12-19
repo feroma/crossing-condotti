@@ -1234,9 +1234,9 @@
         "gmaps": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111"
     },
     "contacts": {
-        "phone": "<a href=\"tel:+3906920633\">+39 06.69920633</a>",
+        "phone": "<a href=\"tel:+390669920633\">+39 06 69920633</a>",
         "address": "<a href=\"https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111\" target=\"_blank\">Via Mario de' Fiori, 28<br>\r\n                  00187 - Rome, Italy</a>",
-        "whatsapp": "<a target=\"_blank\" href=\"https://wa.me/3906920633\">+39 06.69920633</a>",
+        "whatsapp": "<a target=\"_blank\" href=\"https://wa.me/390669920633\">+39 06 69920633</a>",
         "email": "<a href=\"mailto:info@crossingcondotti.com\">info@crossingcondotti.com</a>",
         "footer_labels": {
             "en": [

@@ -2,7 +2,8 @@
 let development = process.env.NODE_ENV !== 'production'
 
 
-let base = development ? '/' : '/crossing-condotti/'
+// Il sito è alla radice di www.crossingcondotti.it
+let base = '/'
 // Le immagini stanno in static/photos (stesse sottocartelle del vecchio _repo su stage72)
 let imageBaseUrl = development ? '/photos' : 'https://www.crossingcondotti.it/photos'
 export default {
