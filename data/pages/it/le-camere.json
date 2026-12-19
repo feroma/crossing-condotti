@@ -64,7 +64,9 @@
                             },
                             "type": "rooms"
                         }
-                    ]
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
                 },
                 {
                     "id": "rc1",
@@ -147,7 +149,9 @@
                             },
                             "type": "rooms"
                         }
-                    ]
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
                 },
                 {
                     "id": "rc27",
@@ -189,7 +193,9 @@
                             },
                             "type": "rooms"
                         }
-                    ]
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
                 },
                 {
                     "id": "rc30",
@@ -216,7 +222,9 @@
                             },
                             "type": "rooms"
                         }
-                    ]
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
                 },
                 {
                     "id": "rc36",
@@ -243,7 +251,9 @@
                             },
                             "type": "rooms"
                         }
-                    ]
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
                 },
                 {
                     "id": "rc25",
@@ -270,7 +280,9 @@
                             },
                             "type": "rooms"
                         }
-                    ]
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
                 },
                 {
                     "id": "rc138",
@@ -297,7 +309,9 @@
                             },
                             "type": "rooms"
                         }
-                    ]
+                    ],
+                    "layout": "room-category",
+                    "class": "py-3"
                 }
             ]
         }

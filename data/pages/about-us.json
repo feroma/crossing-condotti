@@ -114,38 +114,38 @@
                     "items": [
                         {
                             "title": "MrandMrsSmith",
-                            "body": "4,5 out of 5",
+                            "body": "4.7 out of 5",
                             "image": {
                                 "id": "1",
                                 "filename": "tripadvisor-rating.svg",
-                                "description": "MrandMrsSmith 4,9 out of 5"
+                                "description": "MrandMrsSmith 4.7 out of 5"
                             }
                         },
                         {
                             "title": "Tablethotels",
-                            "body": "19,3 out of 20",
+                            "body": "19.3 out of 20",
                             "image": {
                                 "id": "2",
                                 "filename": "rating-193.svg",
-                                "description": "Tablethotels 19,3 out of 20"
+                                "description": "Tablethotels 19.3 out of 20"
                             }
                         },
                         {
                             "title": "Booking",
-                            "body": "Excellent",
+                            "body": "9.5 Exceptional",
                             "image": {
                                 "id": "2",
                                 "filename": "rating-94.svg",
-                                "description": "Booking Excellent 9.4"
+                                "description": "Booking 9.5 Exceptional"
                             }
                         },
                         {
                             "title": "Expedia",
-                            "body": "Exceptional",
+                            "body": "9.8 Exceptional",
                             "image": {
                                 "id": "2",
                                 "filename": "rating-98.svg",
-                                "description": "Expedia Exceptional 9.8"
+                                "description": "Expedia 9.8 Exceptional"
                             }
                         },
                         {
@@ -154,7 +154,7 @@
                             "image": {
                                 "id": "1",
                                 "filename": "tripadvisor-rating.svg",
-                                "description": "Tripadvisor Excellent 5 stars"
+                                "description": "Tripadvisor Excellent – 5 out of 5 circles"
                             }
                         }
                     ]
