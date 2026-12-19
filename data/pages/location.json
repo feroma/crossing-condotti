@@ -122,7 +122,8 @@
                                         "html": "<p><strong>Rome’s Fiumicino Leonardo Da Vinci airport</strong> is 30km from the city center. To get to Crossing Condotti your options include:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>There is a fixed fare of 55 euros + 1 euro per piece of luggage.</li>\r\n<li><strong>Public Transport</strong><br>There is an airport train called the Leonardo Express that runs from the airport to Roma Termini, the central station. The Leonardo Express departs every 30 minutes and is 14 euros per person.<br> \r\nFrom Roma Termini you can take a taxi which will cost between 12 – 18 euros, or alternatively the metro. On the metro take line A, direction Battistini until the stop Spagna which comes out 100 meters from Crossing Condotti. Metro tickets are 1.50 euros each.</li>\r\n</ul>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Plane icon"
                         },
                         {
                             "title": "By train",
@@ -143,7 +144,8 @@
                                         "html": "<p>How to get to Crossing Condotti from Rome’s central Termini station which is 2,1km away from Crossing Condotti:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>The cost should be between 12 – 18 euros.</li>\r\n<li><strong>Public Transport</strong><br>Metro - tickets are 1.50 euros each. Take line A, direction Battistini until the stop Spagna which comes out 100 meters from Crossing Condotti.<br>\r\nBus - tickets are 1.50 euros each. Take bus ATAC number 492 to the Piazza San Silvestro stop, which is 450 meters from Crossing Condotti.\r\n</li>\r\n</ul>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Train icon"
                         },
                         {
                             "title": "By car",
@@ -164,7 +166,8 @@
                                         "html": "<p>Crossing Condotti is located in a restricted traffic area where you cannot enter between 6:30 am and 7:00 pm. We advise that you leave your car at the Villa Borghese parking lot (the fee is 20 euros per day) or at the Ludovisi parking lot (the fee is 18 euros per day).</p>"
                                     }
                                 }
-                            ]
+                            ],
+                            "icon_alt": "Car icon"
                         }
                     ]
                 }
