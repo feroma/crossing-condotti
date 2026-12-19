@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M161.29 89.7999C176.097 89.7999 188.1 77.7967 188.1 62.9899C188.1 48.1832 176.097 36.1799 161.29 36.1799C146.483 36.1799 134.48 48.1832 134.48 62.9899C134.48 77.7967 146.483 89.7999 161.29 89.7999Z" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M62.01 38.65C62.01 31.11 55.9 25 48.36 25C40.82 25 34.71 31.11 34.71 38.65V101.01C34.71 108.55 40.82 114.66 48.36 114.66C55.9 114.66 62.01 108.55 62.01 101.01V38.65Z" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M161.29 89.8V103.7" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M48.36 115.98V175" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M62.01 120.39V175" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M151.74 119.26V175" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M165.41 120.39V175" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M21.49 114.21V175" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M158.64 119.26V144.61" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M21.49 144.61H158.64" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M183.84 77.4799C179.07 84.8899 170.76 89.7999 161.29 89.7999C147.22 89.7999 135.69 78.9499 134.58 65.1699H62.01V101.01C62.01 108.55 55.9 114.66 48.36 114.66C40.82 114.66 34.71 108.55 34.71 101.01V65.4799C21.85 67.4499 12 78.5599 12 91.9799C12 106.79 24 118.79 38.81 118.79H161.29C176.1 118.79 188.1 106.79 188.1 91.9799C188.1 86.6399 186.53 81.6699 183.84 77.4899V77.4799Z" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M151.82 151.42L165.46 137.79" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M48.37 151.42L62 137.79" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+</svg>

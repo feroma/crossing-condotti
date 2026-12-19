@@ -1,0 +1,10 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M73.22 125.2H61.45" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M138.66 111.64H126.89" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M73.16 120.54C75.52 122.9 76.22 126.44 74.95 129.51L73.22 133.69C72.48 135.48 72.93 137.55 74.35 138.87L76.88 141.22C78.65 142.87 78.86 145.59 77.37 147.49C75.37 150.03 76.52 153.78 79.59 154.78L86.09 156.89C87.8 157.44 89.03 158.93 89.26 160.71L92.68 181.27H67.34H42L45.42 160.71C45.65 158.93 46.89 157.45 48.59 156.89L55.09 154.78C58.16 153.78 59.31 150.03 57.31 147.49C55.82 145.59 56.03 142.86 57.8 141.22L60.33 138.87C61.75 137.55 62.2 135.48 61.46 133.69L59.73 129.51C58.46 126.43 59.16 122.89 61.52 120.54C64.74 117.32 69.95 117.32 73.17 120.54H73.16Z" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M67.33 118.13V25.73" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M138.6 106.98C140.96 109.34 141.66 112.88 140.39 115.95L138.66 120.13C137.92 121.92 138.37 123.99 139.79 125.31L142.32 127.66C144.09 129.31 144.3 132.03 142.81 133.93C140.81 136.47 141.96 140.22 145.03 141.22L151.53 143.33C153.24 143.88 154.47 145.37 154.7 147.15L158.12 167.71H132.78H107.44L110.86 147.15C111.09 145.37 112.33 143.89 114.03 143.33L120.53 141.22C123.6 140.22 124.75 136.47 122.75 133.93C121.26 132.03 121.47 129.3 123.24 127.66L125.77 125.31C127.19 123.99 127.64 121.92 126.9 120.13L125.17 115.95C123.9 112.87 124.6 109.33 126.96 106.98C130.18 103.76 135.39 103.76 138.61 106.98H138.6Z" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M132.78 104.57V25.73" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M75.07 18H59.6V25.73H75.07V18Z" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+<path d="M140.51 18H125.04V25.73H140.51V18Z" stroke="#C8C4AC" stroke-width="5" stroke-miterlimit="10" stroke-linecap="round"/>
+</svg>
