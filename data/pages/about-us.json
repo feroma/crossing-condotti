@@ -116,46 +116,41 @@
                             "title": "MrandMrsSmith",
                             "body": "4.7 out of 5",
                             "image": {
-                                "id": "1",
-                                "filename": "tripadvisor-rating.svg",
                                 "description": "MrandMrsSmith 4.7 out of 5"
-                            }
+                            },
+                            "score": "4,7"
                         },
                         {
                             "title": "Tablethotels",
                             "body": "19.3 out of 20",
                             "image": {
-                                "id": "2",
-                                "filename": "rating-193.svg",
                                 "description": "Tablethotels 19.3 out of 20"
-                            }
+                            },
+                            "score": "19,3"
                         },
                         {
                             "title": "Booking",
                             "body": "9.5 Exceptional",
                             "image": {
-                                "id": "2",
-                                "filename": "rating-94.svg",
                                 "description": "Booking 9.5 Exceptional"
-                            }
+                            },
+                            "score": "9,5"
                         },
                         {
                             "title": "Expedia",
                             "body": "9.8 Exceptional",
                             "image": {
-                                "id": "2",
-                                "filename": "rating-98.svg",
                                 "description": "Expedia 9.8 Exceptional"
-                            }
+                            },
+                            "score": "9,8"
                         },
                         {
                             "title": "Tripadvisor",
                             "body": "Excellent",
                             "image": {
-                                "id": "1",
-                                "filename": "tripadvisor-rating.svg",
                                 "description": "Tripadvisor Excellent – 5 out of 5 circles"
-                            }
+                            },
+                            "dots": 5
                         }
                     ]
                 }
