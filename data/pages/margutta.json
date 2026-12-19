@@ -1,0 +1,280 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Margutta"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Junior Suite</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "margutta_01.jpg",
+                        "description": "Margutta | Junior Suite",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "There’s a story in the ceiling."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>This is a spacious room with a ceiling worth examining! The ceiling emerged after some very skillful restoration work. Bright white walls beautifully hold the ceiling up.<br>\r\nThis suite includes a small patio and a bathroom with chromotherapy and a Turkish bath with sensation shower to recharge after a long day.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "margutta_02.jpg",
+                    "description": "Margutta | Junior Suite",
+                    "class": "_full-height"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">More than just a room, a cozy hub for the whole family!</span>",
+                    "class": "sentence-wrapper  bordered-top"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">A kitchenette bar is equipped to make a cup of tea or coffee and a comfortable bed with soft pillows and fine cotton sheets will lull you to sleep right away! </span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "margutta_03.jpg",
+                    "description": "Margutta | Junior Suite",
+                    "class": "_full-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>4 Adults</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>35 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Bar Kitchenette, Hammam with chromotherapy</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "margutta_04.jpg",
+                    "description": "Margutta | Junior Suite",
+                    "class": "_full-height"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "margutta_05.jpg",
+                    "description": "Margutta | Junior Suite"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Every inch of this suite is designed to make you feel comfortable and at home. From the Carl Hansen & Son armchair, to the sofa bed tucked away in a corner, to a series of antique prints depicting Rome hanging on the walls.</span>",
+                    "class": "sentence-wrapper bordered-bottom _bordered-top"
+                },
+                {
+                    "filename": "margutta_06.jpg",
+                    "description": "Margutta | Junior Suite"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Margutta Deluxe Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 15,
+                    "description": "A.Castiglioni/P.Manzù<br />Suspension Parentesi<br />(1971)",
+                    "filename": "ART_ELEMENTS_40.svg"
+                },
+                {
+                    "id": 68,
+                    "description": "Dominique Sente &amp; Rudi Nijssen<br />Brass Table Lamp<br />Schwung Home",
+                    "filename": "ART_ELEMENTS_44.svg"
+                },
+                {
+                    "id": 69,
+                    "description": "Ayush Kasliwal<br />Bowl Tables<br />Mater Design",
+                    "filename": "ART_ELEMENTS_45.svg"
+                },
+                {
+                    "id": 67,
+                    "description": "Morten Gøttler Carl Hansen &amp; Son<br />Cuba Chair<br />(1997)",
+                    "filename": "ART_ELEMENTS_42.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>An oil on canvas portrait.</em>"
+            },
+            "image": {
+                "filename": "margutta_10.jpg",
+                "description": "An oil on canvas portrait.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen (180cm) size bed",
+                "Single bed",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "Walk-in wardrobe",
+                "40\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe",
+                "Free Wi-Fi",
+                "Docking station for iPod/iPhone with Bluetooth sound system/Universal charging station by Sonoro",
+                "Individual air-conditioning and heating control",
+                "Small patio"
+            ],
+            "items2": [
+                "Carl Hansen & Son armchair",
+                "Sofa in alcove",
+                "Extra 40\" LCD TV with SKY sports and movie channels",
+                "Bar kitchenette with free soft drinks",
+                "Nespresso coffee machine and cappuccino maker",
+                "Electric kettle & Savoury and sweet snacks",
+                "Shower and Turkish bath complete with LED lights for chromotherapy",
+                "L'Occitane toiletry amenities",
+                "Slippers",
+                "Bathrobes",
+                "Hairdryer",
+                "Heated towel rail"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Our Rooms | Margutta | Crossing Margutta",
+    "meta": {
+        "image": "crossing_margutta_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "There’s a story in the ceiling. In this room, the light filters in from the full-length windows illuminating the designer furniture. Margutta is decorated with wall lamps above the two bedside tables made by local artisans and a pair of Neapolitan tureens from the family collection. The bar kitchenette gives you the freedom to enjoy snacks and coffee breaks whenever you like for a moment of pure relaxation during your stay in Rome.",
+        "og:title": "Our Rooms | Margutta | Crossing Margutta",
+        "og:image": "crossing_margutta_condotti.jpg",
+        "og:description": "There’s a story in the ceiling. In this room, the light filters in from the full-length windows illuminating the designer furniture. Margutta is decorated with wall lamps above the two bedside tables made by local artisans and a pair of Neapolitan tureens from the family collection. The bar kitchenette gives you the freedom to enjoy snacks and coffee breaks whenever you like for a moment of pure relaxation during your stay in Rome."
+    }
+}

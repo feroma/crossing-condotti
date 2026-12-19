@@ -1,0 +1,555 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "welcome-section intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Historic Rome,<br>comfortably modern."
+                    },
+                    "image": {
+                        "filename": "home_hero.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "launch",
+            "tag": "section",
+            "class": [
+                "lauch-section py-3 py-lg-5"
+            ],
+            "title": {
+                "tag": "h2",
+                "class": "",
+                "content": "Rome awaits (eternally apparently)."
+            },
+            "body": {
+                "class": "par-ind pr-0 pr-sm-2 pr-xl-5 d-block pb-3 pb-sm-0",
+                "html": "<p>Crossing Condotti is boutique accommodation tucked between the Spanish Steps and Via Condotti. Stroll to Piazza Navona, toss a coin in the Trevi Fountain, or admire the Pantheon – all just minutes away.<br><br>\r\nOur hospitality philosophy is of discretion and elegant ease. Guests ring the bell on the street front and will be greeted by our concierge who remains at your disposal on site all day every day. Afterhours concierge service is available virtually.<br><br>\r\nCrossing Condotti occupies an antique palazzo, filled with iconic design pieces, contemporary art, and heirlooms. Generations of Romans have lived in the neighbourhood – and now, our guests do too.</p>"
+            },
+            "image": {
+                "filename": "home_01.jpg",
+                "description": "Piazza di Spagna"
+            },
+            "cta": {
+                "label": "Our corner of Rome",
+                "href": "location",
+                "link": true
+            }
+        },
+        {
+            "layout": "home-grid",
+            "tag": "section",
+            "class": [
+                "home-grid-section"
+            ],
+            "col1": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_l_01.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome"
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Nine designer rooms, artistically decorated, historically situated."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>Crossing Condotti is layered with pieces collected across time, where contemporary touches meet historic charm. Every detail invites discovery, offering a stay that is intimate, surprising, and distinctly Roman.<br><br>\r\nThe property spans three floors with nine rooms, each with its own nuanced identity. The floorplan allows for interconnecting rooms and for a private 2-bedroom Family Suite including a kitchenette/living space. For guests seeking a private apartment stay, Crossing Corso offers a refined, fully equipped apartment just down the street, complete with two bathrooms, a modern Italian kitchen, and accommodation for up to six guests.<br><br>\r\nThe bathrooms are just as remarkable, with master room and junior suite equipped for hammam and chromotherapy. All rooms are made up with a courtesy tray of tea bags, a kettle and biscuits which are replenished daily.</p>"
+                    },
+                    "cta": {
+                        "label": "Our rooms",
+                        "href": "rooms",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_l_02.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Done, and then some."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>At Crossing Condotti, hospitality is about blending inspiring surroundings with attentive service, delivered with a subtle, unobtrusive touch. Our housekeepers ensure comfort and ease without you needing to lift a finger, while our concierge is at your disposal for any request – big or small.<br><br>\r\nWhether it’s securing a table at a tucked-away trattoria for lunch or crafting the perfect exclusive evening in Rome, our concierge delights in making it happen and thrives on a good challenge.</p>"
+                    }
+                }
+            ],
+            "col2": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-white text-center px-2 px-lg-5",
+                        "content": "The place where everything begins<br>and where you have to return."
+                    },
+                    "image": {
+                        "filename": "home_02.jpg",
+                        "description": "The place where everything begins and where you have to return.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_03.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_04.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Tone on tone, past and present, subtly intertwined."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>Crossing Condotti is a curated interplay of light, shadow, textures, and time. Iconic design pieces are purposefully positioned with antiques, which are juxtaposed against contemporary art. Lush linens tuck into bold headboards.<br><br>\r\nCrossing Condotti is where travellers come to immerse themselves in the understated glamour and enduring spirit of the Eternal City.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "welcome_en_01.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                }
+            ],
+            "col_sm": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_l_01.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-white text-center px-2 px-lg-5",
+                        "content": "The place where everything begins<br>and where you have to return."
+                    },
+                    "image": {
+                        "filename": "home_02.jpg",
+                        "description": "The place where everything begins and where you have to return.",
+                        "class": "patina-1"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_03.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Nine designer rooms, artistically decorated, historically situated."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>Crossing Condotti is layered with pieces collected across time, where contemporary touches meet historic charm. Every detail invites discovery, offering a stay that is intimate, surprising, and distinctly Roman.<br><br>\r\nThe property spans three floors with nine rooms, each with its own nuanced identity. The floorplan allows for interconnecting rooms and for a private 2-bedroom Family Suite including a kitchenette/living space. For guests seeking a private apartment stay, Crossing Corso offers a refined, fully equipped apartment just down the street, complete with two bathrooms, a modern Italian kitchen, and accommodation for up to six guests.<br><br>\r\nThe bathrooms are just as remarkable, with master room and junior suite equipped for hammam and chromotherapy. All rooms are made up with a courtesy tray of tea bags, a kettle and biscuits which are replenished daily.</p>"
+                    },
+                    "cta": {
+                        "label": "Our rooms",
+                        "href": "rooms",
+                        "link": true,
+                        "class": "text-center"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_l_02.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5 py-lg-4 py-xl-0",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Tone on tone, past and present, subtly intertwined."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>Crossing Condotti is a curated interplay of light, shadow, textures, and time. Iconic design pieces are purposefully positioned with antiques, which are juxtaposed against contemporary art. Lush linens tuck into bold headboards.<br><br>\r\nCrossing Condotti is where travellers come to immerse themselves in the understated glamour and enduring spirit of the Eternal City.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "home_04.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                },
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "class": [
+                        "py-3 py-md-4 py-xl-5"
+                    ],
+                    "column": "col-12 text-center px-2 px-sm-3 px-md-5",
+                    "title": {
+                        "tag": "h3",
+                        "class": "text-serif h2 text-center mb-2",
+                        "content": "Done, and then some."
+                    },
+                    "body": {
+                        "class": "text-center mb-2",
+                        "html": "<p>At Crossing Condotti, hospitality is about blending inspiring surroundings with attentive service, delivered with a subtle, unobtrusive touch. Our housekeepers ensure comfort and ease without you needing to lift a finger, while our concierge is at your disposal for any request – big or small.<br><br>\r\nWhether it’s securing a table at a tucked-away trattoria for lunch or crafting the perfect exclusive evening in Rome, our concierge delights in making it happen and thrives on a good challenge.</p>"
+                    }
+                },
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "class": [
+                        "no-arrow py-gutter"
+                    ],
+                    "image": {
+                        "filename": "welcome_en_01.jpg",
+                        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "carousel",
+            "tag": "section",
+            "class": [
+                "review-section",
+                "py-3",
+                "pb-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "In the words of our esteemed guests",
+                    "class": "h4 text-uppercase text-brick mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "review",
+                    "author": "Lena & Symon",
+                    "body": "Our stay was lovely! …Would definitely recommend Crossing Condotti to others but we may just keep it our little secret! Can’t wait to return to Rome and stay with you again.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Jennifer",
+                    "body": "We really enjoyed our stay here, it’s a beautiful hotel, great location and above all so friendly!",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Fabrizio & June",
+                    "body": "The room are very stylish and elegant and really make you feel like you are staying in a friend’s cool apartment.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Emma",
+                    "body": "Firstly, the staff are amazing!!!!! On arrival, we were greeted by Gerald. He made us feel exceptionally welcome and we were gifted with espressos and cakes whilst checking in. He also spent time with us discussing which sights to see and provided us with a detailed map of how to get there and also what else to look out for on the way. He was exceptionally professional, with a friendly, warm manner. ….. He was a true Gent and will be very sorely missed.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Bob + Donna",
+                    "body": "We arrived dead tired and were met at the door by the exuberant + happy Francesco, who immediately created within us a feeling of welcome and warmth! Just what we needed! …",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Cady",
+                    "body": "Thank you for a wonderful stay! So glad to have found this gem of a hotel in such an amazing location with the most fantastic service. We love Rome and we’ll absolutely be back.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Stephen",
+                    "body": "Crossing Condotti's Manager Gerald was a stand out. He is so helpful and kind. My (slightly demanding) son asked if the room had a \"milk frother\" to which the answer was, “Regrettably No”. Within 30 minutes one magically appeared in our room. Truly Superb Service!",
+                    "class": "py-3"
+                }
+            ]
+        },
+        {
+            "layout": "flex-grid",
+            "tag": "section",
+            "class": [
+                "press-logo-section",
+                "py-3",
+                "pt-0"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "Read up on what the \"experts\" say about Crossing Collection",
+                    "class": "h4 text-uppercase text-brick mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Guardian.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ultratravel-Black_01.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/departureslogo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/sophisticatedliving.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/thenytimes_travel.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/T-L_MASTER_LOGO.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Telegraph_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/louisvuitton.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ELLE.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/TBAF_RVB.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/national-geographic-traveler.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                }
+            ],
+            "cta": {
+                "label": "Read travel articles here",
+                "href": "press",
+                "class": "text-center",
+                "link": true
+            }
+        }
+    ],
+    "title": "Crossing Condotti",
+    "meta": {
+        "image": "crossing_manzoni_relax_area.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Crossing Condotti, Boutique Hotel in Rome | Welcome",
+        "og:title": "Crossing Condotti",
+        "og:image": "crossing_manzoni_relax_area.jpg",
+        "og:description": "Crossing Condotti, Boutique Hotel in Rome | Welcome."
+    }
+}

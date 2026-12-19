@@ -1,0 +1,1312 @@
+{
+    "tree": [
+        {
+            "slug": "/it",
+            "id": "cm1",
+            "tid": "cm2",
+            "label": "Home",
+            "lang": "it"
+        },
+        {
+            "slug": "/",
+            "id": "cm2",
+            "tid": "cm1",
+            "label": "Home",
+            "lang": "en"
+        },
+        {
+            "slug": "/it/location",
+            "id": "cm3",
+            "tid": "cm4",
+            "label": "Location",
+            "lang": "it"
+        },
+        {
+            "slug": "/location",
+            "id": "cm4",
+            "tid": "cm3",
+            "label": "Location",
+            "lang": "en"
+        },
+        {
+            "slug": "/it/la-nostra-roma-da-non-perdere",
+            "id": "cm5",
+            "tid": "cm6",
+            "label": "Milano Da Non Perdere",
+            "lang": "it"
+        },
+        {
+            "slug": "/our-roman-favourites",
+            "id": "cm6",
+            "tid": "cm5",
+            "label": "Our Roman Favourites ",
+            "lang": "en"
+        },
+        {
+            "slug": "/it/team-e-servizi",
+            "id": "cm9",
+            "tid": "cm10",
+            "label": "Ins & Outs",
+            "lang": "it"
+        },
+        {
+            "slug": "/team-and-services",
+            "id": "cm10",
+            "tid": "cm9",
+            "label": "The Ins & Outs",
+            "lang": "en"
+        },
+        {
+            "slug": "/it/dicono-di-noi",
+            "id": "cm11",
+            "tid": "cm12",
+            "label": "Cosa Dicono di noi",
+            "lang": "it"
+        },
+        {
+            "slug": "/about-us",
+            "id": "cm12",
+            "tid": "cm11",
+            "label": "So They Say",
+            "lang": "en"
+        },
+        {
+            "slug": "/it/gallery",
+            "id": "cm7",
+            "tid": "cm8",
+            "label": "Gallery",
+            "lang": "it"
+        },
+        {
+            "slug": "/gallery",
+            "id": "cm8",
+            "tid": "cm7",
+            "label": "Gallery",
+            "lang": "en"
+        },
+        {
+            "slug": "/it/contatti",
+            "id": "cm13",
+            "tid": "cm14",
+            "label": "Contattateci",
+            "lang": "it"
+        },
+        {
+            "slug": "/contact-us",
+            "id": "cm14",
+            "tid": "cm13",
+            "label": "Contact Us",
+            "lang": "en"
+        },
+        {
+            "slug": "/it/stampa",
+            "id": "cm15",
+            "tid": "cm16",
+            "label": "Stampa",
+            "lang": "it",
+            "hide": true
+        },
+        {
+            "slug": "/press",
+            "id": "cm16",
+            "tid": "cm15",
+            "label": "Press",
+            "lang": "en",
+            "hide": true
+        },
+        {
+            "slug": "/it/privacy",
+            "id": "cm17",
+            "tid": "cm18",
+            "label": "Privacy",
+            "lang": "it",
+            "hide": true
+        },
+        {
+            "slug": "/privacy",
+            "id": "cm18",
+            "tid": "cm17",
+            "label": "Privacy",
+            "lang": "en",
+            "hide": true
+        }
+    ],
+    "categories": {
+        "tree": [
+            {
+                "id": "rca",
+                "tid": "rcb",
+                "label": "Le Camere",
+                "lang": "it",
+                "desc": "",
+                "image": "",
+                "child": [
+                    {
+                        "slug": "/it/le-camere",
+                        "id": "rm1",
+                        "tid": "rm2",
+                        "label": "Tutte le Camere",
+                        "lang": "it",
+                        "cat": "rca",
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rcb",
+                "tid": "rca",
+                "label": "Rooms",
+                "lang": "en",
+                "desc": "",
+                "image": "",
+                "child": [
+                    {
+                        "slug": "/rooms",
+                        "id": "rm2",
+                        "tid": "rm1",
+                        "label": "View all",
+                        "lang": "en",
+                        "cat": "rcb",
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc95",
+                "tid": "rc41",
+                "label": "Aree Comuni",
+                "lang": "it",
+                "desc": "",
+                "image": "category_chat.jpg",
+                "child": [
+                    {
+                        "id": 66,
+                        "tid": "210",
+                        "label": "Chat & Relax Area",
+                        "lang": "it",
+                        "cat": "rc95",
+                        "slug": "/it/chat-relax-area",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_chat.jpg",
+                            "description": "Chat & Relax Area "
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc41",
+                "tid": "rc95",
+                "label": "Guest Area",
+                "lang": "en",
+                "desc": "",
+                "image": "category_chat.jpg",
+                "child": [
+                    {
+                        "id": "210",
+                        "tid": 66,
+                        "label": "Chat & Relax Area",
+                        "lang": "en",
+                        "cat": "rc41",
+                        "slug": "/chat-relax-area",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_chat.jpg",
+                            "description": "Chat & Relax Area "
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc1",
+                "tid": "rc98",
+                "label": "Double Superior",
+                "lang": "it",
+                "desc": "fino a 2 adulti + 1 bebè",
+                "image": "category_superior.jpg",
+                "child": [
+                    {
+                        "id": 72,
+                        "tid": "206",
+                        "label": "Condotti",
+                        "lang": "it",
+                        "cat": "rc1",
+                        "slug": "/it/condotti",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_condotti.jpg",
+                            "description": "Condotti"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": 69,
+                        "tid": "204",
+                        "label": "Frattina",
+                        "lang": "it",
+                        "cat": "rc1",
+                        "slug": "/it/frattina",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_frattina.jpg",
+                            "description": "Frattina"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": 68,
+                        "tid": "203",
+                        "label": "Carrozze",
+                        "lang": "it",
+                        "cat": "rc1",
+                        "slug": "/it/carrozze",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_carrozze.jpg",
+                            "description": "Carrozze"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": 76,
+                        "tid": "205",
+                        "label": "Babuino",
+                        "lang": "it",
+                        "cat": "rc1",
+                        "slug": "/it/babuino",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_babuino.jpg",
+                            "description": "Babuino"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": 70,
+                        "tid": "207",
+                        "label": "Spagna",
+                        "lang": "it",
+                        "cat": "rc1",
+                        "slug": "/it/spagna",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_spagna.jpg",
+                            "description": "Spagna"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc98",
+                "tid": "rc1",
+                "label": "Double Superior",
+                "lang": "en",
+                "desc": "Up to 2 adults + 1 baby",
+                "image": "category_superior.jpg",
+                "child": [
+                    {
+                        "id": "206",
+                        "tid": 72,
+                        "label": "Condotti",
+                        "lang": "en",
+                        "cat": "rc98",
+                        "slug": "/condotti",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_condotti.jpg",
+                            "description": "Condotti"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": "204",
+                        "tid": 69,
+                        "label": "Frattina",
+                        "lang": "en",
+                        "cat": "rc98",
+                        "slug": "/frattina",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_frattina.jpg",
+                            "description": "Frattina"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": "203",
+                        "tid": 68,
+                        "label": "Carrozze",
+                        "lang": "en",
+                        "cat": "rc98",
+                        "slug": "/carrozze",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_carrozze.jpg",
+                            "description": "Carrozze"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": "205",
+                        "tid": 76,
+                        "label": "Babuino",
+                        "lang": "en",
+                        "cat": "rc98",
+                        "slug": "/babuino",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_babuino.jpg",
+                            "description": "Babuino"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": "207",
+                        "tid": 70,
+                        "label": "Spagna",
+                        "lang": "en",
+                        "cat": "rc98",
+                        "slug": "/spagna",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_spagna.jpg",
+                            "description": "Spagna"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc27",
+                "tid": "rc96",
+                "label": "Double Deluxe",
+                "lang": "it",
+                "desc": "Fino a 2 adulti + 1 bambino",
+                "image": "category_deluxe.jpg",
+                "child": [
+                    {
+                        "id": 74,
+                        "tid": "201",
+                        "label": "Borgognona",
+                        "lang": "it",
+                        "cat": "rc27",
+                        "hide": true,
+                        "slug": "/it/borgognona",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_borgognona.jpg",
+                            "description": "Borgognona"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": 67,
+                        "tid": "202",
+                        "label": "Sistina",
+                        "lang": "it",
+                        "cat": "rc27",
+                        "slug": "/it/sistina",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_sistina.jpg",
+                            "description": "Sistina"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc96",
+                "tid": "rc27",
+                "label": "Double Deluxe",
+                "lang": "en",
+                "desc": "Up to 2 adults + 1 child",
+                "image": "category_deluxe.jpg",
+                "child": [
+                    {
+                        "id": "201",
+                        "tid": 74,
+                        "label": "Borgognona",
+                        "lang": "en",
+                        "cat": "rc96",
+                        "slug": "/borgognona",
+                        "hide": true,
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_borgognona.jpg",
+                            "description": "Borgognona"
+                        },
+                        "type": "rooms"
+                    },
+                    {
+                        "id": "202",
+                        "tid": 67,
+                        "label": "Sistina",
+                        "lang": "en",
+                        "cat": "rc96",
+                        "slug": "/sistina",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_sistina.jpg",
+                            "description": "Sistina"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc30",
+                "tid": "rc97",
+                "label": "Junior Suite",
+                "lang": "it",
+                "desc": "Fino a 4 Adulti",
+                "image": "category_junior.jpg",
+                "child": [
+                    {
+                        "id": 73,
+                        "tid": "209",
+                        "label": "Margutta",
+                        "lang": "it",
+                        "cat": "rc30",
+                        "slug": "/it/margutta",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_margutta.jpg",
+                            "description": "Margutta"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc97",
+                "tid": "rc30",
+                "label": "Junior Suite",
+                "lang": "en",
+                "desc": "Up to 4 Adults",
+                "image": "category_junior.jpg",
+                "child": [
+                    {
+                        "id": "209",
+                        "tid": 73,
+                        "label": "Margutta",
+                        "lang": "en",
+                        "cat": "rc97",
+                        "slug": "/margutta",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_margutta.jpg",
+                            "description": "Margutta"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc36",
+                "tid": "rc99",
+                "label": "Master Room",
+                "lang": "it",
+                "desc": "Fino a 4 Adulti",
+                "image": "category_master.jpg",
+                "child": [
+                    {
+                        "id": 71,
+                        "tid": "208",
+                        "label": "Vittoria",
+                        "lang": "it",
+                        "cat": "rc36",
+                        "slug": "/it/vittoria",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_vittoria.jpg",
+                            "description": "Vittoria"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc99",
+                "tid": "rc36",
+                "label": "Master Room",
+                "lang": "en",
+                "desc": "Up to 4 Adults",
+                "image": "category_master.jpg",
+                "child": [
+                    {
+                        "id": "208",
+                        "tid": 71,
+                        "label": "Vittoria",
+                        "lang": "en",
+                        "cat": "rc99",
+                        "slug": "/vittoria",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_vittoria.jpg",
+                            "description": "Vittoria"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc25",
+                "tid": "rc100",
+                "label": "Penthouse Suite",
+                "lang": "it",
+                "desc": "Fino a 6 Adulti",
+                "image": "category_penthouse.jpg",
+                "child": [
+                    {
+                        "id": 75,
+                        "tid": "200",
+                        "label": "Borghese",
+                        "lang": "it",
+                        "cat": "rc25",
+                        "slug": "/it/borghese",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_borghese.jpg",
+                            "description": "Borghese"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc100",
+                "tid": "rc25",
+                "label": "Penthouse Suite",
+                "lang": "en",
+                "desc": "Up to 6 Adults",
+                "image": "category_penthouse.jpg",
+                "child": [
+                    {
+                        "id": "200",
+                        "tid": 75,
+                        "label": "Borghese",
+                        "lang": "en",
+                        "cat": "rc100",
+                        "slug": "/borghese",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_borghese.jpg",
+                            "description": "Borghese"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc138",
+                "tid": "rc139",
+                "label": "Appartamento",
+                "lang": "it",
+                "desc": "Fino a 6 Adulti",
+                "image": "category_apartment.jpg",
+                "child": [
+                    {
+                        "id": 1382,
+                        "tid": "552",
+                        "label": "Crossing Corso",
+                        "lang": "it",
+                        "cat": "rc138",
+                        "slug": "/it/crossing-corso",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_corso.jpg",
+                            "description": "Crossing Corso"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            },
+            {
+                "id": "rc139",
+                "tid": "rc138",
+                "label": "Apartment",
+                "lang": "en",
+                "desc": "Up to 6 Adults",
+                "image": "category_apartment.jpg",
+                "child": [
+                    {
+                        "id": "552",
+                        "tid": 1382,
+                        "label": "Crossing Corso",
+                        "lang": "en",
+                        "cat": "rc139",
+                        "slug": "/crossing-corso",
+                        "thumb": {
+                            "class": "patina-1",
+                            "filename": "thumb_corso.jpg",
+                            "description": "Crossing Corso"
+                        },
+                        "type": "rooms"
+                    }
+                ]
+            }
+        ]
+    },
+    "rooms": {
+        "tree": [
+            {
+                "slug": "/it/le-camere",
+                "id": "rm1",
+                "tid": "rm2",
+                "label": "Tutte le Camere",
+                "lang": "it",
+                "cat": "rca",
+                "cat_info": {
+                    "id": "rca",
+                    "tid": "rcb",
+                    "label": "Le Camere",
+                    "lang": "it",
+                    "desc": "",
+                    "image": ""
+                },
+                "type": "rooms"
+            },
+            {
+                "slug": "/rooms",
+                "id": "rm2",
+                "tid": "rm1",
+                "label": "View all",
+                "lang": "en",
+                "cat": "rcb",
+                "cat_info": {
+                    "id": "rcb",
+                    "tid": "rca",
+                    "label": "Rooms",
+                    "lang": "en",
+                    "desc": "",
+                    "image": ""
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 66,
+                "tid": "210",
+                "label": "Chat & Relax Area",
+                "lang": "it",
+                "cat": "rc95",
+                "slug": "/it/chat-relax-area",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_chat.jpg",
+                    "description": "Chat & Relax Area "
+                },
+                "cat_info": {
+                    "id": "rc95",
+                    "tid": "rc41",
+                    "label": "Aree Comuni",
+                    "lang": "it",
+                    "desc": "",
+                    "image": "category_chat.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "210",
+                "tid": 66,
+                "label": "Chat & Relax Area",
+                "lang": "en",
+                "cat": "rc41",
+                "slug": "/chat-relax-area",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_chat.jpg",
+                    "description": "Chat & Relax Area "
+                },
+                "cat_info": {
+                    "id": "rc41",
+                    "tid": "rc95",
+                    "label": "Guest Area",
+                    "lang": "en",
+                    "desc": "",
+                    "image": "category_chat.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 72,
+                "tid": "206",
+                "label": "Condotti",
+                "lang": "it",
+                "cat": "rc1",
+                "slug": "/it/condotti",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_condotti.jpg",
+                    "description": "Condotti"
+                },
+                "cat_info": {
+                    "id": "rc1",
+                    "tid": "rc98",
+                    "label": "Double Superior",
+                    "lang": "it",
+                    "desc": "fino a 2 adulti + 1 bebè",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "206",
+                "tid": 72,
+                "label": "Condotti",
+                "lang": "en",
+                "cat": "rc98",
+                "slug": "/condotti",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_condotti.jpg",
+                    "description": "Condotti"
+                },
+                "cat_info": {
+                    "id": "rc98",
+                    "tid": "rc1",
+                    "label": "Double Superior",
+                    "lang": "en",
+                    "desc": "Up to 2 adults + 1 baby",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 69,
+                "tid": "204",
+                "label": "Frattina",
+                "lang": "it",
+                "cat": "rc1",
+                "slug": "/it/frattina",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_frattina.jpg",
+                    "description": "Frattina"
+                },
+                "cat_info": {
+                    "id": "rc1",
+                    "tid": "rc98",
+                    "label": "Double Superior",
+                    "lang": "it",
+                    "desc": "fino a 2 adulti + 1 bebè",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "204",
+                "tid": 69,
+                "label": "Frattina",
+                "lang": "en",
+                "cat": "rc98",
+                "slug": "/frattina",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_frattina.jpg",
+                    "description": "Frattina"
+                },
+                "cat_info": {
+                    "id": "rc98",
+                    "tid": "rc1",
+                    "label": "Double Superior",
+                    "lang": "en",
+                    "desc": "Up to 2 adults + 1 baby",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 68,
+                "tid": "203",
+                "label": "Carrozze",
+                "lang": "it",
+                "cat": "rc1",
+                "slug": "/it/carrozze",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_carrozze.jpg",
+                    "description": "Carrozze"
+                },
+                "cat_info": {
+                    "id": "rc1",
+                    "tid": "rc98",
+                    "label": "Double Superior",
+                    "lang": "it",
+                    "desc": "fino a 2 adulti + 1 bebè",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "203",
+                "tid": 68,
+                "label": "Carrozze",
+                "lang": "en",
+                "cat": "rc98",
+                "slug": "/carrozze",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_carrozze.jpg",
+                    "description": "Carrozze"
+                },
+                "cat_info": {
+                    "id": "rc98",
+                    "tid": "rc1",
+                    "label": "Double Superior",
+                    "lang": "en",
+                    "desc": "Up to 2 adults + 1 baby",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 76,
+                "tid": "205",
+                "label": "Babuino",
+                "lang": "it",
+                "cat": "rc1",
+                "slug": "/it/babuino",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_babuino.jpg",
+                    "description": "Babuino"
+                },
+                "cat_info": {
+                    "id": "rc1",
+                    "tid": "rc98",
+                    "label": "Double Superior",
+                    "lang": "it",
+                    "desc": "fino a 2 adulti + 1 bebè",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "205",
+                "tid": 76,
+                "label": "Babuino",
+                "lang": "en",
+                "cat": "rc98",
+                "slug": "/babuino",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_babuino.jpg",
+                    "description": "Babuino"
+                },
+                "cat_info": {
+                    "id": "rc98",
+                    "tid": "rc1",
+                    "label": "Double Superior",
+                    "lang": "en",
+                    "desc": "Up to 2 adults + 1 baby",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 70,
+                "tid": "207",
+                "label": "Spagna",
+                "lang": "it",
+                "cat": "rc1",
+                "slug": "/it/spagna",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_spagna.jpg",
+                    "description": "Spagna"
+                },
+                "cat_info": {
+                    "id": "rc1",
+                    "tid": "rc98",
+                    "label": "Double Superior",
+                    "lang": "it",
+                    "desc": "fino a 2 adulti + 1 bebè",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "207",
+                "tid": 70,
+                "label": "Spagna",
+                "lang": "en",
+                "cat": "rc98",
+                "slug": "/spagna",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_spagna.jpg",
+                    "description": "Spagna"
+                },
+                "cat_info": {
+                    "id": "rc98",
+                    "tid": "rc1",
+                    "label": "Double Superior",
+                    "lang": "en",
+                    "desc": "Up to 2 adults + 1 baby",
+                    "image": "category_superior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 74,
+                "tid": "201",
+                "label": "Borgognona",
+                "lang": "it",
+                "cat": "rc27",
+                "hide": true,
+                "slug": "/it/borgognona",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_borgognona.jpg",
+                    "description": "Borgognona"
+                },
+                "cat_info": {
+                    "id": "rc27",
+                    "tid": "rc96",
+                    "label": "Double Deluxe",
+                    "lang": "it",
+                    "desc": "Fino a 2 adulti + 1 bambino",
+                    "image": "category_deluxe.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "201",
+                "tid": 74,
+                "label": "Borgognona",
+                "lang": "en",
+                "cat": "rc96",
+                "slug": "/borgognona",
+                "hide": true,
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_borgognona.jpg",
+                    "description": "Borgognona"
+                },
+                "cat_info": {
+                    "id": "rc96",
+                    "tid": "rc27",
+                    "label": "Double Deluxe",
+                    "lang": "en",
+                    "desc": "Up to 2 adults + 1 child",
+                    "image": "category_deluxe.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 67,
+                "tid": "202",
+                "label": "Sistina",
+                "lang": "it",
+                "cat": "rc27",
+                "slug": "/it/sistina",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_sistina.jpg",
+                    "description": "Sistina"
+                },
+                "cat_info": {
+                    "id": "rc27",
+                    "tid": "rc96",
+                    "label": "Double Deluxe",
+                    "lang": "it",
+                    "desc": "Fino a 2 adulti + 1 bambino",
+                    "image": "category_deluxe.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "202",
+                "tid": 67,
+                "label": "Sistina",
+                "lang": "en",
+                "cat": "rc96",
+                "slug": "/sistina",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_sistina.jpg",
+                    "description": "Sistina"
+                },
+                "cat_info": {
+                    "id": "rc96",
+                    "tid": "rc27",
+                    "label": "Double Deluxe",
+                    "lang": "en",
+                    "desc": "Up to 2 adults + 1 child",
+                    "image": "category_deluxe.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 73,
+                "tid": "209",
+                "label": "Margutta",
+                "lang": "it",
+                "cat": "rc30",
+                "slug": "/it/margutta",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_margutta.jpg",
+                    "description": "Margutta"
+                },
+                "cat_info": {
+                    "id": "rc30",
+                    "tid": "rc97",
+                    "label": "Junior Suite",
+                    "lang": "it",
+                    "desc": "Fino a 4 Adulti",
+                    "image": "category_junior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "209",
+                "tid": 73,
+                "label": "Margutta",
+                "lang": "en",
+                "cat": "rc97",
+                "slug": "/margutta",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_margutta.jpg",
+                    "description": "Margutta"
+                },
+                "cat_info": {
+                    "id": "rc97",
+                    "tid": "rc30",
+                    "label": "Junior Suite",
+                    "lang": "en",
+                    "desc": "Up to 4 Adults",
+                    "image": "category_junior.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 71,
+                "tid": "208",
+                "label": "Vittoria",
+                "lang": "it",
+                "cat": "rc36",
+                "slug": "/it/vittoria",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_vittoria.jpg",
+                    "description": "Vittoria"
+                },
+                "cat_info": {
+                    "id": "rc36",
+                    "tid": "rc99",
+                    "label": "Master Room",
+                    "lang": "it",
+                    "desc": "Fino a 4 Adulti",
+                    "image": "category_master.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "208",
+                "tid": 71,
+                "label": "Vittoria",
+                "lang": "en",
+                "cat": "rc99",
+                "slug": "/vittoria",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_vittoria.jpg",
+                    "description": "Vittoria"
+                },
+                "cat_info": {
+                    "id": "rc99",
+                    "tid": "rc36",
+                    "label": "Master Room",
+                    "lang": "en",
+                    "desc": "Up to 4 Adults",
+                    "image": "category_master.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 75,
+                "tid": "200",
+                "label": "Borghese",
+                "lang": "it",
+                "cat": "rc25",
+                "slug": "/it/borghese",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_borghese.jpg",
+                    "description": "Borghese"
+                },
+                "cat_info": {
+                    "id": "rc25",
+                    "tid": "rc100",
+                    "label": "Penthouse Suite",
+                    "lang": "it",
+                    "desc": "Fino a 6 Adulti",
+                    "image": "category_penthouse.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "200",
+                "tid": 75,
+                "label": "Borghese",
+                "lang": "en",
+                "cat": "rc100",
+                "slug": "/borghese",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_borghese.jpg",
+                    "description": "Borghese"
+                },
+                "cat_info": {
+                    "id": "rc100",
+                    "tid": "rc25",
+                    "label": "Penthouse Suite",
+                    "lang": "en",
+                    "desc": "Up to 6 Adults",
+                    "image": "category_penthouse.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": 1382,
+                "tid": "552",
+                "label": "Crossing Corso",
+                "lang": "it",
+                "cat": "rc138",
+                "slug": "/it/crossing-corso",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_corso.jpg",
+                    "description": "Crossing Corso"
+                },
+                "cat_info": {
+                    "id": "rc138",
+                    "tid": "rc139",
+                    "label": "Appartamento",
+                    "lang": "it",
+                    "desc": "Fino a 6 Adulti",
+                    "image": "category_apartment.jpg"
+                },
+                "type": "rooms"
+            },
+            {
+                "id": "552",
+                "tid": 1382,
+                "label": "Crossing Corso",
+                "lang": "en",
+                "cat": "rc139",
+                "slug": "/crossing-corso",
+                "thumb": {
+                    "class": "patina-1",
+                    "filename": "thumb_corso.jpg",
+                    "description": "Crossing Corso"
+                },
+                "cat_info": {
+                    "id": "rc139",
+                    "tid": "rc138",
+                    "label": "Apartment",
+                    "lang": "en",
+                    "desc": "Up to 6 Adults",
+                    "image": "category_apartment.jpg"
+                },
+                "type": "rooms"
+            }
+        ]
+    },
+    "language_prefix": {
+        "en": "/",
+        "it": "/it/"
+    },
+    "socials_en": {
+        "instagram": "https://www.instagram.com/crossing_collection/",
+        "tripadvisor": "https://www.tripadvisor.com/Hotel_Review-g187791-d1078247-Reviews-Crossing_Condotti-Rome_Lazio.html",
+        "gmaps": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111"
+    },
+    "socials_it": {
+        "instagram": "https://www.instagram.com/crossing_collection/",
+        "tripadvisor": "https://www.tripadvisor.it/Hotel_Review-g187791-d1078247-Reviews-Crossing_Condotti-Rome_Lazio.html",
+        "gmaps": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111"
+    },
+    "contacts": {
+        "phone": "<a href=\"tel:+3906920633\">+39 06.69920633</a>",
+        "address": "<a href=\"https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111\" target=\"_blank\">Via Mario de' Fiori, 28<br>\r\n                  00187 - Rome, Italy</a>",
+        "whatsapp": "<a target=\"_blank\" href=\"https://wa.me/3906920633\">+39 06.69920633</a>",
+        "email": "<a href=\"mailto:info@crossingcondotti.com\">info@crossingcondotti.com</a>",
+        "footer_labels": {
+            "en": [
+                "Call us:",
+                "Follow us:",
+                "Proud partner of:"
+            ],
+            "it": [
+                "Chiamateci:",
+                "Seguiteci:",
+                "Proud partner of:"
+            ]
+        }
+    },
+    "collection": {
+        "title": {
+            "content": "Crossing Collection",
+            "logo": "collection/Crossing_Collection.svg"
+        },
+        "description_en": {
+            "html": "Crossing Collection is a Mediterranean hospitality philosophy interpreted in many forms.\r\n\t\t\t\tWe host guests in boutique accommodation in Milan and Rome, in a luxury villa positioned directly on the \r\n\t\t\t\tcoastline in Sicily and on a family sailing holiday in Greece and Sicily. We are family owned and operated."
+        },
+        "description_it": {
+            "html": "Progetti di ospitalità che si manifestano in diverse forme e luoghi: guesthouses a Milano e a Roma, \r\n\t\t\t\tuna villa nella costa orientale della Sicilia, catamarani e barche a vela nelle isole Sporadi (Grecia) e nelle isole Eolie (Sicilia)."
+        },
+        "items_en": [
+            {
+                "title": "Crossing Manzoni",
+                "logo": "collection/Crossing_Manzoni.svg",
+                "description": "Boutique Lodgings in Milan",
+                "filename": "collection/manzoni_foto.jpg",
+                "url": "https://www.crossingmanzoni.it"
+            },
+            {
+                "title": "Crossing The Rock",
+                "logo": "collection/Crossing_the_Rock.svg",
+                "description": "Villa in Sicily",
+                "filename": "collection/rock_foto.jpg",
+                "url": "https://www.crossingtherock.com/"
+            },
+            {
+                "title": "Crossing The Sea",
+                "logo": "collection/Crossing_the_Sea.svg",
+                "description": "Private Sailing",
+                "filename": "collection/sea_foto.jpg",
+                "url": "https://www.crossing-the-sea.com/"
+            }
+        ],
+        "items_it": [
+            {
+                "title": "Crossing Manzoni",
+                "logo": "collection/Crossing_Condotti.svg",
+                "description": "Boutique Lodging in Milan",
+                "filename": "collection/condotti_foto.jpg",
+                "url": "https://www.crossingmanzoni.it"
+            },
+            {
+                "title": "Crossing The Rock",
+                "logo": "collection/Crossing_the_Rock.svg",
+                "description": "Villa in Sicily",
+                "filename": "collection/rock_foto.jpg",
+                "url": "https://www.crossingtherock.com/"
+            },
+            {
+                "title": "Crossing The Sea",
+                "logo": "collection/Crossing_the_Sea.svg",
+                "description": "Private Sailing",
+                "filename": "collection/sea_foto.jpg",
+                "url": "https://www.crossing-the-sea.com/"
+            }
+        ]
+    }
+}

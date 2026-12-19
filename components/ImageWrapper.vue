@@ -48,9 +48,8 @@ export default {
   computed: {
 
     ImageBaseUrl () {
-      let development = process.env.NODE_ENV !== 'production'
-      let base = development ? '/' : '/crossing-condotti/'
-      return development ? '/photos' : 'https://www.crossingcondotti.it/photos'
+      // definito in nuxt.config.js (env.imageBaseUrl)
+      return process.env.imageBaseUrl
     }
 
   },

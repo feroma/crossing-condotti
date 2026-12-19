@@ -1,0 +1,291 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Crossing Corso"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Apartment</p>"
+                    },
+                    "image": {
+                        "filename": "corso_01.jpg",
+                        "description": "Crossing Corso | Apartment",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Unpack and make yourself at home."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Corso brings together the convenience and privacy of your very own apartment with the attentive concierge service enjoyed by all Crossing Condotti guests. </p>\r\n<p>The apartment is in an antique Italian palazzo a hop skip and a jump around the corner from the main Crossing Condotti building, just off Via dei Condotti.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "corso_02.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">\r\nThe mezzanine which overlooks the living room provides a quiet escape to read a book or take a rest after the hours of fun and wonderment spent sightseeing in Rome.</span>",
+                    "class": "sentence-wrapper  bordered-top"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "corso_03.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">\r\nThe fully equipped kitchen means that you have free reign to experiment and cook to your heart’s content. Why not try using some of that fresh fragrant saffron from the market? On the other hand, you are on holiday, so why not call our concierge team and ask them to send our trusted chef to prepare you a banquet served to you at your dining table? The choice is yours!</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "corso_04.jpg",
+                    "description": "Crossing Corso | Apartment"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>6 Adults</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>65 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Layout",
+                    "html": "<p>Double Bedroom<br> Living Room / Mezzanine / Kitchen<br>2 Bathrooms</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "corso_05.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "filename": "corso_06.jpg",
+                    "description": "Crossing Corso | Apartment"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "corso_07.jpg",
+                    "description": "Crossing Corso | Apartment"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">\r\nElegance and style create an atmosphere, but comfort and a good night’s sleep require a different kind of attention to detail! The bedroom is set up with top quality linens, a large wardrobe to unpack into, and the quiet of the internal courtyard that the window looks out onto. Collapse into bed at the end of the day and you will be asleep before you know it.</span>",
+                    "class": "sentence-wrapper bordered-bottom _bordered-top"
+                },
+                {
+                    "filename": "corso_08.jpg",
+                    "description": "Crossing Corso | Apartment"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Crossing Corso Superior Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 123,
+                    "description": "Large Chest<br />of mahogany feather Draws &ndash; Sicily<br />(1800)",
+                    "filename": "corso_01.svg"
+                },
+                {
+                    "id": 135,
+                    "description": "Charles &amp; Ray Eames<br />Elephant<br />(1945)",
+                    "filename": "corso_02.svg"
+                },
+                {
+                    "id": 134,
+                    "description": "Jaime Hayon<br />Formakami Lantern<br />(2015)",
+                    "filename": "corso_03.svg"
+                },
+                {
+                    "id": 137,
+                    "description": "Davide Groppi<br />Neuro Lamp<br />(2013)",
+                    "filename": "corso_04.svg"
+                },
+                {
+                    "id": 136,
+                    "description": "Jeff Fischer<br />Dune Wallpaper<br />Hermes",
+                    "filename": "corso_05.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>A nod to the faraway islands of Papua New Guinea.</em>"
+            },
+            "image": {
+                "filename": "corso_09.jpg",
+                "description": "A nod to the faraway islands of Papua New Guinea.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen (180cm) size bed",
+                "Large wardrobe",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "Individual air-conditioning and heating control",
+                "Living Room with sofa bed",
+                "Mezzanine with 2 X single futon beds",
+                "43\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop & printer",
+                "Safe",
+                "Free Wi-Fi throughout the apartment",
+                "Kitchen with fridge freezer with free soft drinks"
+            ],
+            "items2": [
+                "Oven & Microwave",
+                "Dishwasher",
+                "Gas hob",
+                "Cooking utensils and cutlery",
+                "Nespresso coffee machine & cappuccino maker",
+                "Electric kettle",
+                "Savoury & Sweet snacks",
+                "2 x Bathrooms with shower",
+                "L'Occitane toiletry amenities",
+                "Bathrobes & Slippers",
+                "Hairdryer",
+                "Heated towel rail"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Our Rooms | Crossing Corso | Crossing Crossing Corso",
+    "meta": {
+        "image": "crossing_corso_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Unpack and make yourself at home. Crossing Corso brings together the convenience and privacy of your very own apartment with the attentive concierge service enjoyed by all Crossing Condotti guests. The apartment is in an antique Italian palazzo a hop skip and a jump around the corner from the main Crossing Condotti building, just off Via dei Condotti.",
+        "og:title": "Our Rooms | Crossing Corso | Crossing Crossing Corso",
+        "og:image": "crossing_corso_condotti.jpg",
+        "og:description": "Unpack and make yourself at home. Crossing Corso brings together the convenience and privacy of your very own apartment with the attentive concierge service enjoyed by all Crossing Condotti guests. The apartment is in an antique Italian palazzo a hop skip and a jump around the corner from the main Crossing Condotti building, just off Via dei Condotti."
+    }
+}

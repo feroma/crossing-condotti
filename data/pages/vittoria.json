@@ -1,0 +1,261 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section mb-lg-gutter"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Vittoria"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Master Room</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "vittoria_01.jpg",
+                        "description": "Vittoria | Master Room",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "My private corner"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>This room is a small charming apartment a few steps from Piazza di Spagna, a place where you can stay for extended periods and still feel at home. Everyone will find a corner to relax in, someone on the armchair and someone on the sofa framed by the two floor lamps. Help yourself to a hot drink from your kitchenette bar counter.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "vittoria_02.jpg",
+                    "description": "Vittoria | Master Room"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Flick through your book, plan your day or share your Roman experiences from the day before on the comfortable sofa or cozy armchair.</span>",
+                    "class": "sentence-wrapper bordered-top bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>4 Adults</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>40 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Living area with Bar Kitchenette, Hammam with chromotherapy</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "vittoria_03.jpg",
+                    "description": "Vittoria | Master Room"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "vittoria_04.jpg",
+                    "description": "Vittoria | Master Room"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">A break and a snack!</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "vittoria_05.jpg",
+                    "description": "Vittoria | Master Room"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Vittoria  Master Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 51,
+                    "description": "Paola Navone<br />Ghost Sofa Bed<br />Gervasoni",
+                    "filename": "ART_ELEMENTS_25.svg"
+                },
+                {
+                    "id": 53,
+                    "description": "Mahogany feather Secretaire<br />Sicily<br />(1700)",
+                    "filename": "ART_ELEMENTS_27.svg"
+                },
+                {
+                    "id": 49,
+                    "description": "Michele de Lucchi<br />Acquatinta Suspended Lamp<br />Produzione Privata",
+                    "filename": "ART_ELEMENTS_10.svg"
+                },
+                {
+                    "id": 52,
+                    "description": "Bernard Schottlander<br />DCW Mantis Wall Lamp<br />(1951)",
+                    "filename": "ART_ELEMENTS_26.svg"
+                },
+                {
+                    "id": 50,
+                    "description": "Marco Riccardi<br />Floor Lamp",
+                    "filename": "ART_ELEMENTS_11.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Portraits from the family collection</em>"
+            },
+            "image": {
+                "filename": "vittoria_06.jpg",
+                "description": "Portraits from the family collection",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen size bed (180cm)",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "40\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe",
+                "Free Wi-Fi",
+                "Docking station for iPod/iPhone with Bluetooth sound system/Universal charging station by Sonoro",
+                "Individual air-conditioning and heating control",
+                "Bar kitchenette with free soft drinks"
+            ],
+            "items2": [
+                "Snack counter",
+                "Nespresso coffee machine and cappuccino maker",
+                "Electric kettle & Savoury and sweet snacks",
+                "Living Area with sofa bed designed by Gervasoni",
+                "Extra 40\" LCD TV with SKY sports and movie channels",
+                "Shower and Turkish Bath complete with LED lights for chromotherapy and music",
+                "L'Occitane toiletry amenities",
+                "Slippers & Bathrobes",
+                "Hairdryer",
+                "Heated towel rail"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Our Rooms | Vittoria | Crossing Condotti",
+    "meta": {
+        "image": "crossing_vittoria_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Relax and feel at home. Crossing Condotti is your home away from home, whether you are in Rome for work or pleasure you will find calm reprieve in the lounge area. Relax with a cup of tea or coffee. At Crossing Condotti you always have somewhere to sit back, put your feet up and chat with a friend or read a book.",
+        "og:title": "Our Rooms | Chat &amp; Relax Area | Crossing Condotti",
+        "og:image": "crossing_vittoria_condotti.jpg",
+        "og:description": "Relax and feel at home. Crossing Condotti is your home away from home, whether you are in Rome for work or pleasure you will find calm reprieve in the lounge area. Relax with a cup of tea or coffee. At Crossing Condotti you always have somewhere to sit back, put your feet up and chat with a friend or read a book."
+    }
+}
