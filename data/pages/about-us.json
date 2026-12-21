@@ -1,0 +1,315 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "It has been said…"
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "dicono-di-noi.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "carousel",
+            "tag": "section",
+            "class": [
+                "review-section",
+                "py-2",
+                "py-lg-5"
+            ],
+            "titleBlock": {
+                "layout": "bordered-title",
+                "title": {
+                    "tag": "h3",
+                    "content": "In the words of our esteemed guests",
+                    "class": "h4 text-uppercase text-brick mb-0"
+                },
+                "class": "mt-3 mb-2"
+            },
+            "items": [
+                {
+                    "layout": "review",
+                    "author": "Lena & Symon",
+                    "body": "Our stay was lovely! …Would definitely recommend Crossing Condotti to others but we may just keep it our little secret! Can’t wait to return to Rome and stay with you again.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Jennifer",
+                    "body": "We really enjoyed our stay here, it’s a beautiful hotel, great location and above all so friendly!",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Fabrizio & June",
+                    "body": "The room are very stylish and elegant and really make you feel like you are staying in a friend’s cool apartment.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Emma",
+                    "body": "Firstly, the staff are amazing!!!!! On arrival, we were greeted by Gerald. He made us feel exceptionally welcome and we were gifted with espressos and cakes whilst checking in. He also spent time with us discussing which sights to see and provided us with a detailed map of how to get there and also what else to look out for on the way. He was exceptionally professional, with a friendly, warm manner. ….. He was a true Gent and will be very sorely missed.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Bob + Donna",
+                    "body": "We arrived dead tired and were met at the door by the exuberant + happy Francesco, who immediately created within us a feeling of welcome and warmth! Just what we needed! …",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Cady",
+                    "body": "Thank you for a wonderful stay! So glad to have found this gem of a hotel in such an amazing location with the most fantastic service. We love Rome and we’ll absolutely be back.",
+                    "class": "py-3"
+                },
+                {
+                    "layout": "review",
+                    "author": "Stephen",
+                    "body": "Crossing Condotti's Manager Gerald was a stand out. He is so helpful and kind. My (slightly demanding) son asked if the room had a \"milk frother\" to which the answer was, “Regrettably No”. Within 30 minutes one magically appeared in our room. Truly Superb Service!",
+                    "class": "py-3"
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "bordered-title",
+                    "title": {
+                        "tag": "h3",
+                        "content": "Read up on what the \"experts\" say about Crossing Collection",
+                        "class": "h4 text-uppercase text-brick mb-0"
+                    },
+                    "class": "mt-3 mb-2"
+                },
+                {
+                    "layout": "ratings",
+                    "items": [
+                        {
+                            "title": "MrandMrsSmith",
+                            "body": "4.7 out of 5",
+                            "image": {
+                                "description": "MrandMrsSmith 4.7 out of 5"
+                            },
+                            "score": "4,7"
+                        },
+                        {
+                            "title": "Tablethotels",
+                            "body": "19.3 out of 20",
+                            "image": {
+                                "description": "Tablethotels 19.3 out of 20"
+                            },
+                            "score": "19,3"
+                        },
+                        {
+                            "title": "Booking",
+                            "body": "9.5 Exceptional",
+                            "image": {
+                                "description": "Booking 9.5 Exceptional"
+                            },
+                            "score": "9,5"
+                        },
+                        {
+                            "title": "Expedia",
+                            "body": "9.8 Exceptional",
+                            "image": {
+                                "description": "Expedia 9.8 Exceptional"
+                            },
+                            "score": "9,8"
+                        },
+                        {
+                            "title": "Tripadvisor",
+                            "body": "Excellent",
+                            "image": {
+                                "description": "Tripadvisor Excellent – 5 out of 5 circles"
+                            },
+                            "dots": 5
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "flex-grid",
+            "tag": "section",
+            "class": [
+                "press-logo-inner-section",
+                "py-3",
+                "pt-0"
+            ],
+            "items": [
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Guardian.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ultratravel-Black_01.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/departureslogo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/sophisticatedliving.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/thenytimes_travel.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/T-L_MASTER_LOGO.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/The_Telegraph_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/louisvuitton.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/ELLE.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/TBAF_RVB.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/national-geographic-traveler.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                },
+                {
+                    "layout": "simple-image",
+                    "filename": "/press_logo/Conde_Nast_Traveler_logo.png",
+                    "description": "Go to press page",
+                    "class": "img-fluid",
+                    "link_class": "press-logo",
+                    "cta": {
+                        "href": "press",
+                        "link": true
+                    }
+                }
+            ],
+            "cta": {
+                "label": "Read travel articles here",
+                "href": "press",
+                "class": "text-center",
+                "link": true
+            }
+        }
+    ],
+    "title": "Guest Reviews | Crossing Condotti",
+    "meta": {
+        "description": "Find out what guests say about Crossing Condotti. Read the reviews and experiences of those who have stayed with us.",
+        "og:title": "Guest Reviews | Crossing Condotti",
+        "og:description": "Find out what guests say about Crossing Condotti. Read the reviews and experiences of those who have stayed with us."
+    }
+}

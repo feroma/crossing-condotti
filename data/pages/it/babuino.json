@@ -1,0 +1,265 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Babuino"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Matrimoniale/Twin Superior</p>"
+                    },
+                    "image": {
+                        "filename": "babuino_01.jpg",
+                        "description": "Babuino | Matrimoniale/Twin Superior",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Roma, sto arrivando!"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Un elegante scrittoio d’epoca vi accoglie nella vostra camera, dove una serie di stampe antiche decora le pareti. Abbandonatevi alla morbidezza dei cuscini e alla freschezza delle lenzuola, mentre sorseggiate un caffè… la vostra vacanza ha inizio.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Lasciatevi avvolgere dalla bellezza.</span>",
+                    "class": "sentence-wrapper bordered-bottom bordered-top"
+                },
+                {
+                    "filename": "babuino_02.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "_full-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>2 Adulti + 1 Baby</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>19mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "babuino_03.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "babuino_04.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "babuino_05.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "babuino_06.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">La camera è arredata con una selezione di iconiche lampade di design. Dalla Tolomeo alla Tizio, entrambe di Artemide, fino alla Parentesi di Flos. Nel cuore di Roma, il design si racconta qui attraverso alcuni dei suoi pezzi più rappresentativi.</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "babuino_07.jpg",
+                    "description": "Babuino | Matrimoniale/Twin Superior"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Babuino Superior Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 17,
+                    "description": "Scrittoio in piuma di mogano<br />Sicilia<br />(1800)",
+                    "filename": "ART_ELEMENTS_58.svg"
+                },
+                {
+                    "id": 15,
+                    "description": "A. Castiglioni/P. Manzù<br />Lampada a sospensione Parentesi<br />(1971)",
+                    "filename": "ART_ELEMENTS_40.svg"
+                },
+                {
+                    "id": 14,
+                    "description": "Richard Sapper<br />Lampada da tavolo Tizio<br />(1972)",
+                    "filename": "ART_ELEMENTS_53.svg"
+                },
+                {
+                    "id": 16,
+                    "description": "M. De Lucchi &amp; G. Fassina<br />Lampada da parete Tolomeo<br />(1986)",
+                    "filename": "ART_ELEMENTS_56.svg"
+                },
+                {
+                    "id": 13,
+                    "description": "Poul Kjærholm<br />Sedia PK1<br />(1955)",
+                    "filename": "ART_ELEMENTS_51.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>L’antico, un fascino senza tempo!</em>"
+            },
+            "image": {
+                "filename": "babuino_08.jpg",
+                "description": "L’antico, un fascino senza tempo!",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm)/Due letti singoli",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 36” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile"
+            ],
+            "items2": [
+                "Accesso gratuito a internet Wi-Fi",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Linea cortesia L’Occitane",
+                "Ciabatte",
+                "Accappatoi",
+                "Asciugacapelli"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente.</p> <p>Accesso alla kitchenette con macchina Nespresso per caffé e cappuccino, frigorifero con bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali.</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Babuino Matrimoniale/Twin Superior a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_condotti_babuino.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Matrimoniale/Twin Superior “Babuino” del Crossing Condotti, nel cuore di Roma. Stampe antiche e lampade iconiche.",
+        "og:title": "Babuino Matrimoniale/Twin Superior a Roma | Crossing Condotti",
+        "og:image": "crossing_condotti_babuino.jpg",
+        "og:description": "Scoprite la camera Matrimoniale/Twin Superior “Babuino” del Crossing Condotti, nel cuore di Roma. Stampe antiche e lampade iconiche."
+    }
+}

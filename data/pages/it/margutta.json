@@ -1,0 +1,278 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Margutta"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Junior Suite</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "margutta_01.jpg",
+                        "description": "Margutta | Junior Suite",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Una storia custodita nel soffitto!"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Una camera con un soffitto a cassettoni che invita ad alzare lo sguardo. Riportato alla luce grazie a un accurato intervento di restauro, rivela oggi tutta la sua autenticità, in armonia con l’eleganza sobria delle pareti color tortora. La Junior Suite dispone inoltre di un piccolo patio e di un angolo dedicato al benessere: cromoterapia, bagno turco e doccia emozionale regalano un’esperienza rigenerante dopo una lunga giornata trascorsa tra le meraviglie di Roma.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "margutta_02.jpg",
+                    "description": "Margutta | Junior Suite",
+                    "class": "_full-height"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Un rifugio dove sentirsi subito a casa.</span>",
+                    "class": "sentence-wrapper  bordered-top"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Un angolo kitchenette per prepararsi un tè o un caffè in qualsiasi momento della giornata, mentre morbidi cuscini e lenzuola in puro cotone vi avvolgeranno in un sonno rigenerante.</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "margutta_03.jpg",
+                    "description": "Margutta | Junior Suite",
+                    "class": "_full-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>4 Adulti</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>35mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Bar-Kitchenette, Hammam con luci LED per la cromoterapia</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "margutta_04.jpg",
+                    "description": "Margutta | Junior Suite",
+                    "class": "_full-height"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "margutta_05.jpg",
+                    "description": "Margutta | Junior Suite"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Ogni dettaglio di questa Junior Suite è pensato per farvi sentire come a casa. Dalla poltrona Carl Hansen & Søn, al divano letto che trova spazio in un’alcova, fino ad una serie di incisioni antiche che raffigurano Roma e decorano le pareti.</span>",
+                    "class": "sentence-wrapper bordered-bottom _bordered-top"
+                },
+                {
+                    "filename": "margutta_06.jpg",
+                    "description": "Margutta | Junior Suite"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Margutta Deluxe Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 15,
+                    "description": "A. Castiglioni/P. Manzù<br />Lampada a sospensione Parentesi<br />(1971)",
+                    "filename": "ART_ELEMENTS_40.svg"
+                },
+                {
+                    "id": 68,
+                    "description": "Dominique Sente &amp; Rudi Nijssen<br />Lampada da tavolo in ottone<br />Schwung Home",
+                    "filename": "ART_ELEMENTS_44.svg"
+                },
+                {
+                    "id": 69,
+                    "description": "Ayush Kasliwal<br />Tavolini Bowl<br />Mater Design",
+                    "filename": "ART_ELEMENTS_45.svg"
+                },
+                {
+                    "id": 67,
+                    "description": "Morten Gøttler Carl Hansen &amp; Søn<br />Poltrona Cuba<br />(1997)",
+                    "filename": "ART_ELEMENTS_42.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Un ritratto a olio su tela.</em>"
+            },
+            "image": {
+                "filename": "margutta_10.jpg",
+                "description": "Un ritratto a olio su tela.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm)",
+                "Letto singolo",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "Cabina armadio",
+                "TV LCD 40” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile",
+                "Accesso gratuito a internet Wi-Fi",
+                "Docking station Sonoro per iPod/iPhone con sistema audio Bluetooth e ricarica universale",
+                "Riscaldamento e aria condizionata con regolazione autonoma"
+            ],
+            "items2": [
+                "Piccolo patio",
+                "Poltrona Carl Hansen & Son",
+                "Divano nell’alcova",
+                "Extra TV LCD 40” con SKY canali sport e cinema",
+                "Angolo bar con bevande analcoliche gratuite",
+                "Macchina da caffè Nespresso con funzione cappuccino",
+                "Bollitore con selezione di tè e biscottini",
+                "Doccia e bagno turco con illuminazione LED per la cromoterapia",
+                "Linea cortesia L’Occitane",
+                "Ciabatte e Accappatoi",
+                "Asciugacapelli e Scaldasalviette"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Margutta Junior Suite a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_margutta_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Junior Suite “Margutta” del Crossing Condotti, nel cuore di Roma. Soffitto a cassettoni, patio e hammam.",
+        "og:title": "Margutta Junior Suite a Roma | Crossing Condotti",
+        "og:image": "crossing_margutta_condotti.jpg",
+        "og:description": "Scoprite la camera Junior Suite “Margutta” del Crossing Condotti, nel cuore di Roma. Soffitto a cassettoni, patio e hammam."
+    }
+}

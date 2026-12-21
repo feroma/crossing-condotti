@@ -8,7 +8,7 @@
         <div class="container">
           <div class="row align-items-center">
             <div class="logo d-none d-sm-block">
-              <img src="~/assets/images/crossing-condotti-logo-text.png" class="img-fluid">
+              <img src="~/assets/images/crossing-condotti-logo-text.png" class="img-fluid" alt="Crossing Condotti">
             </div>
             <!--          <language-switcher/>-->
             <close @click.native.stop.prevent="toggleMenu" class="ml-auto"/>

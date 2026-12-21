@@ -1,0 +1,127 @@
+{
+    "sections": [
+        {
+            "layout": "contacts",
+            "tag": "section",
+            "class": [
+                "intro-section  bg-gray-6"
+            ],
+            "column": "col-12 col-sm-9 \r\n\tcol-md-8 offset-md-1  \r\n\tcol-lg-6 offset-lg-2 \r\n\tpy-5  px-2 px-md-5 \r\n\tpt-md-min\r\n\td-flex flex-column justify-content-center",
+            "second_column": "colum-bg bg-gray-3\r\n\tcol-md-3 \r\n\tcol-lg-4  \r\n\tpx-2 pt-3 pt-md-5 order-md-2",
+            "image": {
+                "filename": "contacts.jpg",
+                "description": "Let’s get in touch",
+                "class": "img-center"
+            },
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "",
+                    "class": [
+                        "pr-lg-5"
+                    ],
+                    "title": {
+                        "tag": "h1",
+                        "class": "h1 text-white mb-3 mb-md-4",
+                        "content": "Reach out,<br>don’t be shy!"
+                    },
+                    "body": {
+                        "class": "text-gray-1",
+                        "html": "<p>Pop in, give us a ring, drop us a line or try out a smoke signal if you’re feeling adventurous. \r\nWe’ll help you plan your stay and take care of you requests. That’s the fun part of the job!</p><p>\r\nPlease note: our smoke signal interpretation skills are average at best. If no reply, please try another method.\r\n</p>"
+                    }
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Call us"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Click here to call us on:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"tel:+390669920633\">+39 06 69920633</a>"
+                    },
+                    "icon": "phone"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Message us"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Click here to message us on WhatsApp:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a target=\"_blank\" href=\"https://wa.me/390669920633\">+39 06 69920633</a>"
+                    },
+                    "icon": "whatsapp"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Visit us"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Click here to find us on the map:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111\" target=\"_blank\">Via Mario de' Fiori, 28<br>\r\n                  00187 - Rome, Italy</a>"
+                    },
+                    "icon": "pin"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Write to us"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Click here to send us an email:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"mailto:info@crossingcondotti.com\">info@crossingcondotti.com</a>"
+                    },
+                    "icon": "email"
+                }
+            ]
+        }
+    ],
+    "title": "Contact Us | Crossing Condotti",
+    "meta": {
+        "description": "Would you like to stay at Crossing Condotti, in the heart of Rome? Contact us for information, availability and bookings.",
+        "og:title": "Contact Us | Crossing Condotti",
+        "og:description": "Would you like to stay at Crossing Condotti, in the heart of Rome? Contact us for information, availability and bookings."
+    }
+}

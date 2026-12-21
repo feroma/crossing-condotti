@@ -1,0 +1,127 @@
+{
+    "sections": [
+        {
+            "layout": "contacts",
+            "tag": "section",
+            "class": [
+                "intro-section  bg-gray-6"
+            ],
+            "column": "col-12 col-sm-9 \r\n\tcol-md-8 offset-md-1  \r\n\tcol-lg-6 offset-lg-2 \r\n\tpy-5  px-2 px-md-5 \r\n\tpt-md-min\r\n\td-flex flex-column justify-content-center",
+            "second_column": "colum-bg bg-gray-3\r\n\tcol-md-3 \r\n\tcol-lg-4  \r\n\tpx-2 pt-3 pt-md-5 order-md-2",
+            "image": {
+                "filename": "contacts.jpg",
+                "description": "Contattateci",
+                "class": "img-center"
+            },
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "",
+                    "class": [
+                        "pr-lg-5"
+                    ],
+                    "title": {
+                        "tag": "h1",
+                        "class": "h1 text-white mb-3 mb-md-4",
+                        "content": "Contattateci,<br>non siate timidi!"
+                    },
+                    "body": {
+                        "class": "text-gray-1",
+                        "html": "<p>Passate a trovarci, telefonateci, mandateci un messaggio. Vi aiuteremo a pianificare il vostro soggiorno e ci prenderemo cura delle vostre richieste. Questa è la parte divertente del nostro lavoro!</p>"
+                    }
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Telefonateci"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Cliccate qui per telefonarci:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"tel:+390669920633\">+39 06 69920633</a>"
+                    },
+                    "icon": "phone"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Contattateci"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Cliccate qui per contattarci su WhatsApp:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a target=\"_blank\" href=\"https://wa.me/390669920633\">+39 06 69920633</a>"
+                    },
+                    "icon": "whatsapp"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Dove trovarci"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Cliccate qui per vedere dove siamo:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"https://www.google.com/maps/place//data=!4m2!3m1!1s0x132f6055aaa744fb:0xaf180f3e13def956?sa=X&ved=1t:8290&ictx=111\" target=\"_blank\">Via Mario de’ Fiori, 28<br>00187 – Roma – Italia</a>"
+                    },
+                    "icon": "pin"
+                },
+                {
+                    "layout": "contact-item",
+                    "class": [
+                        "py-1"
+                    ],
+                    "tag": "div",
+                    "title": {
+                        "class": "",
+                        "text_class": "text-white text-uppercase",
+                        "content": "Scriveteci"
+                    },
+                    "body": {
+                        "class": "text-gray-2",
+                        "content": "Cliccate qui per inviarci una email:"
+                    },
+                    "value": {
+                        "class": "text-white h4 font-weight-bold",
+                        "content": "<a href=\"mailto:info@crossingcondotti.com\">info@crossingcondotti.com</a>"
+                    },
+                    "icon": "email"
+                }
+            ]
+        }
+    ],
+    "title": "Contatti | Crossing Condotti",
+    "meta": {
+        "description": "Desiderate soggiornare al Crossing Condotti, nel cuore di Roma? Contattateci per informazioni, disponibilità e prenotazioni.",
+        "og:title": "Contatti | Crossing Condotti",
+        "og:description": "Desiderate soggiornare al Crossing Condotti, nel cuore di Roma? Contattateci per informazioni, disponibilità e prenotazioni."
+    }
+}

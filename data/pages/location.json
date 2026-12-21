@@ -1,0 +1,183 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "Surrounded by Rome, right in the Eternal City’s centre."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "location_hero.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Immerse yourself in glamour, history and a healthy serving of La Dolce Vita."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Condotti is tucked around the corner from its namesake, Rome’s luxury shopping street, with the Spanish Steps just a short stroll down the cobblestones. Step outside and you’re instantly swept into a neighbourhood where luxury meets the ateliers and art studios of nearby Via Margutta.<br><br>\r\nWanderers in search of history can amble over to the Trevi Fountain, the Pantheon or Piazza Navona without a map. Let the Eternal City be your guide as you explore ancient Roman wonders.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "googlemaps-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Open Google Map",
+                        "href": "https://www.google.com/maps/place/Crossing+Condotti/@41.9057825,12.4787535,17z/data=!3m1!4b1!4m7!3m6!1s0x132f6055aaa744fb:0xaf180f3e13def956!5m1!1s2018-09-30!8m2!3d41.9057785!4d12.4809422",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 text-center mb-2",
+                "content": "Milano is a well-connected little city, see options on how to get to us below."
+            },
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Rome is a well-connected city, see options on how to get to us below."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": ""
+                    }
+                },
+                {
+                    "layout": "accordion",
+                    "items": [
+                        {
+                            "title": "By flight",
+                            "icon": "icons/where_icon_1.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p><strong>Rome’s Fiumicino Leonardo Da Vinci airport</strong> is 30km from the city center. To get to Crossing Condotti your options include:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>There is a fixed fare of 55 euros + 1 euro per piece of luggage.</li>\r\n<li><strong>Public Transport</strong><br>There is an airport train called the Leonardo Express that runs from the airport to Roma Termini, the central station. The Leonardo Express departs every 30 minutes and is 14 euros per person.<br> \r\nFrom Roma Termini you can take a taxi which will cost between 12 – 18 euros, or alternatively the metro. On the metro take line A, direction Battistini until the stop Spagna which comes out 100 meters from Crossing Condotti. Metro tickets are 1.50 euros each.</li>\r\n</ul>"
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Plane icon"
+                        },
+                        {
+                            "title": "By train",
+                            "icon": "icons/where_icon_2.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>How to get to Crossing Condotti from Rome’s central Termini station which is 2,1km away from Crossing Condotti:</p>\r\n<ul>\r\n<li><strong>Car with private driver</strong><br>We can book this service for you if you send us the request in advance of your arrival.</li>\r\n<li><strong>Taxi</strong><br>The cost should be between 12 – 18 euros.</li>\r\n<li><strong>Public Transport</strong><br>Metro - tickets are 1.50 euros each. Take line A, direction Battistini until the stop Spagna which comes out 100 meters from Crossing Condotti.<br>\r\nBus - tickets are 1.50 euros each. Take bus ATAC number 492 to the Piazza San Silvestro stop, which is 450 meters from Crossing Condotti.\r\n</li>\r\n</ul>"
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Train icon"
+                        },
+                        {
+                            "title": "By car",
+                            "icon": "icons/where_icon_3.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>Crossing Condotti is located in a restricted traffic area where you cannot enter between 6:30 am and 7:00 pm. We advise that you leave your car at the Villa Borghese parking lot (the fee is 20 euros per day) or at the Ludovisi parking lot (the fee is 18 euros per day).</p>"
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Car icon"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "title": "Location in Central Rome | Crossing Condotti",
+    "meta": {
+        "description": "Stay in the heart of Rome, between the Spanish Steps and Via dei Condotti. Discover the most iconic sights of the city starting from Crossing Condotti.",
+        "og:title": "Location in Central Rome | Crossing Condotti",
+        "og:description": "Stay in the heart of Rome, between the Spanish Steps and Via dei Condotti. Discover the most iconic sights of the city starting from Crossing Condotti."
+    }
+}

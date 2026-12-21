@@ -1,0 +1,265 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Borgognona"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Double Twin Deluxe</p>"
+                    },
+                    "image": {
+                        "filename": "borgognona_01.jpg",
+                        "description": "Borgognona | Double Twin Deluxe",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "The beauty is in the light."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>In this room, the light filters in from the full-length windows illuminating the designer furniture. \r\nBorgognona is decorated with wall lamps above the two bedside tables made by local artisans and a pair of Neapolitan tureens from the family collection.\r\nThe bar kitchenette gives you the freedom to enjoy snacks and coffee breaks whenever you like for a moment of pure relaxation during your stay in Rome.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borgognona_02.jpg",
+                    "description": "Borgognona | Double Twin Deluxe",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "borgognona_03.jpg",
+                    "description": "Borgognona | Double Twin Deluxe",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "borgognona_04.jpg",
+                    "description": "Borgognona | Double Twin Deluxe",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>2 Adults + 1 Child</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>26 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Bar Kitchenette, Chromotherapy</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borgognona_05.jpg",
+                    "description": "Borgognona | Double Twin Deluxe"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">\r\nRelax into the iconic RAR rocking chair by Eames with its 50s charm accompanied by a DCW Mantis lamp by Bernard Schootlander. \r\nThe designer items in this room create a timeless corner where you can take refuge after a long day of exploring Rome.</span>",
+                    "class": "sentence-wrapper bordered-top"
+                },
+                {
+                    "filename": "borgognona_06.jpg",
+                    "description": "Borgognona | Double Twin Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borgognona_07.jpg",
+                    "description": "Borgognona | Double Twin Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Borgognona Deluxe Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 66,
+                    "description": "Pair of Soup Tureens <br />Naples<br />(1700)",
+                    "filename": "ART_ELEMENTS_36.svg"
+                },
+                {
+                    "id": 65,
+                    "description": "Bernard Schottlander<br />DCW Mantis Floor Lamp<br />(1951)",
+                    "filename": "ART_ELEMENTS_35.svg"
+                },
+                {
+                    "id": 62,
+                    "description": "Davide Groppi<br />Hako 2 Light<br />(2000)",
+                    "filename": "ART_ELEMENTS_32.svg"
+                },
+                {
+                    "id": 64,
+                    "description": "Mario Nanni<br />Viabizzuno Cylinder Lights<br />(2015)",
+                    "filename": "ART_ELEMENTS_34.svg"
+                },
+                {
+                    "id": 63,
+                    "description": "Charles &amp; Ray Eames<br />Plastic Armchair RAR<br />(1950)",
+                    "filename": "ART_ELEMENTS_33.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>A portrait from the past.</em>"
+            },
+            "image": {
+                "filename": "borgognona_08.jpg",
+                "description": "A portrait from the past.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen (180cm)/twin size beds",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "40\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe",
+                "Free Wi-Fi",
+                "Docking station for iPod/iPhone with Bluetooth sound system/Universal charging station by Sonoro"
+            ],
+            "items2": [
+                "Individual air-conditioning and heating control",
+                "Bar Kitchenette with free soft drinks",
+                "Nespresso coffee machine and cappuccino maker",
+                "Electric kettle & Sweet snacks",
+                "Walk-in shower with chromotherapy by Antonio Lupi",
+                "L'Occitane toiletry amenities",
+                "Slippers & Bathrobes",
+                "Hairdryer",
+                "Heated towel rail"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Borgognona Double/Twin Deluxe in Rome | Crossing Condotti",
+    "meta": {
+        "image": "crossing_borgognona_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "The beauty is in the light. In this room, the light filters in from the full-length windows illuminating the designer furniture. Borgognona is decorated with wall lamps above the two bedside tables made by local artisans and a pair of Neapolitan tureens from the family collection. The bar kitchenette gives you the freedom to enjoy snacks and coffee breaks whenever you like for a moment of pure relaxation during your stay in Rome.",
+        "og:title": "Borgognona Double/Twin Deluxe in Rome | Crossing Condotti",
+        "og:image": "crossing_borgognona_condotti.jpg",
+        "og:description": "The beauty is in the light. In this room, the light filters in from the full-length windows illuminating the designer furniture. Borgognona is decorated with wall lamps above the two bedside tables made by local artisans and a pair of Neapolitan tureens from the family collection. The bar kitchenette gives you the freedom to enjoy snacks and coffee breaks whenever you like for a moment of pure relaxation during your stay in Rome."
+    }
+}

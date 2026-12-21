@@ -1,0 +1,833 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "In the middle of it all …."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "favorites_hero.jpg",
+                        "description": "",
+                        "class": "img-op patina-3"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow img-op"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Between Piazza di Spagna and Via dei Condotti!"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Condotti is at the centre of the Eternal City. Ancient Roman beauty surrounds you from all angles, from simple street corners to boutiques, restaurants, bars and the most famous monuments of Rome, we are in the heart of an unforgettable city waiting to welcome you on your holiday.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "map",
+            "tag": "section",
+            "class": [
+                "no-bg-col bg-white _d-none _d-sm-block"
+            ],
+            "image": {
+                "filename": "location_map.jpg",
+                "description": "Rome is a well-connected city, see options on how to get to us below."
+            }
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "accordion",
+                    "items": [
+                        {
+                            "title": "Eat & Drink",
+                            "icon": "icons/zone_icon_1.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc1",
+                                            "title": "FOR BREAKFAST",
+                                            "childs": [
+                                                "eat_1",
+                                                "eat_2",
+                                                "eat_3"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc2",
+                                            "title": "A DELICIOUS BREAK",
+                                            "childs": [
+                                                "eat_4",
+                                                "eat_5",
+                                                "eat_6"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc3",
+                                            "title": "FOR LUNCH",
+                                            "childs": [
+                                                "eat_7",
+                                                "eat_8",
+                                                "eat_9"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc4",
+                                            "title": "FOR APERITIF",
+                                            "childs": [
+                                                "eat_10",
+                                                "eat_11",
+                                                "eat_12"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc5",
+                                            "title": "FOR DINNER",
+                                            "childs": [
+                                                "eat_13",
+                                                "eat_14",
+                                                "eat_15",
+                                                "eat_16",
+                                                "eat_17",
+                                                "eat_18"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc6",
+                                            "title": "FOR AFTER DINNER",
+                                            "childs": [
+                                                "eat_19",
+                                                "eat_20"
+                                            ]
+                                        },
+                                        {
+                                            "id": "lc7",
+                                            "title": "VEGETARIAN OPTION",
+                                            "childs": [
+                                                "eat_21"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "GRAN CAFFÈ LA CAFFETTIERA",
+                                            "address": "Piazza di Pietra 65",
+                                            "gmaps": "https://goo.gl/maps/GVKiGx2HGzT2",
+                                            "description": "For breakfast overlooking the Temple of Hadrian. The Gran Caffè serves traditional Neapolitan coffee in the heart of Rome."
+                                        },
+                                        "eat_2": {
+                                            "title": "LA BUVETTE",
+                                            "address": "Via Vittoria 44",
+                                            "gmaps": "https://www.google.it/maps/place/La+Buvette/@41.9069026,12.4779593,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6055bd98a7a7:0x5e1a5e47da3e687e!8m2!3d41.9069026!4d12.4801533",
+                                            "description": "La Buvette is a short distance from Crossing Condotti and offers quiet calm outdoor seating. A great local venue known by Romans and not commonly visited by tourists this place gives you a quintessential Roman breakfast experience with top quality products and service."
+                                        },
+                                        "eat_3": {
+                                            "title": "GINGER – SPAGNA",
+                                            "address": "Via Borgognona 43-46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Borgognona+43-46,+Rome",
+                                            "description": "Tucked away on a refined side street parallel to Via dei Condotti, this location blends a minimalist interior design with charming outdoor seating. Inside, crisp white walls are adorned with vibrant displays of fresh fruit, creating a light and invigorating ambiance. It's a favourite for health-conscious breakfasts, offering smoothies, milkshakes, and more."
+                                        },
+                                        "eat_4": {
+                                            "title": "CIAMPINI",
+                                            "address": "Piazza San Lorenzo in Lucina 29",
+                                            "gmaps": "https://www.google.it/maps/place/Ciampini+Roma/@41.9037414,12.4758413,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6056ab4baba9:0x4aac0f2340f1917!8m2!3d41.9037414!4d12.4780353",
+                                            "description": "This is the place to try a real Roman sandwich. Located just a few steps from the parliament building it is common to find yourself in a crowd of tourists and politicians all enjoying a quick sandwich together."
+                                        },
+                                        "eat_5": {
+                                            "title": "FATA MORGANA – CROCE",
+                                            "address": "Via della Croce 46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+46,+Rome",
+                                            "description": "Among the best ice-cream parlors in the center of Rome, especially if you want to experience interesting flavours. Try their tobacco leaf flavoured cones or the black rice, panettone, lavender or rosemary flavoured gelato. Experiment with the options and let us know what you thought!"
+                                        },
+                                        "eat_6": {
+                                            "title": "IL FORNAIO DELLA SARDEGNA",
+                                            "address": "Via delle Carrozze 85",
+                                            "gmaps": "https://www.google.com/maps/search/Via+delle+Carrozze+85,+Rome",
+                                            "description": "Utterly unpretentious and deliciously casual, this local gem is perfect for a quick yet authentic bite. Here, guests can savour artisanal focaccias, flavourful pizzas, traditional platters of Sardinian cold cuts and cheeses, as well as wines and freshly baked desserts – all imbued with the warmth and aromas of home and heritage."
+                                        },
+                                        "eat_7": {
+                                            "title": "GINGER – CORTE LAICA",
+                                            "address": "Via Del Corso 173",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Corso+173,+Rome",
+                                            "description": "Located within the majestic 18th-century Palazzo Raggi, this stylish outpost offers the ideal midday pause. Its menu focuses on vibrant, healthful options – from nourishing bowls and fresh salads to warm Mediterranean dishes – all crafted with seasonal, organic ingredients."
+                                        },
+                                        "eat_8": {
+                                            "title": "DILLÀ",
+                                            "address": "Via Mario de' Fiori 41",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+41,+Rome",
+                                            "description": "Just a short stroll from Crossing Condotti, Dillà is a charming, intimate spot with a curated menu and refined ambiance. Lunch here features tempting starters, classic Roman and Mediterranean pasta dishes, flavourful meat and fish mains, and more inventive seasonal creations with fresh ingredients."
+                                        },
+                                        "eat_9": {
+                                            "title": "Antica Enoteca",
+                                            "address": "Via della Croce 76/b",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+76/b,+Rome",
+                                            "description": "Nestled in the heart of Rome's historic lanes, this evocative wine bar serves authentic Roman cuisine alongside an extensive wine list. The warmly praised staff – renowned for their genuine hospitality – only adds to the inviting, timeless character of this beloved venue."
+                                        },
+                                        "eat_10": {
+                                            "title": "SALOTTO 42",
+                                            "address": "Piazza di Pietra 42",
+                                            "gmaps": "https://www.google.it/maps/place/Salotto42/@41.900114,12.477109,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60523e52dbb3:0xaedd4cc9aa4c2adc!8m2!3d41.900114!4d12.479303",
+                                            "description": "This is a great choice for a classic Roman aperitivo. Roman personalities often meet here for a drink in the early evening. The design is inspired by the past with furniture from the '20s and 50s. Sit back, relax, end your day with an aperitivo drink and take in the view of the Temple of Hadrian."
+                                        },
+                                        "eat_11": {
+                                            "title": "SETTIMO",
+                                            "address": "Via Lombardia 47",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Lombardia+47,+Rome",
+                                            "description": "Perched on the 7th floor of the Sofitel Villa Borghese, this elegant rooftop bar and restaurant offers one of the most breathtaking views in Rome. Sip a signature cocktail, refined wine, or a classic Spritz as the sun sets over the city, Villa Borghese gardens, and St. Peter's dome in the distance."
+                                        },
+                                        "eat_12": {
+                                            "title": "GIGI RIGOLATTO",
+                                            "address": "Piazza della Minerva 69",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Minerva+69,+Rome",
+                                            "description": "Located atop the Orient Express La Minerva hotel, this rooftop destination combines sophisticated dining with an extraordinary panorama of the Eternal City and the Pantheon dome. The cocktail menu embraces contemporary mixology with unique and inventive creations."
+                                        },
+                                        "eat_13": {
+                                            "title": "Molto",
+                                            "address": "Viale dei Parioli 122",
+                                            "gmaps": "https://www.google.it/maps/place/Molto/@41.927664,12.484235,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61202efd354b:0xc33da1e6e2b7f2be!8m2!3d41.927664!4d12.486429",
+                                            "description": "Molto has an elegant, refined atmosphere, and is a great choice to enjoy some high end dining. They specialise in Italian rotisserie dishes, options include: free-range chicken, rabbit, duck, suckling pig, game, quail or leg of lamb."
+                                        },
+                                        "eat_14": {
+                                            "title": "Renato e Luisa",
+                                            "address": "Via dei Barbieri 25",
+                                            "gmaps": "https://www.google.it/maps/place/Renato+e+Luisa+Quelli+della+Taverna/@41.8953127,12.473552,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604ede567681:0xe789e5f097687196!8m2!3d41.8953127!4d12.475746",
+                                            "description": "Renato e Luisa has an informal and familiar vibe. By reworking ancient flavours and traditional cuisine, the food is made lighter and tastier. Take your time to enjoy their seasonal products including extra virgin olive oil and bread, breadsticks and homemade desserts."
+                                        },
+                                        "eat_15": {
+                                            "title": "Il Gabriello",
+                                            "address": "Via Vittoria 51",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Vittoria+51,+Rome",
+                                            "description": "A few steps from Crossing Condotti, this cosy trattoria offers a heartfelt interpretation of Italian and Mediterranean cuisine. Dishes are rooted in Roman and coastal traditions, served beneath the warm brick arches of a space that feels both intimate and authentic."
+                                        },
+                                        "eat_16": {
+                                            "title": "Ditirambo",
+                                            "address": "Piazza della Cancelleria 74",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Cancelleria+74,+Rome",
+                                            "description": "A stone's throw from Piazza Navona, Ditirambo is a historic favourite known for its refined take on Roman and Italian cuisine. With a focus on homemade pasta and seasonal ingredients, its well-curated wine list highlights both Italian and international labels."
+                                        },
+                                        "eat_17": {
+                                            "title": "Roscioli Salumeria con Cucina",
+                                            "address": "Via del Giubbonari 21",
+                                            "gmaps": "https://www.google.com/maps/search/Via+del+Giubbonari+21,+Rome",
+                                            "description": "A famous deli-osteria just steps from Campo de' Fiori. A lively and informal setting, with iconic dishes like carbonara, amatriciana, and cacio e pepe made with great attention to the quality of the ingredients. Here, traditional Roman cuisine meets a selection of high-quality cold cuts, cheeses, and wines."
+                                        },
+                                        "eat_18": {
+                                            "title": "Nonna Betta",
+                                            "address": "Via Del Portico d'Ottavia 16",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Portico+d%27Ottavia+16,+Rome",
+                                            "description": "A restaurant in the heart of the Jewish Quarter, featuring dishes from the Roman Jewish tradition such as the famous double-fried carciofi alla giudia and kosher versions of classic pastas like carbonara with cured beef instead of guanciale, along with other specialties prepared with fresh ingredients and following the kosher style philosophy."
+                                        },
+                                        "eat_19": {
+                                            "title": "Gregory's",
+                                            "address": "Via Gregoriana 54/a",
+                                            "gmaps": "https://www.google.it/maps/place/Gregory%27s+Jazz+club/@41.904352,12.482958,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ab3dc7cc65:0xace20af2dc09bcc0!8m2!3d41.904352!4d12.485152",
+                                            "description": "This whisky bar hosts different live music acts nightly."
+                                        },
+                                        "eat_20": {
+                                            "title": "LA MÉNAGÈRE",
+                                            "address": "Via Mario de' Fiori 98",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+98,+Rome",
+                                            "description": "Just minutes from Crossing Condotti, this cosmopolitan venue merges classical elegance with contemporary flair. Ideal for a sophisticated after-dinner drink, it offers creative cocktails, soft music, and a curated boutique featuring homeware, books, and floral arrangements – a truly multi-sensory experience."
+                                        },
+                                        "eat_21": {
+                                            "title": "IL MARGUTTA VEGGY FOOD & ART",
+                                            "address": "Via Margutta 118",
+                                            "gmaps": "https://www.google.it/maps/place/Il+Margutta+veggy+food+%26+art/@41.909483,12.476181,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60ff4ae485db:0xa5d648bb92d279dc!8m2!3d41.909483!4d12.478375",
+                                            "description": "Il Margutta is a vegetarian institution in Rome which first opened its doors back in 1979. It is located in Via Margutta, a cozy street of antique dealers and artists."
+                                        },
+                                        "shop_1": {
+                                            "title": "Antica Barberia Peppino",
+                                            "address": "Via della Vite 64",
+                                            "gmaps": "https://www.google.it/maps/place/Antica+Barberia/@41.904075,12.4798031,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60547c19eb01:0xcb1327c80ec993e1!8m2!3d41.904075!4d12.4819918",
+                                            "description": "This historic barbershop has been in business since 1957! Located just around the corner in Piazza di Spagna this is where Roman nobility go for a haircut or a beard trim."
+                                        },
+                                        "shop_2": {
+                                            "title": "Antico Forno Roscioli",
+                                            "address": "Via dei Chiavari 34",
+                                            "gmaps": "https://www.google.it/maps/place/Antico+Forno+Roscioli/@41.8945658,12.4742452,15z/data=!4m5!3m4!1s0x0:0xefe9c24bc22bb313!8m2!3d41.8945658!4d12.4742452",
+                                            "description": "As one of the oldest bakeries in Rome, you cannot visit without trying their delicious flat red Roman pizza. Their products are unparalleled and after you have visited once, you will keep going back!"
+                                        },
+                                        "shop_3": {
+                                            "title": "Salsamenteria fratelli Fabbi",
+                                            "address": "Via della Croce 27",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Croce,+27,+00187+Roma+RM/@41.9082933,12.4651016,17z/data=!4m5!3m4!1s0x132f6055b113eeff:0x2707f83b3eb0e4ea!8m2!3d41.9062316!4d12.4801036",
+                                            "description": "Stock up on gourmet meats, cheeses, truffles and much more at the Salsamenteria fratelli Fabbi."
+                                        },
+                                        "shop_4": {
+                                            "title": "Castroni",
+                                            "address": "Via Cola di Rienzo 196",
+                                            "gmaps": "https://www.google.it/maps/place/Castroni/@41.9073405,12.4631382,15z/data=!4m2!3m1!1s0x0:0xf5aebb0887274504?ved=2ahUKEwiUxZWD3MfeAhVRJBoKHd1lCysQ_BIwCnoECAAQCA",
+                                            "description": "Since 1932 Castroni has been stocking roasted coffee, oils, wines, exotic foods, sweets, teas, drinks and liqueurs from all over the world. This is the most famous food and ingredients store in the city. If you are undecided about what gourmet souvenir to buy Gérald and Francesco are full of suggestions and recommendations."
+                                        },
+                                        "shop_5": {
+                                            "title": "Piccadilly",
+                                            "address": "Via Sistina 92",
+                                            "gmaps": "https://www.google.it/maps/place/Piccadilly+0+-+12/@41.9049959,12.4854416,15z/data=!4m2!3m1!1s0x0:0x594f05fe9710813a?ved=2ahUKEwiEnNT5o8feAhWMyIUKHQ6TAtsQ_BIwCnoECAAQCA",
+                                            "description": "Piccadilly is a boutique nearby the Sistine Theatre for childrenswear shopping where Romans go to purchase an outfit for special occasions. Local clientele have been going there for generations to pick out beautiful coats with a velvet collar, kilts or an intricate one piece for a baby."
+                                        },
+                                        "shop_6": {
+                                            "title": "Nia",
+                                            "address": "Via Vittoria 48",
+                                            "gmaps": "https://www.google.it/maps/place/Nia/@41.906972,12.480022,15z/data=!4m5!3m4!1s0x0:0x377207856b6a66c1!8m2!3d41.906972!4d12.480022",
+                                            "description": "This historic boutique in Via Vittoria has been a top pick for international clientele for over 30 years. A shopping destination unto itself this boutique is housed inside a historic mansion and has a range of garments, tailored pieces, classic brands and emerging brands."
+                                        },
+                                        "art_1": {
+                                            "title": "Appia Antica",
+                                            "address": "Via Appia Antica",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Appia+Antica,+Rome",
+                                            "description": "The Appia Antica is the old Roman Appian Way dotted with ruins, old houses and catacombs. A visit to this archeological and nature park is a pleasant change from the city center. The mausoleums, sepulchers, towers and tombs are a unique testimony to the grandeur of Rome."
+                                        },
+                                        "art_2": {
+                                            "title": "Chiesa di Sant'Ignazio di Loyola, Chiesa del Gesù e Basilica di San Clemente",
+                                            "address": "Via del Caravita 8, Via degli Astalli 16 e Via Labicana 95",
+                                            "gmaps": "https://www.google.com/maps/dir/Via+del+Caravita+8,+Roma/Via+degli+Astalli+16,+Roma/Via+Labicana+95,+Roma",
+                                            "description": "Rome has over 900 churches each worth visiting for its own history and beauty. If you can't quite make it to all 900, we recommend these three, which are quintessential examples and intriguing from both inside and out."
+                                        },
+                                        "art_3": {
+                                            "title": "Galleria Doria Pamphilj",
+                                            "address": "Via del Corso 305",
+                                            "gmaps": "https://www.google.com/maps/place/Via+del+Corso,+305,+00186+Roma+RM/@41.8979852,12.4793733,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604d7bec6b2d:0x2ac7cd7b13459297!8m2!3d41.8979852!4d12.481562",
+                                            "description": "The Palazzo Doria Pamphilij hosts an extensive and very majestic collection of paintings, furnishings and statues. Look out for the artist's signature on the works, you will find yourself in the company of Tintoretto, Tiziano, Raffaello, Caravaggio, Bernini, Velazquez and many others."
+                                        },
+                                        "art_4": {
+                                            "title": "Palazzo Altemps",
+                                            "address": "Piazza S. Apollinare 46",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+di+S.+Apollinare,+46,+00186+Roma+RM/@41.9011206,12.470908,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6050700a6d89:0x15fba8a6cb300dfa!8m2!3d41.9011206!4d12.4730967",
+                                            "description": "This palazzo is close to Piazza Navona. One of four sites of the National Roman Museum is currently housed within this magnificent architectural setting. This particular branch of the museum is dedicated to the history of collecting."
+                                        },
+                                        "art_5": {
+                                            "title": "Vicus Caprarius",
+                                            "address": "Vicolo del Puttarello 25",
+                                            "gmaps": "https://www.google.com/maps/place/Vicolo+del+Puttarello,+25,+00187+Roma+RM/@41.9003924,12.4818893,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ad2afddf89:0xc30ffa7ea5a0c5c3!8m2!3d41.9003924!4d12.484078",
+                                            "description": "This is one part of the underground route that extends below the Trevi district. The Trevi Fountain is of course one of the icons of Rome, but this archaeological area will take you through the different eras of the history of the city. A rare experience not to be missed."
+                                        },
+                                        "art_6": {
+                                            "title": "Palazzo Valentini",
+                                            "address": "Via Quattro Novembre 119a",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Quattro+Novembre+119a,+Rome",
+                                            "description": "Palazzo Valentini is a Renaissance palace in central Rome, near Trajan's Column. Built in the 16th century, it now hosts institutional offices and features an extraordinary underground archaeological area with remains of ancient Roman villas."
+                                        },
+                                        "art_7": {
+                                            "title": "Basilica di San Pietro in Vincoli",
+                                            "address": "Piazza di San Pietro in Vincoli 4/A",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+di+San+Pietro+in+Vincoli+4/A,+Rome",
+                                            "description": "The Basilica of San Pietro in Vincoli is an ancient church in Rome, founded in the 5th century and dedicated to Saint Peter in Chains. It is famous for housing Michelangelo's monumental statue of Moses, created for the tomb of Pope Julius II and considered one of the masterpieces of Renaissance art."
+                                        }
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Eat & drink icon"
+                        },
+                        {
+                            "title": "Shopping",
+                            "icon": "icons/zone_icon_2.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc8",
+                                            "title": "Shopping",
+                                            "childs": [
+                                                "shop_1",
+                                                "shop_2",
+                                                "shop_4",
+                                                "shop_5",
+                                                "shop_6"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "GRAN CAFFÈ LA CAFFETTIERA",
+                                            "address": "Piazza di Pietra 65",
+                                            "gmaps": "https://goo.gl/maps/GVKiGx2HGzT2",
+                                            "description": "For breakfast overlooking the Temple of Hadrian. The Gran Caffè serves traditional Neapolitan coffee in the heart of Rome."
+                                        },
+                                        "eat_2": {
+                                            "title": "LA BUVETTE",
+                                            "address": "Via Vittoria 44",
+                                            "gmaps": "https://www.google.it/maps/place/La+Buvette/@41.9069026,12.4779593,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6055bd98a7a7:0x5e1a5e47da3e687e!8m2!3d41.9069026!4d12.4801533",
+                                            "description": "La Buvette is a short distance from Crossing Condotti and offers quiet calm outdoor seating. A great local venue known by Romans and not commonly visited by tourists this place gives you a quintessential Roman breakfast experience with top quality products and service."
+                                        },
+                                        "eat_3": {
+                                            "title": "GINGER – SPAGNA",
+                                            "address": "Via Borgognona 43-46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Borgognona+43-46,+Rome",
+                                            "description": "Tucked away on a refined side street parallel to Via dei Condotti, this location blends a minimalist interior design with charming outdoor seating. Inside, crisp white walls are adorned with vibrant displays of fresh fruit, creating a light and invigorating ambiance. It's a favourite for health-conscious breakfasts, offering smoothies, milkshakes, and more."
+                                        },
+                                        "eat_4": {
+                                            "title": "CIAMPINI",
+                                            "address": "Piazza San Lorenzo in Lucina 29",
+                                            "gmaps": "https://www.google.it/maps/place/Ciampini+Roma/@41.9037414,12.4758413,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6056ab4baba9:0x4aac0f2340f1917!8m2!3d41.9037414!4d12.4780353",
+                                            "description": "This is the place to try a real Roman sandwich. Located just a few steps from the parliament building it is common to find yourself in a crowd of tourists and politicians all enjoying a quick sandwich together."
+                                        },
+                                        "eat_5": {
+                                            "title": "FATA MORGANA – CROCE",
+                                            "address": "Via della Croce 46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+46,+Rome",
+                                            "description": "Among the best ice-cream parlors in the center of Rome, especially if you want to experience interesting flavours. Try their tobacco leaf flavoured cones or the black rice, panettone, lavender or rosemary flavoured gelato. Experiment with the options and let us know what you thought!"
+                                        },
+                                        "eat_6": {
+                                            "title": "IL FORNAIO DELLA SARDEGNA",
+                                            "address": "Via delle Carrozze 85",
+                                            "gmaps": "https://www.google.com/maps/search/Via+delle+Carrozze+85,+Rome",
+                                            "description": "Utterly unpretentious and deliciously casual, this local gem is perfect for a quick yet authentic bite. Here, guests can savour artisanal focaccias, flavourful pizzas, traditional platters of Sardinian cold cuts and cheeses, as well as wines and freshly baked desserts – all imbued with the warmth and aromas of home and heritage."
+                                        },
+                                        "eat_7": {
+                                            "title": "GINGER – CORTE LAICA",
+                                            "address": "Via Del Corso 173",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Corso+173,+Rome",
+                                            "description": "Located within the majestic 18th-century Palazzo Raggi, this stylish outpost offers the ideal midday pause. Its menu focuses on vibrant, healthful options – from nourishing bowls and fresh salads to warm Mediterranean dishes – all crafted with seasonal, organic ingredients."
+                                        },
+                                        "eat_8": {
+                                            "title": "DILLÀ",
+                                            "address": "Via Mario de' Fiori 41",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+41,+Rome",
+                                            "description": "Just a short stroll from Crossing Condotti, Dillà is a charming, intimate spot with a curated menu and refined ambiance. Lunch here features tempting starters, classic Roman and Mediterranean pasta dishes, flavourful meat and fish mains, and more inventive seasonal creations with fresh ingredients."
+                                        },
+                                        "eat_9": {
+                                            "title": "Antica Enoteca",
+                                            "address": "Via della Croce 76/b",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+76/b,+Rome",
+                                            "description": "Nestled in the heart of Rome's historic lanes, this evocative wine bar serves authentic Roman cuisine alongside an extensive wine list. The warmly praised staff – renowned for their genuine hospitality – only adds to the inviting, timeless character of this beloved venue."
+                                        },
+                                        "eat_10": {
+                                            "title": "SALOTTO 42",
+                                            "address": "Piazza di Pietra 42",
+                                            "gmaps": "https://www.google.it/maps/place/Salotto42/@41.900114,12.477109,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60523e52dbb3:0xaedd4cc9aa4c2adc!8m2!3d41.900114!4d12.479303",
+                                            "description": "This is a great choice for a classic Roman aperitivo. Roman personalities often meet here for a drink in the early evening. The design is inspired by the past with furniture from the '20s and 50s. Sit back, relax, end your day with an aperitivo drink and take in the view of the Temple of Hadrian."
+                                        },
+                                        "eat_11": {
+                                            "title": "SETTIMO",
+                                            "address": "Via Lombardia 47",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Lombardia+47,+Rome",
+                                            "description": "Perched on the 7th floor of the Sofitel Villa Borghese, this elegant rooftop bar and restaurant offers one of the most breathtaking views in Rome. Sip a signature cocktail, refined wine, or a classic Spritz as the sun sets over the city, Villa Borghese gardens, and St. Peter's dome in the distance."
+                                        },
+                                        "eat_12": {
+                                            "title": "GIGI RIGOLATTO",
+                                            "address": "Piazza della Minerva 69",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Minerva+69,+Rome",
+                                            "description": "Located atop the Orient Express La Minerva hotel, this rooftop destination combines sophisticated dining with an extraordinary panorama of the Eternal City and the Pantheon dome. The cocktail menu embraces contemporary mixology with unique and inventive creations."
+                                        },
+                                        "eat_13": {
+                                            "title": "Molto",
+                                            "address": "Viale dei Parioli 122",
+                                            "gmaps": "https://www.google.it/maps/place/Molto/@41.927664,12.484235,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61202efd354b:0xc33da1e6e2b7f2be!8m2!3d41.927664!4d12.486429",
+                                            "description": "Molto has an elegant, refined atmosphere, and is a great choice to enjoy some high end dining. They specialise in Italian rotisserie dishes, options include: free-range chicken, rabbit, duck, suckling pig, game, quail or leg of lamb."
+                                        },
+                                        "eat_14": {
+                                            "title": "Renato e Luisa",
+                                            "address": "Via dei Barbieri 25",
+                                            "gmaps": "https://www.google.it/maps/place/Renato+e+Luisa+Quelli+della+Taverna/@41.8953127,12.473552,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604ede567681:0xe789e5f097687196!8m2!3d41.8953127!4d12.475746",
+                                            "description": "Renato e Luisa has an informal and familiar vibe. By reworking ancient flavours and traditional cuisine, the food is made lighter and tastier. Take your time to enjoy their seasonal products including extra virgin olive oil and bread, breadsticks and homemade desserts."
+                                        },
+                                        "eat_15": {
+                                            "title": "Il Gabriello",
+                                            "address": "Via Vittoria 51",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Vittoria+51,+Rome",
+                                            "description": "A few steps from Crossing Condotti, this cosy trattoria offers a heartfelt interpretation of Italian and Mediterranean cuisine. Dishes are rooted in Roman and coastal traditions, served beneath the warm brick arches of a space that feels both intimate and authentic."
+                                        },
+                                        "eat_16": {
+                                            "title": "Ditirambo",
+                                            "address": "Piazza della Cancelleria 74",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Cancelleria+74,+Rome",
+                                            "description": "A stone's throw from Piazza Navona, Ditirambo is a historic favourite known for its refined take on Roman and Italian cuisine. With a focus on homemade pasta and seasonal ingredients, its well-curated wine list highlights both Italian and international labels."
+                                        },
+                                        "eat_17": {
+                                            "title": "Roscioli Salumeria con Cucina",
+                                            "address": "Via del Giubbonari 21",
+                                            "gmaps": "https://www.google.com/maps/search/Via+del+Giubbonari+21,+Rome",
+                                            "description": "A famous deli-osteria just steps from Campo de' Fiori. A lively and informal setting, with iconic dishes like carbonara, amatriciana, and cacio e pepe made with great attention to the quality of the ingredients. Here, traditional Roman cuisine meets a selection of high-quality cold cuts, cheeses, and wines."
+                                        },
+                                        "eat_18": {
+                                            "title": "Nonna Betta",
+                                            "address": "Via Del Portico d'Ottavia 16",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Portico+d%27Ottavia+16,+Rome",
+                                            "description": "A restaurant in the heart of the Jewish Quarter, featuring dishes from the Roman Jewish tradition such as the famous double-fried carciofi alla giudia and kosher versions of classic pastas like carbonara with cured beef instead of guanciale, along with other specialties prepared with fresh ingredients and following the kosher style philosophy."
+                                        },
+                                        "eat_19": {
+                                            "title": "Gregory's",
+                                            "address": "Via Gregoriana 54/a",
+                                            "gmaps": "https://www.google.it/maps/place/Gregory%27s+Jazz+club/@41.904352,12.482958,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ab3dc7cc65:0xace20af2dc09bcc0!8m2!3d41.904352!4d12.485152",
+                                            "description": "This whisky bar hosts different live music acts nightly."
+                                        },
+                                        "eat_20": {
+                                            "title": "LA MÉNAGÈRE",
+                                            "address": "Via Mario de' Fiori 98",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+98,+Rome",
+                                            "description": "Just minutes from Crossing Condotti, this cosmopolitan venue merges classical elegance with contemporary flair. Ideal for a sophisticated after-dinner drink, it offers creative cocktails, soft music, and a curated boutique featuring homeware, books, and floral arrangements – a truly multi-sensory experience."
+                                        },
+                                        "eat_21": {
+                                            "title": "IL MARGUTTA VEGGY FOOD & ART",
+                                            "address": "Via Margutta 118",
+                                            "gmaps": "https://www.google.it/maps/place/Il+Margutta+veggy+food+%26+art/@41.909483,12.476181,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60ff4ae485db:0xa5d648bb92d279dc!8m2!3d41.909483!4d12.478375",
+                                            "description": "Il Margutta is a vegetarian institution in Rome which first opened its doors back in 1979. It is located in Via Margutta, a cozy street of antique dealers and artists."
+                                        },
+                                        "shop_1": {
+                                            "title": "Antica Barberia Peppino",
+                                            "address": "Via della Vite 64",
+                                            "gmaps": "https://www.google.it/maps/place/Antica+Barberia/@41.904075,12.4798031,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60547c19eb01:0xcb1327c80ec993e1!8m2!3d41.904075!4d12.4819918",
+                                            "description": "This historic barbershop has been in business since 1957! Located just around the corner in Piazza di Spagna this is where Roman nobility go for a haircut or a beard trim."
+                                        },
+                                        "shop_2": {
+                                            "title": "Antico Forno Roscioli",
+                                            "address": "Via dei Chiavari 34",
+                                            "gmaps": "https://www.google.it/maps/place/Antico+Forno+Roscioli/@41.8945658,12.4742452,15z/data=!4m5!3m4!1s0x0:0xefe9c24bc22bb313!8m2!3d41.8945658!4d12.4742452",
+                                            "description": "As one of the oldest bakeries in Rome, you cannot visit without trying their delicious flat red Roman pizza. Their products are unparalleled and after you have visited once, you will keep going back!"
+                                        },
+                                        "shop_3": {
+                                            "title": "Salsamenteria fratelli Fabbi",
+                                            "address": "Via della Croce 27",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Croce,+27,+00187+Roma+RM/@41.9082933,12.4651016,17z/data=!4m5!3m4!1s0x132f6055b113eeff:0x2707f83b3eb0e4ea!8m2!3d41.9062316!4d12.4801036",
+                                            "description": "Stock up on gourmet meats, cheeses, truffles and much more at the Salsamenteria fratelli Fabbi."
+                                        },
+                                        "shop_4": {
+                                            "title": "Castroni",
+                                            "address": "Via Cola di Rienzo 196",
+                                            "gmaps": "https://www.google.it/maps/place/Castroni/@41.9073405,12.4631382,15z/data=!4m2!3m1!1s0x0:0xf5aebb0887274504?ved=2ahUKEwiUxZWD3MfeAhVRJBoKHd1lCysQ_BIwCnoECAAQCA",
+                                            "description": "Since 1932 Castroni has been stocking roasted coffee, oils, wines, exotic foods, sweets, teas, drinks and liqueurs from all over the world. This is the most famous food and ingredients store in the city. If you are undecided about what gourmet souvenir to buy Gérald and Francesco are full of suggestions and recommendations."
+                                        },
+                                        "shop_5": {
+                                            "title": "Piccadilly",
+                                            "address": "Via Sistina 92",
+                                            "gmaps": "https://www.google.it/maps/place/Piccadilly+0+-+12/@41.9049959,12.4854416,15z/data=!4m2!3m1!1s0x0:0x594f05fe9710813a?ved=2ahUKEwiEnNT5o8feAhWMyIUKHQ6TAtsQ_BIwCnoECAAQCA",
+                                            "description": "Piccadilly is a boutique nearby the Sistine Theatre for childrenswear shopping where Romans go to purchase an outfit for special occasions. Local clientele have been going there for generations to pick out beautiful coats with a velvet collar, kilts or an intricate one piece for a baby."
+                                        },
+                                        "shop_6": {
+                                            "title": "Nia",
+                                            "address": "Via Vittoria 48",
+                                            "gmaps": "https://www.google.it/maps/place/Nia/@41.906972,12.480022,15z/data=!4m5!3m4!1s0x0:0x377207856b6a66c1!8m2!3d41.906972!4d12.480022",
+                                            "description": "This historic boutique in Via Vittoria has been a top pick for international clientele for over 30 years. A shopping destination unto itself this boutique is housed inside a historic mansion and has a range of garments, tailored pieces, classic brands and emerging brands."
+                                        },
+                                        "art_1": {
+                                            "title": "Appia Antica",
+                                            "address": "Via Appia Antica",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Appia+Antica,+Rome",
+                                            "description": "The Appia Antica is the old Roman Appian Way dotted with ruins, old houses and catacombs. A visit to this archeological and nature park is a pleasant change from the city center. The mausoleums, sepulchers, towers and tombs are a unique testimony to the grandeur of Rome."
+                                        },
+                                        "art_2": {
+                                            "title": "Chiesa di Sant'Ignazio di Loyola, Chiesa del Gesù e Basilica di San Clemente",
+                                            "address": "Via del Caravita 8, Via degli Astalli 16 e Via Labicana 95",
+                                            "gmaps": "https://www.google.com/maps/dir/Via+del+Caravita+8,+Roma/Via+degli+Astalli+16,+Roma/Via+Labicana+95,+Roma",
+                                            "description": "Rome has over 900 churches each worth visiting for its own history and beauty. If you can't quite make it to all 900, we recommend these three, which are quintessential examples and intriguing from both inside and out."
+                                        },
+                                        "art_3": {
+                                            "title": "Galleria Doria Pamphilj",
+                                            "address": "Via del Corso 305",
+                                            "gmaps": "https://www.google.com/maps/place/Via+del+Corso,+305,+00186+Roma+RM/@41.8979852,12.4793733,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604d7bec6b2d:0x2ac7cd7b13459297!8m2!3d41.8979852!4d12.481562",
+                                            "description": "The Palazzo Doria Pamphilij hosts an extensive and very majestic collection of paintings, furnishings and statues. Look out for the artist's signature on the works, you will find yourself in the company of Tintoretto, Tiziano, Raffaello, Caravaggio, Bernini, Velazquez and many others."
+                                        },
+                                        "art_4": {
+                                            "title": "Palazzo Altemps",
+                                            "address": "Piazza S. Apollinare 46",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+di+S.+Apollinare,+46,+00186+Roma+RM/@41.9011206,12.470908,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6050700a6d89:0x15fba8a6cb300dfa!8m2!3d41.9011206!4d12.4730967",
+                                            "description": "This palazzo is close to Piazza Navona. One of four sites of the National Roman Museum is currently housed within this magnificent architectural setting. This particular branch of the museum is dedicated to the history of collecting."
+                                        },
+                                        "art_5": {
+                                            "title": "Vicus Caprarius",
+                                            "address": "Vicolo del Puttarello 25",
+                                            "gmaps": "https://www.google.com/maps/place/Vicolo+del+Puttarello,+25,+00187+Roma+RM/@41.9003924,12.4818893,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ad2afddf89:0xc30ffa7ea5a0c5c3!8m2!3d41.9003924!4d12.484078",
+                                            "description": "This is one part of the underground route that extends below the Trevi district. The Trevi Fountain is of course one of the icons of Rome, but this archaeological area will take you through the different eras of the history of the city. A rare experience not to be missed."
+                                        },
+                                        "art_6": {
+                                            "title": "Palazzo Valentini",
+                                            "address": "Via Quattro Novembre 119a",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Quattro+Novembre+119a,+Rome",
+                                            "description": "Palazzo Valentini is a Renaissance palace in central Rome, near Trajan's Column. Built in the 16th century, it now hosts institutional offices and features an extraordinary underground archaeological area with remains of ancient Roman villas."
+                                        },
+                                        "art_7": {
+                                            "title": "Basilica di San Pietro in Vincoli",
+                                            "address": "Piazza di San Pietro in Vincoli 4/A",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+di+San+Pietro+in+Vincoli+4/A,+Rome",
+                                            "description": "The Basilica of San Pietro in Vincoli is an ancient church in Rome, founded in the 5th century and dedicated to Saint Peter in Chains. It is famous for housing Michelangelo's monumental statue of Moses, created for the tomb of Pope Julius II and considered one of the masterpieces of Renaissance art."
+                                        }
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Shopping icon"
+                        },
+                        {
+                            "title": "Art & Culture",
+                            "icon": "icons/zone_icon_3.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "category",
+                                    "items": [
+                                        {
+                                            "id": "lc9",
+                                            "title": "Art & Culture",
+                                            "childs": [
+                                                "art_1",
+                                                "art_2",
+                                                "art_3",
+                                                "art_4",
+                                                "art_5",
+                                                "art_6",
+                                                "art_7"
+                                            ]
+                                        }
+                                    ],
+                                    "nodes": {
+                                        "eat_1": {
+                                            "title": "GRAN CAFFÈ LA CAFFETTIERA",
+                                            "address": "Piazza di Pietra 65",
+                                            "gmaps": "https://goo.gl/maps/GVKiGx2HGzT2",
+                                            "description": "For breakfast overlooking the Temple of Hadrian. The Gran Caffè serves traditional Neapolitan coffee in the heart of Rome."
+                                        },
+                                        "eat_2": {
+                                            "title": "LA BUVETTE",
+                                            "address": "Via Vittoria 44",
+                                            "gmaps": "https://www.google.it/maps/place/La+Buvette/@41.9069026,12.4779593,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6055bd98a7a7:0x5e1a5e47da3e687e!8m2!3d41.9069026!4d12.4801533",
+                                            "description": "La Buvette is a short distance from Crossing Condotti and offers quiet calm outdoor seating. A great local venue known by Romans and not commonly visited by tourists this place gives you a quintessential Roman breakfast experience with top quality products and service."
+                                        },
+                                        "eat_3": {
+                                            "title": "GINGER – SPAGNA",
+                                            "address": "Via Borgognona 43-46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Borgognona+43-46,+Rome",
+                                            "description": "Tucked away on a refined side street parallel to Via dei Condotti, this location blends a minimalist interior design with charming outdoor seating. Inside, crisp white walls are adorned with vibrant displays of fresh fruit, creating a light and invigorating ambiance. It's a favourite for health-conscious breakfasts, offering smoothies, milkshakes, and more."
+                                        },
+                                        "eat_4": {
+                                            "title": "CIAMPINI",
+                                            "address": "Piazza San Lorenzo in Lucina 29",
+                                            "gmaps": "https://www.google.it/maps/place/Ciampini+Roma/@41.9037414,12.4758413,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6056ab4baba9:0x4aac0f2340f1917!8m2!3d41.9037414!4d12.4780353",
+                                            "description": "This is the place to try a real Roman sandwich. Located just a few steps from the parliament building it is common to find yourself in a crowd of tourists and politicians all enjoying a quick sandwich together."
+                                        },
+                                        "eat_5": {
+                                            "title": "FATA MORGANA – CROCE",
+                                            "address": "Via della Croce 46",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+46,+Rome",
+                                            "description": "Among the best ice-cream parlors in the center of Rome, especially if you want to experience interesting flavours. Try their tobacco leaf flavoured cones or the black rice, panettone, lavender or rosemary flavoured gelato. Experiment with the options and let us know what you thought!"
+                                        },
+                                        "eat_6": {
+                                            "title": "IL FORNAIO DELLA SARDEGNA",
+                                            "address": "Via delle Carrozze 85",
+                                            "gmaps": "https://www.google.com/maps/search/Via+delle+Carrozze+85,+Rome",
+                                            "description": "Utterly unpretentious and deliciously casual, this local gem is perfect for a quick yet authentic bite. Here, guests can savour artisanal focaccias, flavourful pizzas, traditional platters of Sardinian cold cuts and cheeses, as well as wines and freshly baked desserts – all imbued with the warmth and aromas of home and heritage."
+                                        },
+                                        "eat_7": {
+                                            "title": "GINGER – CORTE LAICA",
+                                            "address": "Via Del Corso 173",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Corso+173,+Rome",
+                                            "description": "Located within the majestic 18th-century Palazzo Raggi, this stylish outpost offers the ideal midday pause. Its menu focuses on vibrant, healthful options – from nourishing bowls and fresh salads to warm Mediterranean dishes – all crafted with seasonal, organic ingredients."
+                                        },
+                                        "eat_8": {
+                                            "title": "DILLÀ",
+                                            "address": "Via Mario de' Fiori 41",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+41,+Rome",
+                                            "description": "Just a short stroll from Crossing Condotti, Dillà is a charming, intimate spot with a curated menu and refined ambiance. Lunch here features tempting starters, classic Roman and Mediterranean pasta dishes, flavourful meat and fish mains, and more inventive seasonal creations with fresh ingredients."
+                                        },
+                                        "eat_9": {
+                                            "title": "Antica Enoteca",
+                                            "address": "Via della Croce 76/b",
+                                            "gmaps": "https://www.google.com/maps/search/Via+della+Croce+76/b,+Rome",
+                                            "description": "Nestled in the heart of Rome's historic lanes, this evocative wine bar serves authentic Roman cuisine alongside an extensive wine list. The warmly praised staff – renowned for their genuine hospitality – only adds to the inviting, timeless character of this beloved venue."
+                                        },
+                                        "eat_10": {
+                                            "title": "SALOTTO 42",
+                                            "address": "Piazza di Pietra 42",
+                                            "gmaps": "https://www.google.it/maps/place/Salotto42/@41.900114,12.477109,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60523e52dbb3:0xaedd4cc9aa4c2adc!8m2!3d41.900114!4d12.479303",
+                                            "description": "This is a great choice for a classic Roman aperitivo. Roman personalities often meet here for a drink in the early evening. The design is inspired by the past with furniture from the '20s and 50s. Sit back, relax, end your day with an aperitivo drink and take in the view of the Temple of Hadrian."
+                                        },
+                                        "eat_11": {
+                                            "title": "SETTIMO",
+                                            "address": "Via Lombardia 47",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Lombardia+47,+Rome",
+                                            "description": "Perched on the 7th floor of the Sofitel Villa Borghese, this elegant rooftop bar and restaurant offers one of the most breathtaking views in Rome. Sip a signature cocktail, refined wine, or a classic Spritz as the sun sets over the city, Villa Borghese gardens, and St. Peter's dome in the distance."
+                                        },
+                                        "eat_12": {
+                                            "title": "GIGI RIGOLATTO",
+                                            "address": "Piazza della Minerva 69",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Minerva+69,+Rome",
+                                            "description": "Located atop the Orient Express La Minerva hotel, this rooftop destination combines sophisticated dining with an extraordinary panorama of the Eternal City and the Pantheon dome. The cocktail menu embraces contemporary mixology with unique and inventive creations."
+                                        },
+                                        "eat_13": {
+                                            "title": "Molto",
+                                            "address": "Viale dei Parioli 122",
+                                            "gmaps": "https://www.google.it/maps/place/Molto/@41.927664,12.484235,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61202efd354b:0xc33da1e6e2b7f2be!8m2!3d41.927664!4d12.486429",
+                                            "description": "Molto has an elegant, refined atmosphere, and is a great choice to enjoy some high end dining. They specialise in Italian rotisserie dishes, options include: free-range chicken, rabbit, duck, suckling pig, game, quail or leg of lamb."
+                                        },
+                                        "eat_14": {
+                                            "title": "Renato e Luisa",
+                                            "address": "Via dei Barbieri 25",
+                                            "gmaps": "https://www.google.it/maps/place/Renato+e+Luisa+Quelli+della+Taverna/@41.8953127,12.473552,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604ede567681:0xe789e5f097687196!8m2!3d41.8953127!4d12.475746",
+                                            "description": "Renato e Luisa has an informal and familiar vibe. By reworking ancient flavours and traditional cuisine, the food is made lighter and tastier. Take your time to enjoy their seasonal products including extra virgin olive oil and bread, breadsticks and homemade desserts."
+                                        },
+                                        "eat_15": {
+                                            "title": "Il Gabriello",
+                                            "address": "Via Vittoria 51",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Vittoria+51,+Rome",
+                                            "description": "A few steps from Crossing Condotti, this cosy trattoria offers a heartfelt interpretation of Italian and Mediterranean cuisine. Dishes are rooted in Roman and coastal traditions, served beneath the warm brick arches of a space that feels both intimate and authentic."
+                                        },
+                                        "eat_16": {
+                                            "title": "Ditirambo",
+                                            "address": "Piazza della Cancelleria 74",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+della+Cancelleria+74,+Rome",
+                                            "description": "A stone's throw from Piazza Navona, Ditirambo is a historic favourite known for its refined take on Roman and Italian cuisine. With a focus on homemade pasta and seasonal ingredients, its well-curated wine list highlights both Italian and international labels."
+                                        },
+                                        "eat_17": {
+                                            "title": "Roscioli Salumeria con Cucina",
+                                            "address": "Via del Giubbonari 21",
+                                            "gmaps": "https://www.google.com/maps/search/Via+del+Giubbonari+21,+Rome",
+                                            "description": "A famous deli-osteria just steps from Campo de' Fiori. A lively and informal setting, with iconic dishes like carbonara, amatriciana, and cacio e pepe made with great attention to the quality of the ingredients. Here, traditional Roman cuisine meets a selection of high-quality cold cuts, cheeses, and wines."
+                                        },
+                                        "eat_18": {
+                                            "title": "Nonna Betta",
+                                            "address": "Via Del Portico d'Ottavia 16",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Del+Portico+d%27Ottavia+16,+Rome",
+                                            "description": "A restaurant in the heart of the Jewish Quarter, featuring dishes from the Roman Jewish tradition such as the famous double-fried carciofi alla giudia and kosher versions of classic pastas like carbonara with cured beef instead of guanciale, along with other specialties prepared with fresh ingredients and following the kosher style philosophy."
+                                        },
+                                        "eat_19": {
+                                            "title": "Gregory's",
+                                            "address": "Via Gregoriana 54/a",
+                                            "gmaps": "https://www.google.it/maps/place/Gregory%27s+Jazz+club/@41.904352,12.482958,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ab3dc7cc65:0xace20af2dc09bcc0!8m2!3d41.904352!4d12.485152",
+                                            "description": "This whisky bar hosts different live music acts nightly."
+                                        },
+                                        "eat_20": {
+                                            "title": "LA MÉNAGÈRE",
+                                            "address": "Via Mario de' Fiori 98",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Mario+de%27+Fiori+98,+Rome",
+                                            "description": "Just minutes from Crossing Condotti, this cosmopolitan venue merges classical elegance with contemporary flair. Ideal for a sophisticated after-dinner drink, it offers creative cocktails, soft music, and a curated boutique featuring homeware, books, and floral arrangements – a truly multi-sensory experience."
+                                        },
+                                        "eat_21": {
+                                            "title": "IL MARGUTTA VEGGY FOOD & ART",
+                                            "address": "Via Margutta 118",
+                                            "gmaps": "https://www.google.it/maps/place/Il+Margutta+veggy+food+%26+art/@41.909483,12.476181,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60ff4ae485db:0xa5d648bb92d279dc!8m2!3d41.909483!4d12.478375",
+                                            "description": "Il Margutta is a vegetarian institution in Rome which first opened its doors back in 1979. It is located in Via Margutta, a cozy street of antique dealers and artists."
+                                        },
+                                        "shop_1": {
+                                            "title": "Antica Barberia Peppino",
+                                            "address": "Via della Vite 64",
+                                            "gmaps": "https://www.google.it/maps/place/Antica+Barberia/@41.904075,12.4798031,17z/data=!3m1!4b1!4m5!3m4!1s0x132f60547c19eb01:0xcb1327c80ec993e1!8m2!3d41.904075!4d12.4819918",
+                                            "description": "This historic barbershop has been in business since 1957! Located just around the corner in Piazza di Spagna this is where Roman nobility go for a haircut or a beard trim."
+                                        },
+                                        "shop_2": {
+                                            "title": "Antico Forno Roscioli",
+                                            "address": "Via dei Chiavari 34",
+                                            "gmaps": "https://www.google.it/maps/place/Antico+Forno+Roscioli/@41.8945658,12.4742452,15z/data=!4m5!3m4!1s0x0:0xefe9c24bc22bb313!8m2!3d41.8945658!4d12.4742452",
+                                            "description": "As one of the oldest bakeries in Rome, you cannot visit without trying their delicious flat red Roman pizza. Their products are unparalleled and after you have visited once, you will keep going back!"
+                                        },
+                                        "shop_3": {
+                                            "title": "Salsamenteria fratelli Fabbi",
+                                            "address": "Via della Croce 27",
+                                            "gmaps": "https://www.google.com/maps/place/Via+della+Croce,+27,+00187+Roma+RM/@41.9082933,12.4651016,17z/data=!4m5!3m4!1s0x132f6055b113eeff:0x2707f83b3eb0e4ea!8m2!3d41.9062316!4d12.4801036",
+                                            "description": "Stock up on gourmet meats, cheeses, truffles and much more at the Salsamenteria fratelli Fabbi."
+                                        },
+                                        "shop_4": {
+                                            "title": "Castroni",
+                                            "address": "Via Cola di Rienzo 196",
+                                            "gmaps": "https://www.google.it/maps/place/Castroni/@41.9073405,12.4631382,15z/data=!4m2!3m1!1s0x0:0xf5aebb0887274504?ved=2ahUKEwiUxZWD3MfeAhVRJBoKHd1lCysQ_BIwCnoECAAQCA",
+                                            "description": "Since 1932 Castroni has been stocking roasted coffee, oils, wines, exotic foods, sweets, teas, drinks and liqueurs from all over the world. This is the most famous food and ingredients store in the city. If you are undecided about what gourmet souvenir to buy Gérald and Francesco are full of suggestions and recommendations."
+                                        },
+                                        "shop_5": {
+                                            "title": "Piccadilly",
+                                            "address": "Via Sistina 92",
+                                            "gmaps": "https://www.google.it/maps/place/Piccadilly+0+-+12/@41.9049959,12.4854416,15z/data=!4m2!3m1!1s0x0:0x594f05fe9710813a?ved=2ahUKEwiEnNT5o8feAhWMyIUKHQ6TAtsQ_BIwCnoECAAQCA",
+                                            "description": "Piccadilly is a boutique nearby the Sistine Theatre for childrenswear shopping where Romans go to purchase an outfit for special occasions. Local clientele have been going there for generations to pick out beautiful coats with a velvet collar, kilts or an intricate one piece for a baby."
+                                        },
+                                        "shop_6": {
+                                            "title": "Nia",
+                                            "address": "Via Vittoria 48",
+                                            "gmaps": "https://www.google.it/maps/place/Nia/@41.906972,12.480022,15z/data=!4m5!3m4!1s0x0:0x377207856b6a66c1!8m2!3d41.906972!4d12.480022",
+                                            "description": "This historic boutique in Via Vittoria has been a top pick for international clientele for over 30 years. A shopping destination unto itself this boutique is housed inside a historic mansion and has a range of garments, tailored pieces, classic brands and emerging brands."
+                                        },
+                                        "art_1": {
+                                            "title": "Appia Antica",
+                                            "address": "Via Appia Antica",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Appia+Antica,+Rome",
+                                            "description": "The Appia Antica is the old Roman Appian Way dotted with ruins, old houses and catacombs. A visit to this archeological and nature park is a pleasant change from the city center. The mausoleums, sepulchers, towers and tombs are a unique testimony to the grandeur of Rome."
+                                        },
+                                        "art_2": {
+                                            "title": "Chiesa di Sant'Ignazio di Loyola, Chiesa del Gesù e Basilica di San Clemente",
+                                            "address": "Via del Caravita 8, Via degli Astalli 16 e Via Labicana 95",
+                                            "gmaps": "https://www.google.com/maps/dir/Via+del+Caravita+8,+Roma/Via+degli+Astalli+16,+Roma/Via+Labicana+95,+Roma",
+                                            "description": "Rome has over 900 churches each worth visiting for its own history and beauty. If you can't quite make it to all 900, we recommend these three, which are quintessential examples and intriguing from both inside and out."
+                                        },
+                                        "art_3": {
+                                            "title": "Galleria Doria Pamphilj",
+                                            "address": "Via del Corso 305",
+                                            "gmaps": "https://www.google.com/maps/place/Via+del+Corso,+305,+00186+Roma+RM/@41.8979852,12.4793733,17z/data=!3m1!4b1!4m5!3m4!1s0x132f604d7bec6b2d:0x2ac7cd7b13459297!8m2!3d41.8979852!4d12.481562",
+                                            "description": "The Palazzo Doria Pamphilij hosts an extensive and very majestic collection of paintings, furnishings and statues. Look out for the artist's signature on the works, you will find yourself in the company of Tintoretto, Tiziano, Raffaello, Caravaggio, Bernini, Velazquez and many others."
+                                        },
+                                        "art_4": {
+                                            "title": "Palazzo Altemps",
+                                            "address": "Piazza S. Apollinare 46",
+                                            "gmaps": "https://www.google.com/maps/place/Piazza+di+S.+Apollinare,+46,+00186+Roma+RM/@41.9011206,12.470908,17z/data=!3m1!4b1!4m5!3m4!1s0x132f6050700a6d89:0x15fba8a6cb300dfa!8m2!3d41.9011206!4d12.4730967",
+                                            "description": "This palazzo is close to Piazza Navona. One of four sites of the National Roman Museum is currently housed within this magnificent architectural setting. This particular branch of the museum is dedicated to the history of collecting."
+                                        },
+                                        "art_5": {
+                                            "title": "Vicus Caprarius",
+                                            "address": "Vicolo del Puttarello 25",
+                                            "gmaps": "https://www.google.com/maps/place/Vicolo+del+Puttarello,+25,+00187+Roma+RM/@41.9003924,12.4818893,17z/data=!3m1!4b1!4m5!3m4!1s0x132f61ad2afddf89:0xc30ffa7ea5a0c5c3!8m2!3d41.9003924!4d12.484078",
+                                            "description": "This is one part of the underground route that extends below the Trevi district. The Trevi Fountain is of course one of the icons of Rome, but this archaeological area will take you through the different eras of the history of the city. A rare experience not to be missed."
+                                        },
+                                        "art_6": {
+                                            "title": "Palazzo Valentini",
+                                            "address": "Via Quattro Novembre 119a",
+                                            "gmaps": "https://www.google.com/maps/search/Via+Quattro+Novembre+119a,+Rome",
+                                            "description": "Palazzo Valentini is a Renaissance palace in central Rome, near Trajan's Column. Built in the 16th century, it now hosts institutional offices and features an extraordinary underground archaeological area with remains of ancient Roman villas."
+                                        },
+                                        "art_7": {
+                                            "title": "Basilica di San Pietro in Vincoli",
+                                            "address": "Piazza di San Pietro in Vincoli 4/A",
+                                            "gmaps": "https://www.google.com/maps/search/Piazza+di+San+Pietro+in+Vincoli+4/A,+Rome",
+                                            "description": "The Basilica of San Pietro in Vincoli is an ancient church in Rome, founded in the 5th century and dedicated to Saint Peter in Chains. It is famous for housing Michelangelo's monumental statue of Moses, created for the tomb of Pope Julius II and considered one of the masterpieces of Renaissance art."
+                                        }
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Art & culture icon"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "title": "Things to Do in Rome: Restaurants, Bars & Shopping | Crossing Condotti",
+    "meta": {
+        "description": "Our favourite addresses in Rome: restaurants, cocktail bars, boutiques, shops and places to discover. A guide curated by the Crossing Condotti team.",
+        "og:title": "Things to Do in Rome: Restaurants, Bars & Shopping | Crossing Condotti",
+        "og:description": "Our favourite addresses in Rome: restaurants, cocktail bars, boutiques, shops and places to discover. A guide curated by the Crossing Condotti team."
+    }
+}

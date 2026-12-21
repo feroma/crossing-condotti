@@ -1,0 +1,267 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Babuino"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Double Twin Superior</p>"
+                    },
+                    "image": {
+                        "filename": "babuino_01.jpg",
+                        "description": "Babuino | Double Twin Superior",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Rome, I'm coming! "
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>The antique dressing table welcomes you to your room where you will discover antique prints hanging on all the walls. Immerse yourself in the cushions and the fine cotton sheets while sipping a coffee – your holiday has begun!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">The beauty surronds you!</span>",
+                    "class": "sentence-wrapper bordered-bottom bordered-top"
+                },
+                {
+                    "filename": "babuino_02.jpg",
+                    "description": "Babuino | Double Twin Superior",
+                    "class": "_full-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>2 Adults + 1 Baby</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>19 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "babuino_03.jpg",
+                    "description": "Babuino | Double Twin Superior",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "babuino_04.jpg",
+                    "description": "Babuino | Double Twin Superior",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "babuino_05.jpg",
+                    "description": "Babuino | Double Twin Superior",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "babuino_06.jpg",
+                    "description": "Babuino | Double Twin Superior"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">\r\nThis room is furnished with a wide range of designer lamps. From a Tolomeo lamp by Artemide, in the bathroom, \r\nto the Tizio lamp (also by Artemide) on the desk, to a Parenthesis by Flos, next to the window. All the lights in this room,  in the center of Rome, are a tribute to Italian design companies and their greatest successes.</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "babuino_07.jpg",
+                    "description": "Babuino | Double Twin Superior"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Babuino Superior Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 17,
+                    "description": "Mahogany feather Desk<br />Sicily<br />(1800)",
+                    "filename": "ART_ELEMENTS_58.svg"
+                },
+                {
+                    "id": 15,
+                    "description": "A.Castiglioni/P.Manzù<br />Suspension Parentesi<br />(1971)",
+                    "filename": "ART_ELEMENTS_40.svg"
+                },
+                {
+                    "id": 14,
+                    "description": "Richard Sapper<br />Tizio Desk Lamp<br />(1972)",
+                    "filename": "ART_ELEMENTS_53.svg"
+                },
+                {
+                    "id": 16,
+                    "description": "M. De Lucchi&amp; G. Fassina<br />Tolomeo Wall Lamp<br />(1986)",
+                    "filename": "ART_ELEMENTS_56.svg"
+                },
+                {
+                    "id": 13,
+                    "description": "Poul Kjærholm<br />PK1 Chair<br />(1955)",
+                    "filename": "ART_ELEMENTS_51.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Antique is always a good idea!</em>"
+            },
+            "image": {
+                "filename": "babuino_08.jpg",
+                "description": "Antique is always a good idea!",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen (180cm)/twin size beds",
+                "Working desk",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "36\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe"
+            ],
+            "items2": [
+                "Free Wi-Fi",
+                "Individual air-conditioning and heating control",
+                "Bathroom with shower",
+                "L'Occitane toiletry amenities",
+                "Slippers ",
+                "Bathrobes",
+                "Hairdryer"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": " <p>In-room complimentary refreshment tray with a kettle, a variety of tea bags and biscuits </p>\r\n<p> Free use of the shared kitchenette with sweet snacks, Nespresso coffee/cappuccino machine, fridge that is always fully stocked with soft drinks </p> "
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Babuino Double/Twin Superior in Rome | Crossing Condotti",
+    "meta": {
+        "image": "crossing_condotti_babuino.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Rome, I'm coming! The antique dressing table welcomes you to your room where you will discover antique prints hanging on all the walls. Immerse yourself in the cushions and the fine cotton sheets while sipping a coffee – your holiday has begun!  ",
+        "og:title": "Babuino Double/Twin Superior in Rome | Crossing Condotti",
+        "og:image": "crossing_condotti_babuino.jpg",
+        "og:description": "Rome, I'm coming! The antique dressing table welcomes you to your room where you will discover antique prints hanging on all the walls. Immerse yourself in the cushions and the fine cotton sheets while sipping a coffee – your holiday has begun!  "
+    }
+}

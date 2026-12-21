@@ -1,0 +1,264 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Condotti"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Matrimoniale Superior</p>"
+                    },
+                    "image": {
+                        "filename": "condotti_01.jpg",
+                        "description": "Condotti | Matrimoniale Superior",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Conversare, riposare e svegliarsi felici."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Uno spazio intimo dove rilassarsi e lasciarsi andare dopo una giornata, tra shopping, visite culturali e impegni di lavoro. Al mattino, la luce naturale filtra dalle due ampie finestre e accompagna dolcemente il risveglio, prima di tornare a vivere la città.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "condotti_02.jpg",
+                    "description": "Condotti | Matrimoniale Superior",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "condotti_03.jpg",
+                    "description": "Condotti | Matrimoniale Superior",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "condotti_04.jpg",
+                    "description": "Condotti | Matrimoniale Superior",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>Due Adulti + 1 baby</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>22mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Dettagli di design definiscono uno spazio unico e personale.</span>",
+                    "class": "sentence-wrapper _bordered-bottom bordered-top"
+                },
+                {
+                    "filename": "condotti_05.jpg",
+                    "description": "Condotti | Matrimoniale Superior"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "condotti_06.jpg",
+                    "description": "Condotti | Matrimoniale Superior"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Un’atmosfera che vi avvolge e da cui sarà difficile separarsi.</span>",
+                    "class": "sentence-wrapper bordered-bottom _bordered-top"
+                },
+                {
+                    "filename": "condotti_07.jpg",
+                    "description": "Condotti | Matrimoniale Superior"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Condotti Superior Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 58,
+                    "description": "Cassettone<br />in piuma di mogano &ndash; Sicilia<br />(1800)",
+                    "filename": "ART_ELEMENTS_19.svg"
+                },
+                {
+                    "id": 54,
+                    "description": "Autore sconosciuto<br />Lampada da terra vintage a tre bracci<br />(anni ’50)",
+                    "filename": "ART_ELEMENTS_15.svg"
+                },
+                {
+                    "id": 55,
+                    "description": "Bernard-Albin Gras<br />Lampada Gras n. 210<br />(1921)",
+                    "filename": "ART_ELEMENTS_16.svg"
+                },
+                {
+                    "id": 57,
+                    "description": "Michael Anastassiades<br />Lampada a sospensione IC 2 Light<br />(2014)",
+                    "filename": "ART_ELEMENTS_18.svg"
+                },
+                {
+                    "id": 56,
+                    "description": "Hans J. Wegner<br />Poltrona Shell<br />(1963)",
+                    "filename": "ART_ELEMENTS_17.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Il design è anche una poltrona in cui rilassarsi!</em>"
+            },
+            "image": {
+                "filename": "condotti_08.jpg",
+                "description": "Il design è anche una poltrona in cui rilassarsi!",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm)",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 43” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile"
+            ],
+            "items2": [
+                "Accesso gratuito a internet Wi-Fi",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Linea cortesia L’Occitane",
+                "Ciabatte",
+                "Accappatoi e Asciugacapelli",
+                "Scaldasalviette"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>Vassoio cortesia in camera con bollitore, una selezione di tè, tisane e biscottini riforniti giornalmente e gratuitamente.</p> <p>Accesso alla kitchenette con macchina Nespresso per caffé e cappuccino, frigorifero con bevande analcoliche, da cui servirsi liberamente, unitamente a snacks dolci di selezionati produttori artigianali.</p>"
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Condotti Matrimoniale Superior a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_condotti_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Matrimoniale Superior “Condotti” del Crossing Condotti, nel cuore di Roma. Luce naturale e icone del design vi attendono.",
+        "og:title": "Condotti Matrimoniale Superior a Roma | Crossing Condotti",
+        "og:image": "crossing_condotti_condotti.jpg",
+        "og:description": "Scoprite la camera Matrimoniale Superior “Condotti” del Crossing Condotti, nel cuore di Roma. Luce naturale e icone del design vi attendono."
+    }
+}

@@ -5,7 +5,7 @@
         <div class="row align-items-center justify-content-between py-2">
           <div class="logo d-none d-sm-block">
             <nuxt-link :to="items[0].slug" class="d-block">
-              <img src="~/assets/images/crossing-condotti-logo-text.png" class="img-fluid">
+              <img src="~/assets/images/crossing-condotti-logo-text.png" class="img-fluid" alt="Crossing Condotti">
             </nuxt-link>
           </div>
           <div class="footer-menu flex-grow-1 pl-lg-5">
@@ -48,7 +48,7 @@
               <div class="row">
                 <div class="col-12 col-sm-4">
                   <p class="d-inline-block   text-center text-sm-left mr-sm-2 text-gray-1  d-block  pr-sm-3">
-                    <span v-html="contacts.address"/>
+                    <span v-html="address"/>
                     <br>
                     <span v-html="contacts.email"/>
                   </p>
@@ -72,18 +72,22 @@
             <div class="col-12 border-top py-2">
               <p class="text-gray-1 text-center mb-1 d-block">{{ footer_labels[2] }}</p>
               <p class="d-flex flex-column flex-sm-row  align-items-center justify-content-center">
-                <img src="~/assets/images/mr_mrs_smith.png" class="img-fluid m-1">
-                <img src="~/assets/images/XO-logo-sRGB_0.png" class="img-fluid m-1">
-                <img src="~/assets/images/aficionados.png" class="img-fluid m-1">
+                <img src="~/assets/images/mr_mrs_smith.png" class="img-fluid m-1" alt="Mr &amp; Mrs Smith">
+                <img src="~/assets/images/XO-logo-sRGB_0.png" class="img-fluid m-1" alt="XO Private">
+                <img src="~/assets/images/aficionados.png" class="img-fluid m-1" alt="The Aficionados">
               </p>
             </div>
 
             <div class="col-12 border-top py-2">
               <div class="text-center text-sm-right text-white pb-5 pb-sm-3">
-                Copyright Crossing Condotti - All right reserved - P.IVA.: 04512230873 - <nuxt-link to="privacy">
-                Privacy Policy
-              </nuxt-link>
-                - <a href="#" class="company-details-toggle" :class="{ opened: companyDetailsOpen }" @click="toggleCompanyDetails">Company Details </a>
+                <template v-if="currentLang === 'it'">
+                  Copyright Crossing Condotti – Tutti i diritti riservati – P.IVA 04512230873 – <nuxt-link to="/it/privacy">Privacy Policy</nuxt-link>
+                  – <a href="#" class="company-details-toggle" :class="{ opened: companyDetailsOpen }" @click="toggleCompanyDetails">Dati societari</a>
+                </template>
+                <template v-else>
+                  Copyright Crossing Condotti - All rights reserved - P.IVA 04512230873 - <nuxt-link to="/privacy">Privacy Policy</nuxt-link>
+                  - <a href="#" class="company-details-toggle" :class="{ opened: companyDetailsOpen }" @click="toggleCompanyDetails">Company Details</a>
+                </template>
               </div>
               <div ref="companyDetails" class="company-details text-white text-right">
                 <p>
@@ -139,6 +143,9 @@ export default {
     },
     categories () {
       return this.$store.getters['getMenuItemsByLang'](this.currentLang, 'categories')
+    },
+    address () {
+      return (this.currentLang === 'it' && this.contacts.address_it) || this.contacts.address
     },
     footer_labels () {
       return this.contacts['footer_labels'][this.currentLang]

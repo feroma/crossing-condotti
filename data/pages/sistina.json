@@ -1,0 +1,267 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section mb-lg-gutter"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Sistina"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Double Deluxe</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "sistina_01.jpg",
+                        "description": "Sistina | Double Deluxe",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Strong tones of historical influence await in the Sistina Deluxe Room."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Spacious and bright, this room is equipped with a kitchenette bar for you to enjoy a tea or a coffee and a small artisanal desserts at any time of the day or night. The extensive collection of designer furniture matched with pieced from the family collection has been carefully selected. A 1947 floor lamp sits beside a comfortable armchair. The 1950s mirror appears to wink back at the portrait above the headboard. The reading lamps seem to interact with a pair of Sicilian Moors.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block _py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "sistina_02.jpg",
+                    "description": "Sistina | Double Deluxe",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "sistina_03.jpg",
+                    "description": "Sistina | Double Deluxe",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "filename": "sistina_04.jpg",
+                    "description": "Sistina | Double Deluxe",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>2 Adults + 1 Child</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>25 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Bar Kitchenette, Chromotherapy</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "sistina_05.jpg",
+                    "description": "Sistina | Double Deluxe"
+                },
+                {
+                    "filename": "sistina_06.jpg",
+                    "description": "Sistina | Double Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white pt-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "sistina_07.jpg",
+                    "description": "Sistina | Double Deluxe"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Sistina Double Deluxe - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 61,
+                    "description": "Mahogany feather Chiffonier<br />Sicily<br />(1800)",
+                    "filename": "ART_ELEMENTS_28.svg"
+                },
+                {
+                    "id": 16,
+                    "description": "M. De Lucchi&amp; G. Fassina<br />Tolomeo Wall Lamp<br />(1986)",
+                    "filename": "ART_ELEMENTS_56.svg"
+                },
+                {
+                    "id": 59,
+                    "description": "Boqa<br />Acapulco Chair<br />(1950s)",
+                    "filename": "ART_ELEMENTS_23.svg"
+                },
+                {
+                    "id": 60,
+                    "description": "Greta Grossman<br />Gräshoppa Floor Lamp<br />(1947)",
+                    "filename": "ART_ELEMENTS_24.svg"
+                },
+                {
+                    "id": 81,
+                    "description": "Omar Carraglia<br />Mira Lamp<br />(2012)",
+                    "filename": "ART_ELEMENTS_82.svg"
+                },
+                {
+                    "id": 82,
+                    "description": "Jacques Adnet<br />Wall Mirror<br />(1950)",
+                    "filename": "ART_ELEMENTS_84.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Great design doesn’t just look good, it resonates.</em>"
+            },
+            "image": {
+                "filename": "sistina_08.jpg",
+                "description": "Great design doesn’t just look good, it resonates.",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen size bed (180cm)",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "40\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe",
+                "Free Wi-Fi",
+                "Docking station for iPod/iPhone with Bluetooth sound system/Universal charging station by Sonoro",
+                "Individual air-conditioning and heating control"
+            ],
+            "items2": [
+                "Bar Kitchenette with free soft drinks",
+                "Nespresso coffee machine and cappuccino maker",
+                "Electric kettle & Sweet snacks",
+                "Walk-in shower with chromotherapy by Antonio Lupi",
+                "L'Occitane toiletry amenities",
+                "Slippers",
+                "Bathrobes",
+                "Hairdryer",
+                "Heated towel rail"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Sistina Double Deluxe in Rome | Crossing Condotti",
+    "meta": {
+        "image": "crossing_sistina_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Relax and feel at home. Crossing Condotti is your home away from home, whether you are in Rome for work or pleasure you will find calm reprieve in the lounge area. Relax with a cup of tea or coffee. At Crossing Condotti you always have somewhere to sit back, put your feet up and chat with a friend or read a book.",
+        "og:title": "Sistina Double Deluxe in Rome | Crossing Condotti",
+        "og:image": "crossing_sistina_condotti.jpg",
+        "og:description": "Relax and feel at home. Crossing Condotti is your home away from home, whether you are in Rome for work or pleasure you will find calm reprieve in the lounge area. Relax with a cup of tea or coffee. At Crossing Condotti you always have somewhere to sit back, put your feet up and chat with a friend or read a book."
+    }
+}

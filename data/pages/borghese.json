@@ -1,0 +1,295 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Borghese"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Penthouse Suite</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "borghese_01.jpg",
+                        "description": "Borghese | Penthouse Suite",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Big family? Travelling in a group?"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>This holiday apartment offers all the comforts and attention to detail of a boutique lodge. The Penthouse Suite Borghese is a combination the two larger rooms creating a spacious well-equipped apartment.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block _py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_02.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                },
+                {
+                    "filename": "borghese_03.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_04.jpg",
+                    "description": "Borghese | Penthouse Suite",
+                    "class": "full-height"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Two kitchenette bars are perfect for a small breakfast, or to sip a glass of wine from the bottle you picked up at one of the downtown wine bars.</span>",
+                    "class": "sentence-wrapper pb-gutter half-height"
+                },
+                {
+                    "filename": "borghese_05.jpg",
+                    "description": "Borghese | Penthouse Suite",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Guests",
+                    "html": "<p>6 Adults</p>"
+                },
+                {
+                    "title": "Room Size",
+                    "html": "<p>80 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Living area with 2x Bar Kitchenette, Hammam + 2x Chromotherapy</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_06.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">This is comfort! </span>",
+                    "class": "sentence-wrapper bordered-top"
+                },
+                {
+                    "filename": "borghese_07.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_08.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Indulge in a wellness shower in this penthouse suite! You will have two bathrooms with chromotherapy and a Turkish bath with sensation showers. The perfect way to unwind after a day of exploring excavations, museums and alleyways! </span>",
+                    "class": "sentence-wrapper  bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Floor plan",
+                        "href": "/planimetrie/Borghese Penthouse Suite  - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 61,
+                    "description": "Mahogany feather Chiffonier<br />Sicily<br />(1800)",
+                    "filename": "ART_ELEMENTS_28.svg"
+                },
+                {
+                    "id": 51,
+                    "description": "Paola Navone<br />Ghost Sofa Bed<br />Gervasoni",
+                    "filename": "ART_ELEMENTS_25.svg"
+                },
+                {
+                    "id": 53,
+                    "description": "Mahogany feather Secretaire<br />Sicily<br />(1700)",
+                    "filename": "ART_ELEMENTS_27.svg"
+                },
+                {
+                    "id": 59,
+                    "description": "Boqa<br />Acapulco Chair<br />(1950s)",
+                    "filename": "ART_ELEMENTS_23.svg"
+                },
+                {
+                    "id": 52,
+                    "description": "Bernard Schottlander<br />DCW Mantis Wall Lamp<br />(1951)",
+                    "filename": "ART_ELEMENTS_26.svg"
+                },
+                {
+                    "id": 60,
+                    "description": "Greta Grossman<br />Gräshoppa Floor Lamp<br />(1947)",
+                    "filename": "ART_ELEMENTS_24.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>A series of black and white prints</em>"
+            },
+            "image": {
+                "filename": "borghese_09.jpg",
+                "description": "A series of black and white prints",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Room features and amenities",
+            "items1": [
+                "Queen size bed (180cm)",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "40\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Laptop safe",
+                "Free Wi-Fi",
+                "Docking station for iPod/iPhone with Bluetooth sound system/Universal charging station by Sonoro",
+                "Individual air-conditioning and heating control",
+                "2 x Bar Kitchenette with free soft drinks",
+                "Nespresso coffee machine and cappuccino maker"
+            ],
+            "items2": [
+                "Electric kettle & Savoury and sweet snacks",
+                "Snack counter",
+                "Living Area with sofa bed designed by Gervasoni",
+                "Extra 40\" LCD TV with SKY sports and movie channels",
+                "2 x Bathrooms",
+                "Bathroom 1 with Shower and Turkish Bath complete with LED lights for chromotherapy and music",
+                "Bathroom 2 with Walk-In shower with chromotherapy",
+                "L'Occitane toiletry amenities",
+                "Slippers & Bathrobes",
+                "Hairdryer",
+                "Heated towel rail"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Borghese Penthouse Suite in Rome | Crossing Condotti",
+    "meta": {
+        "image": "crossing_borghese_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Relax and feel at home. Crossing Condotti is your home away from home, whether you are in Rome for work or pleasure you will find calm reprieve in the lounge area. Relax with a cup of tea or coffee. At Crossing Condotti you always have somewhere to sit back, put your feet up and chat with a friend or read a book.",
+        "og:title": "Borghese Penthouse Suite in Rome | Crossing Condotti",
+        "og:image": "crossing_borghese_condotti.jpg",
+        "og:description": "Relax and feel at home. Crossing Condotti is your home away from home, whether you are in Rome for work or pleasure you will find calm reprieve in the lounge area. Relax with a cup of tea or coffee. At Crossing Condotti you always have somewhere to sit back, put your feet up and chat with a friend or read a book."
+    }
+}

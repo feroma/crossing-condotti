@@ -1,0 +1,830 @@
+{
+  "/press_logo/Conde_Nast_Traveler_logo.png": {
+    "it": "Logo Condé Nast Traveller",
+    "en": "Condé Nast Traveller logo"
+  },
+  "/press_logo/ELLE.png": {
+    "it": "Logo ELLE",
+    "en": "ELLE logo"
+  },
+  "/press_logo/T-L_MASTER_LOGO.png": {
+    "it": "Logo Travel + Leisure",
+    "en": "Travel + Leisure logo"
+  },
+  "/press_logo/TBAF_RVB.png": {
+    "it": "Logo Travel by Air France",
+    "en": "Travel by Air France logo"
+  },
+  "/press_logo/The_Guardian.png": {
+    "it": "Logo The Guardian",
+    "en": "The Guardian logo"
+  },
+  "/press_logo/The_Telegraph_logo.png": {
+    "it": "Logo The Telegraph",
+    "en": "The Telegraph logo"
+  },
+  "/press_logo/departureslogo.png": {
+    "it": "Logo Departures",
+    "en": "Departures logo"
+  },
+  "/press_logo/louisvuitton.png": {
+    "it": "Logo Louis Vuitton City Guide",
+    "en": "Louis Vuitton City Guide logo"
+  },
+  "/press_logo/national-geographic-traveler.png": {
+    "it": "Logo National Geographic Traveler",
+    "en": "National Geographic Traveler logo"
+  },
+  "/press_logo/sophisticatedliving.png": {
+    "it": "Logo Sophisticated Living",
+    "en": "Sophisticated Living logo"
+  },
+  "/press_logo/thenytimes_travel.png": {
+    "it": "Logo The New York Times Travel",
+    "en": "The New York Times Travel logo"
+  },
+  "/press_logo/ultratravel-Black_01.png": {
+    "it": "Logo The Telegraph Ultratravel",
+    "en": "The Telegraph Ultratravel logo"
+  },
+  "babuino_01.jpg": {
+    "it": "Tavolino pieghevole con vassoio e lampada da parete accanto al letto, camera Babuino, Crossing Condotti Roma",
+    "en": "Folding tray side table and swing-arm wall lamp by the bed, Babuino room, Crossing Condotti Rome"
+  },
+  "babuino_02.jpg": {
+    "it": "Camera doppia Babuino con letto bianco e stampe in bianco e nero alle pareti, Crossing Condotti Roma",
+    "en": "Babuino double room with white bed and black-and-white prints on the walls, Crossing Condotti Rome"
+  },
+  "babuino_03.jpg": {
+    "it": "Specchio antico con cornice dorata che riflette il letto, camera Babuino, Crossing Condotti Roma",
+    "en": "Antique gilded mirror reflecting the bed, Babuino room, Crossing Condotti Rome"
+  },
+  "babuino_04.jpg": {
+    "it": "Bagno della camera Babuino con lavabo bianco e specchio tondo, Crossing Condotti Roma",
+    "en": "Babuino room bathroom with white basin and round mirror, Crossing Condotti Rome"
+  },
+  "babuino_05.jpg": {
+    "it": "Cuscini in lino sul letto della camera Babuino, Crossing Condotti Roma",
+    "en": "Linen cushions on the bed in the Babuino room, Crossing Condotti Rome"
+  },
+  "babuino_06.jpg": {
+    "it": "Stampa botanica incorniciata e lampada Tizio nella camera Babuino, Crossing Condotti Roma",
+    "en": "Framed botanical print and Tizio lamp in the Babuino room, Crossing Condotti Rome"
+  },
+  "babuino_07.jpg": {
+    "it": "Scrittoio antico in piuma di mogano con sedia PK1 e lampada Tizio, camera Babuino, Crossing Condotti Roma",
+    "en": "Antique mahogany feather desk with PK1 chair and Tizio lamp, Babuino room, Crossing Condotti Rome"
+  },
+  "babuino_08.jpg": {
+    "it": "Stampa antica in bianco e nero con uccelli e canne, camera Babuino, Crossing Condotti Roma",
+    "en": "Antique black-and-white print of birds among reeds, Babuino room, Crossing Condotti Rome"
+  },
+  "borghese_01.jpg": {
+    "it": "Angolo cucina con bancone bianco, sgabelli e ritratto antico, suite Borghese, Crossing Condotti Roma",
+    "en": "Kitchenette with white counter, stools and antique portrait, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_02.jpg": {
+    "it": "Soggiorno con divano in velluto verde e tende in seta, suite Borghese, Crossing Condotti Roma",
+    "en": "Living area with green velvet sofa and silk curtains, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_03.jpg": {
+    "it": "Camera da letto con chiffonier antico in mogano e ritratti di famiglia, suite Borghese, Crossing Condotti Roma",
+    "en": "Bedroom with antique mahogany chiffonier and family portraits, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_04.jpg": {
+    "it": "Letto matrimoniale tra due librerie nere con ritratto antico, suite Borghese, Crossing Condotti Roma",
+    "en": "Double bed between two black bookcases beneath an antique portrait, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_05.jpg": {
+    "it": "Armadio con macchina del caffè, bollitore e set di cortesia, suite Borghese, Crossing Condotti Roma",
+    "en": "Cabinet with coffee machine, kettle and welcome set, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_06.jpg": {
+    "it": "Divano in velluto verde sotto una serie di stampe incorniciate, suite Borghese, Crossing Condotti Roma",
+    "en": "Green velvet sofa beneath a series of framed prints, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_07.jpg": {
+    "it": "Poltrona Acapulco e lampada Gräshoppa vicino alla finestra, suite Borghese, Crossing Condotti Roma",
+    "en": "Acapulco chair and Gräshoppa floor lamp by the window, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_08.jpg": {
+    "it": "Bagno con doccia in vetro illuminata e accappatoi, suite Borghese, Crossing Condotti Roma",
+    "en": "Bathroom with lit glass shower and bathrobes, Borghese suite, Crossing Condotti Rome"
+  },
+  "borghese_09.jpg": {
+    "it": "Stampe antiche in bianco e nero di Roma su pareti a riquadri, suite Borghese, Crossing Condotti Roma",
+    "en": "Antique black-and-white prints of Rome on panelled walls, Borghese suite, Crossing Condotti Rome"
+  },
+  "borgognona_01.jpg": {
+    "it": "Vista dal corridoio sulla camera Borgognona con poltrona a dondolo Eames, Crossing Condotti Roma",
+    "en": "View from the hallway into the Borgognona room with Eames rocking chair, Crossing Condotti Rome"
+  },
+  "borgognona_02.jpg": {
+    "it": "Letto matrimoniale sotto un ritratto antico con cornice dorata, camera Borgognona, Crossing Condotti Roma",
+    "en": "Double bed beneath an antique portrait in a gilded frame, Borgognona room, Crossing Condotti Rome"
+  },
+  "borgognona_03.jpg": {
+    "it": "Poltrona a dondolo Eames, lampada Mantis e mobile TV, camera Borgognona, Crossing Condotti Roma",
+    "en": "Eames rocking chair, Mantis floor lamp and TV unit, Borgognona room, Crossing Condotti Rome"
+  },
+  "borgognona_04.jpg": {
+    "it": "Biancheria e cuscini bianchi sul letto della camera Borgognona, Crossing Condotti Roma",
+    "en": "White bed linen and pillows in the Borgognona room, Crossing Condotti Rome"
+  },
+  "borgognona_05.jpg": {
+    "it": "Lampada da terra Mantis nera contro la parete bianca, camera Borgognona, Crossing Condotti Roma",
+    "en": "Black Mantis floor lamp against the white wall, Borgognona room, Crossing Condotti Rome"
+  },
+  "borgognona_06.jpg": {
+    "it": "Angolo cucina bianco con lavello e alzatina di dolci, camera Borgognona, Crossing Condotti Roma",
+    "en": "White kitchenette with sink and cake stand, Borgognona room, Crossing Condotti Rome"
+  },
+  "borgognona_07.jpg": {
+    "it": "Camera Borgognona con armadi bianchi, angolo cucina e ritratto antico, Crossing Condotti Roma",
+    "en": "Borgognona room with white wardrobes, kitchenette and antique portrait, Crossing Condotti Rome"
+  },
+  "borgognona_08.jpg": {
+    "it": "Particolare di un ritratto antico di giovane in armatura, camera Borgognona, Crossing Condotti Roma",
+    "en": "Detail of an antique portrait of a young man in armour, Borgognona room, Crossing Condotti Rome"
+  },
+  "carrozze_01.jpg": {
+    "it": "Cuscini bianchi e vaso di fiori sul comodino, camera Carrozze, Crossing Condotti Roma",
+    "en": "White pillows and a vase of flowers on the bedside table, Carrozze room, Crossing Condotti Rome"
+  },
+  "carrozze_02.jpg": {
+    "it": "Letto con testiera in tessuto damascato sotto un ritratto antico, camera Carrozze, Crossing Condotti Roma",
+    "en": "Bed with damask headboard beneath an antique portrait, Carrozze room, Crossing Condotti Rome"
+  },
+  "carrozze_03.jpg": {
+    "it": "Cubi in ferro traforato di G-lab Milano, camera Carrozze, Crossing Condotti Roma",
+    "en": "Laser-cut iron cubes by G-lab Milan, Carrozze room, Crossing Condotti Rome"
+  },
+  "carrozze_04.jpg": {
+    "it": "Applique in ottone con paralume nero sulla parete grigio scuro, camera Carrozze, Crossing Condotti Roma",
+    "en": "Brass wall lamp with black shade on the dark grey wall, Carrozze room, Crossing Condotti Rome"
+  },
+  "carrozze_05.jpg": {
+    "it": "Soffitto con travi in legno a vista, camera Carrozze, Crossing Condotti Roma",
+    "en": "Exposed wooden beam ceiling, Carrozze room, Crossing Condotti Rome"
+  },
+  "carrozze_06.jpg": {
+    "it": "Camera Carrozze con pareti scure, travi a vista e letto matrimoniale, Crossing Condotti Roma",
+    "en": "Carrozze room with dark walls, exposed beams and double bed, Crossing Condotti Rome"
+  },
+  "carrozze_07.jpg": {
+    "it": "Lampada a sospensione Multi Lite di Louis Weisdorf, camera Carrozze, Crossing Condotti Roma",
+    "en": "Louis Weisdorf Multi Lite pendant lamp, Carrozze room, Crossing Condotti Rome"
+  },
+  "carrozze_08.jpg": {
+    "it": "Comodino antico con soprammobile a forma di Sherlock Holmes, camera Carrozze, Crossing Condotti Roma",
+    "en": "Antique bedside table with a Sherlock Holmes silhouette ornament, Carrozze room, Crossing Condotti Rome"
+  },
+  "carrozze_09.jpg": {
+    "it": "Opere dell'artista Sergio Vanni, Van Dick Tracy e Van Coque, Crossing Condotti Roma",
+    "en": "Artworks by Sergio Vanni, Van Dick Tracy and Van Coque, Crossing Condotti Rome"
+  },
+  "carrozze_10.jpg": {
+    "it": "Camera Carrozze con scrivania sotto la finestra, TV e lampada a sospensione, Crossing Condotti Roma",
+    "en": "Carrozze room with desk under the window, TV and pendant lamp, Crossing Condotti Rome"
+  },
+  "category_apartment.jpg": {
+    "it": "Soggiorno con divano giallo ocra e stampe antiche, appartamento di Crossing Condotti Roma",
+    "en": "Living room with ochre sofa and antique prints, apartment at Crossing Condotti Rome"
+  },
+  "category_chat.jpg": {
+    "it": "Chat & Relax Area con divani grigi e dipinto antico, Crossing Condotti Roma",
+    "en": "Chat & Relax Area with grey sofas and antique painting, Crossing Condotti Rome"
+  },
+  "category_deluxe.jpg": {
+    "it": "Camera Double Deluxe con letto tra librerie nere e ritratto antico, Crossing Condotti Roma",
+    "en": "Double Deluxe room with bed between black bookcases and antique portrait, Crossing Condotti Rome"
+  },
+  "category_junior.jpg": {
+    "it": "Junior Suite con poltrona, lampada in ottone e zona giorno, Crossing Condotti Roma",
+    "en": "Junior Suite with armchair, brass lamp and sitting area, Crossing Condotti Rome"
+  },
+  "category_master.jpg": {
+    "it": "Master Room con chiffonier antico e ritratti di famiglia, Crossing Condotti Roma",
+    "en": "Master Room with antique chiffonier and family portraits, Crossing Condotti Rome"
+  },
+  "category_penthouse.jpg": {
+    "it": "Penthouse Suite con angolo cucina bianco e luce naturale, Crossing Condotti Roma",
+    "en": "Penthouse Suite with white kitchenette and natural light, Crossing Condotti Rome"
+  },
+  "category_superior.jpg": {
+    "it": "Camera Double Superior con travi a vista e due finestre, Crossing Condotti Roma",
+    "en": "Double Superior room with exposed beams and two windows, Crossing Condotti Rome"
+  },
+  "chat_01.jpg": {
+    "it": "Scrivania antica con sedia in legno nella Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Antique desk with wooden chair in the Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "chat_03.jpg": {
+    "it": "Divani grigi con cuscini arancioni sotto un dipinto antico, Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Grey sofas with orange cushions beneath an antique painting, Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "chat_04.jpg": {
+    "it": "Chat & Relax Area con scrivania antica, divano e parquet, Crossing Condotti Roma",
+    "en": "Chat & Relax Area with antique desk, sofa and wooden floor, Crossing Condotti Rome"
+  },
+  "chat_05.jpg": {
+    "it": "Credenza antica in mogano con stampe incorniciate, Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Antique mahogany sideboard with framed prints, Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "chat_06.jpg": {
+    "it": "Angolo cucina con carta da parati Fornasetti, Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Kitchen corner with Fornasetti wallpaper, Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "chat_07.jpg": {
+    "it": "Lampe de Marseille di Le Corbusier su carta da parati Fornasetti, Crossing Condotti Roma",
+    "en": "Le Corbusier Lampe de Marseille against Fornasetti wallpaper, Crossing Condotti Rome"
+  },
+  "chat_08.jpg": {
+    "it": "Scultura rossa e arancione dell'artista Beatrice Spada, Crossing Condotti Roma",
+    "en": "Red and orange sculpture by artist Beatrice Spada, Crossing Condotti Rome"
+  },
+  "collection/manzoni_foto.jpg": {
+    "it": "Camera di Crossing Manzoni, boutique lodging a Milano",
+    "en": "Room at Crossing Manzoni, boutique lodgings in Milan"
+  },
+  "collection/rock_foto.jpg": {
+    "it": "Salotto con vista sul mare, Crossing the Rock, villa in Sicilia",
+    "en": "Sea-view lounge at Crossing the Rock, villa in Sicily"
+  },
+  "collection/sea_foto.jpg": {
+    "it": "Barche a vela in una baia dall'acqua turchese, Crossing the Sea",
+    "en": "Sailing boats in a turquoise bay, Crossing the Sea"
+  },
+  "condotti_01.jpg": {
+    "it": "Camera Condotti con due finestre, travi a vista e poltrona Shell, Crossing Condotti Roma",
+    "en": "Condotti room with two windows, exposed beams and Shell chair, Crossing Condotti Rome"
+  },
+  "condotti_02.jpg": {
+    "it": "Letto con testiera in velluto e tre stampe incorniciate di cavalieri, camera Condotti, Crossing Condotti Roma",
+    "en": "Bed with velvet headboard and three framed prints of horsemen, Condotti room, Crossing Condotti Rome"
+  },
+  "condotti_03.jpg": {
+    "it": "Lampada vintage a tre bracci sotto il soffitto a cassettoni in legno, camera Condotti, Crossing Condotti Roma",
+    "en": "Vintage three-arm lamp beneath the wooden coffered ceiling, Condotti room, Crossing Condotti Rome"
+  },
+  "condotti_04.jpg": {
+    "it": "Cuscini bianchi sul letto della camera Condotti, Crossing Condotti Roma",
+    "en": "White pillows on the bed in the Condotti room, Crossing Condotti Rome"
+  },
+  "condotti_05.jpg": {
+    "it": "Poltrona Shell di Hans J. Wegner e lampada vintage a tre bracci, camera Condotti, Crossing Condotti Roma",
+    "en": "Hans J. Wegner Shell chair and vintage three-arm lamp, Condotti room, Crossing Condotti Rome"
+  },
+  "condotti_06.jpg": {
+    "it": "Lavabo bianco e specchio tondo nel bagno della camera Condotti, Crossing Condotti Roma",
+    "en": "White basin and round mirror in the Condotti room bathroom, Crossing Condotti Rome"
+  },
+  "condotti_07.jpg": {
+    "it": "Porta aperta sul bagno con doccia della camera Condotti, Crossing Condotti Roma",
+    "en": "Open door onto the shower room of the Condotti room, Crossing Condotti Rome"
+  },
+  "condotti_08.jpg": {
+    "it": "Particolare della seduta in pelle nera della Shell Chair, camera Condotti, Crossing Condotti Roma",
+    "en": "Close-up of the black leather seat of the Shell Chair, Condotti room, Crossing Condotti Rome"
+  },
+  "contacts.jpg": {
+    "it": "Donna con un grande mazzo di eucalipto davanti al viso, contatti Crossing Condotti Roma",
+    "en": "Woman holding a large bunch of eucalyptus in front of her face, contact Crossing Condotti Rome"
+  },
+  "corso_01.jpg": {
+    "it": "Soggiorno su due livelli con divano giallo e soppalco, appartamento Crossing Corso, Roma",
+    "en": "Split-level living room with yellow sofa and mezzanine, Crossing Corso apartment, Rome"
+  },
+  "corso_02.jpg": {
+    "it": "Divano con cuscini arancioni e pareti verdi sul soppalco, appartamento Crossing Corso, Roma",
+    "en": "Sofa with orange cushions and green walls on the mezzanine, Crossing Corso apartment, Rome"
+  },
+  "corso_03.jpg": {
+    "it": "Scala verso il soppalco verde, appartamento Crossing Corso, Roma",
+    "en": "Staircase up to the green mezzanine, Crossing Corso apartment, Rome"
+  },
+  "corso_04.jpg": {
+    "it": "Tavolo da pranzo apparecchiato vicino alla finestra, appartamento Crossing Corso, Roma",
+    "en": "Dining table laid by the window, Crossing Corso apartment, Rome"
+  },
+  "corso_05.jpg": {
+    "it": "Camera con letto matrimoniale e dipinto antico su parete gialla, appartamento Crossing Corso, Roma",
+    "en": "Bedroom with double bed and antique painting on a yellow wall, Crossing Corso apartment, Rome"
+  },
+  "corso_06.jpg": {
+    "it": "Cucina con mobili grigio antracite, appartamento Crossing Corso, Roma",
+    "en": "Kitchen with charcoal grey units, Crossing Corso apartment, Rome"
+  },
+  "corso_07.jpg": {
+    "it": "Cassettiera antica con collana di conchiglie papuana e lampade Formakami, appartamento Crossing Corso, Roma",
+    "en": "Antique chest of drawers with a Papuan shell necklace and Formakami lanterns, Crossing Corso apartment, Rome"
+  },
+  "corso_08.jpg": {
+    "it": "Porta verde aperta sul bagno, appartamento Crossing Corso, Roma",
+    "en": "Green doorway opening onto the bathroom, Crossing Corso apartment, Rome"
+  },
+  "corso_09.jpg": {
+    "it": "Collana di conchiglie dalla Papua Nuova Guinea su parete verde, appartamento Crossing Corso, Roma",
+    "en": "Shell necklace from Papua New Guinea on a green wall, Crossing Corso apartment, Rome"
+  },
+  "crossing_chat_condotti.jpg": {
+    "it": "Chat & Relax Area con divani grigi e dipinto antico, Crossing Condotti Roma",
+    "en": "Chat & Relax Area with grey sofas and antique painting, Crossing Condotti Rome"
+  },
+  "crossing_condotti_condotti.jpg": {
+    "it": "Camera Condotti con letto matrimoniale e poltrona Shell, Crossing Condotti Roma",
+    "en": "Condotti room with double bed and Shell chair, Crossing Condotti Rome"
+  },
+  "crossing_condotti_spagna.jpg": {
+    "it": "Camera Spagna con letto a baldacchino in tessuto e specchio a sole dorato, Crossing Condotti Roma",
+    "en": "Spagna room with draped canopy bed and gold sunburst mirror, Crossing Condotti Rome"
+  },
+  "dicono-di-noi.jpg": {
+    "it": "Taccuino giallo \"Rome\" appoggiato sul letto, Crossing Condotti Roma",
+    "en": "Yellow \"Rome\" notebook resting on the bed, Crossing Condotti Rome"
+  },
+  "facilities.jpg": {
+    "it": "Due caffè e biscotti su un tavolino in marmo nero, Crossing Condotti Roma",
+    "en": "Two coffees and biscuits on a black marble table, Crossing Condotti Rome"
+  },
+  "favorites_hero.jpg": {
+    "it": "Interno del Pantheon con la cupola a cassettoni, Roma",
+    "en": "Interior of the Pantheon with its coffered dome, Rome"
+  },
+  "frattina_01.jpg": {
+    "it": "Due poltrone in velluto rosso e viola vicino alla finestra, camera Frattina, Crossing Condotti Roma",
+    "en": "Two red and purple velvet armchairs by the window, Frattina room, Crossing Condotti Rome"
+  },
+  "frattina_02.jpg": {
+    "it": "Camera Frattina con cassettiera antica in noce e stampe incorniciate, Crossing Condotti Roma",
+    "en": "Frattina room with antique walnut chest of drawers and framed prints, Crossing Condotti Rome"
+  },
+  "frattina_03.jpg": {
+    "it": "Soffione a pioggia nella doccia della camera Frattina, Crossing Condotti Roma",
+    "en": "Rain shower head in the Frattina room shower, Crossing Condotti Rome"
+  },
+  "frattina_04.jpg": {
+    "it": "Appendiabiti da parete di Mathieu Matégot in ottone, camera Frattina, Crossing Condotti Roma",
+    "en": "Brass wall coat rack by Mathieu Matégot, Frattina room, Crossing Condotti Rome"
+  },
+  "frattina_05.jpg": {
+    "it": "Camera Frattina con letto, poltrone in velluto e finestre su strada, Crossing Condotti Roma",
+    "en": "Frattina room with bed, velvet armchairs and street-facing windows, Crossing Condotti Rome"
+  },
+  "frattina_06.jpg": {
+    "it": "Lampada Atollo e colazione su cassettiera antica, camera Frattina, Crossing Condotti Roma",
+    "en": "Atollo lamp and breakfast on an antique chest of drawers, Frattina room, Crossing Condotti Rome"
+  },
+  "frattina_07.jpg": {
+    "it": "Due specchi convessi rotondi su parete scura, camera Frattina, Crossing Condotti Roma",
+    "en": "Two round convex mirrors on a dark wall, Frattina room, Crossing Condotti Rome"
+  },
+  "frattina_08.jpg": {
+    "it": "Pesci in rete metallica dorata dell'artista Benedetta Mori Ubaldini, camera Frattina, Crossing Condotti Roma",
+    "en": "Golden wire-mesh fish by artist Benedetta Mori Ubaldini, Frattina room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_01.jpg": {
+    "it": "Camera Carrozze con pareti scure e lampada a sospensione, Crossing Condotti Roma",
+    "en": "Carrozze room with dark walls and pendant lamp, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_02.jpg": {
+    "it": "Letto davanti a una finestra ad arco con persiana in legno, Crossing Condotti Roma",
+    "en": "Bed in front of an arched window with wooden shutter, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_03.jpg": {
+    "it": "Master Room con chiffonier antico e ritratti di famiglia, Crossing Condotti Roma",
+    "en": "Master Room with antique chiffonier and family portraits, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_04.jpg": {
+    "it": "Letto con testiera grigia e comodino tornito, Crossing Condotti Roma",
+    "en": "Bed with grey headboard and turned bedside table, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_05.jpg": {
+    "it": "Scultura rossa e arancione dell'artista Beatrice Spada, Crossing Condotti Roma",
+    "en": "Red and orange sculpture by artist Beatrice Spada, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_06.jpg": {
+    "it": "Cuscini bianchi e vaso di fiori sul comodino, camera Carrozze, Crossing Condotti Roma",
+    "en": "White pillows and a vase of flowers on the bedside table, Carrozze room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_07.jpg": {
+    "it": "Chat & Relax Area con scrivania antica e divano, Crossing Condotti Roma",
+    "en": "Chat & Relax Area with antique desk and sofa, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_08.jpg": {
+    "it": "Armadio con macchina del caffè e set di cortesia, Crossing Condotti Roma",
+    "en": "Cabinet with coffee machine and welcome set, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_09.jpg": {
+    "it": "Corridoio con soffitto in legno e pareti bianche, Crossing Condotti Roma",
+    "en": "Hallway with wooden ceiling and white walls, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_10.jpg": {
+    "it": "Angolo cucina con bancone bianco e sgabelli, suite Borghese, Crossing Condotti Roma",
+    "en": "Kitchenette with white counter and stools, Borghese suite, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_11.jpg": {
+    "it": "Camera Carrozze con travi a vista e ritratto antico, Crossing Condotti Roma",
+    "en": "Carrozze room with exposed beams and antique portrait, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_12.jpg": {
+    "it": "Due specchi convessi rotondi su parete scura, camera Frattina, Crossing Condotti Roma",
+    "en": "Two round convex mirrors on a dark wall, Frattina room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_13.jpg": {
+    "it": "Camera con travi in legno e porta aperta su un terrazzino, Crossing Condotti Roma",
+    "en": "Room with wooden beams and door open onto a small terrace, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_14.jpg": {
+    "it": "Divano in velluto verde sotto stampe incorniciate, suite Borghese, Crossing Condotti Roma",
+    "en": "Green velvet sofa beneath framed prints, Borghese suite, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_15.jpg": {
+    "it": "Camera Borgognona con tende lunghe e poltrona a dondolo Eames, Crossing Condotti Roma",
+    "en": "Borgognona room with long curtains and Eames rocking chair, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_16.jpg": {
+    "it": "Bagno con lavabo bianco e specchio tondo, Crossing Condotti Roma",
+    "en": "Bathroom with white basin and round mirror, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_17.jpg": {
+    "it": "Divano grigio con cuscini arancioni e libro aperto, Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Grey sofa with orange cushions and an open book, Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c1_18.jpg": {
+    "it": "Porta verde aperta sul bagno, Crossing Corso, Roma",
+    "en": "Green doorway opening onto the bathroom, Crossing Corso, Rome"
+  },
+  "gallery/gallery_c1_19.jpg": {
+    "it": "Soggiorno con divano giallo ocra e stampe antiche, Crossing Corso, Roma",
+    "en": "Living room with ochre sofa and antique prints, Crossing Corso, Rome"
+  },
+  "gallery/gallery_c2_01.jpg": {
+    "it": "Scrivania antica nella Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Antique desk in the Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_02.jpg": {
+    "it": "Poltrona a dondolo Eames e lampada Mantis, camera Borgognona, Crossing Condotti Roma",
+    "en": "Eames rocking chair and Mantis floor lamp, Borgognona room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_03.jpg": {
+    "it": "Angolo cucina bianco con lampada Mantis da parete, suite Borghese, Crossing Condotti Roma",
+    "en": "White kitchenette with Mantis wall lamp, Borghese suite, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_04.jpg": {
+    "it": "Camera Babuino con letto bianco e stampe in bianco e nero, Crossing Condotti Roma",
+    "en": "Babuino room with white bed and black-and-white prints, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_05.jpg": {
+    "it": "Porta aperta sul bagno con doccia, camera Condotti, Crossing Condotti Roma",
+    "en": "Open door onto the shower room, Condotti room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_06.jpg": {
+    "it": "Letto tra due librerie nere con ritratto antico, suite Borghese, Crossing Condotti Roma",
+    "en": "Bed between two black bookcases with antique portrait, Borghese suite, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_07.jpg": {
+    "it": "Lampada vintage in ottone con paralumi neri, camera Condotti, Crossing Condotti Roma",
+    "en": "Vintage brass lamp with black shades, Condotti room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_08.jpg": {
+    "it": "Panca nera con libri fotografici ai piedi del letto, Crossing Condotti Roma",
+    "en": "Black bench with photography books at the foot of the bed, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_09.jpg": {
+    "it": "Vista su una camera con soffitto in legno e ritratto antico, Crossing Condotti Roma",
+    "en": "View into a bedroom with wooden ceiling and antique portrait, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_10.jpg": {
+    "it": "Specchio a sole dorato, camera Spagna, Crossing Condotti Roma",
+    "en": "Gold sunburst mirror, Spagna room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_11.jpg": {
+    "it": "Stampa botanica incorniciata e lampada Tizio, camera Babuino, Crossing Condotti Roma",
+    "en": "Framed botanical print and Tizio lamp, Babuino room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_12.jpg": {
+    "it": "Vista dal corridoio sulla camera Borgognona, Crossing Condotti Roma",
+    "en": "View from the hallway into the Borgognona room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_13.jpg": {
+    "it": "Appendiabiti da parete in ottone di Mathieu Matégot, camera Frattina, Crossing Condotti Roma",
+    "en": "Brass wall coat rack by Mathieu Matégot, Frattina room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_14.jpg": {
+    "it": "Camera Spagna con cassettiera antica e porta sul corridoio, Crossing Condotti Roma",
+    "en": "Spagna room with antique chest of drawers and door to the hallway, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_15.jpg": {
+    "it": "Divano in velluto verde e tavolini neri vicino alla finestra, suite Borghese, Crossing Condotti Roma",
+    "en": "Green velvet sofa and black side tables by the window, Borghese suite, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_16.jpg": {
+    "it": "Lampada da terra Mantis nera contro la parete bianca, Crossing Condotti Roma",
+    "en": "Black Mantis floor lamp against the white wall, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_17.jpg": {
+    "it": "Letto con testiera in tessuto, lampade da comodino e stampa antica, Crossing Condotti Roma",
+    "en": "Bed with fabric headboard, bedside lamps and antique print, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_18.jpg": {
+    "it": "Installazione di farfalle in metallo nero, Crossing Condotti Roma",
+    "en": "Installation of black metal butterflies, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c2_19.jpg": {
+    "it": "Divano con cuscini arancioni sul soppalco verde, Crossing Corso, Roma",
+    "en": "Sofa with orange cushions on the green mezzanine, Crossing Corso, Rome"
+  },
+  "gallery/gallery_c2_20.jpg": {
+    "it": "Collana di conchiglie dalla Papua Nuova Guinea su parete verde, Crossing Corso, Roma",
+    "en": "Shell necklace from Papua New Guinea on a green wall, Crossing Corso, Rome"
+  },
+  "gallery/gallery_c3_01.jpg": {
+    "it": "Camera Double Superior con travi a vista e due finestre, Crossing Condotti Roma",
+    "en": "Double Superior room with exposed beams and two windows, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_02.jpg": {
+    "it": "Opera materica nera dell'artista Wetfloor, Crossing Condotti Roma",
+    "en": "Black textured artwork by Wetfloor, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_03.jpg": {
+    "it": "Letto con testiera in tessuto accanto a una libreria nera, Crossing Condotti Roma",
+    "en": "Bed with fabric headboard next to a black bookcase, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_04.jpg": {
+    "it": "Particolare di un gong in metallo con centro dorato, Crossing Condotti Roma",
+    "en": "Detail of a metal gong with a gold centre, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_05.jpg": {
+    "it": "Poltrona Acapulco e lampada da terra vicino alla finestra, Crossing Condotti Roma",
+    "en": "Acapulco chair and floor lamp by the window, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_06.jpg": {
+    "it": "Poltrone grigie con scultura rossa e ramo decorativo, Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Grey armchairs with red sculpture and decorative branch, Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_07.jpg": {
+    "it": "Tavolino pieghevole con vassoio e lampada da parete, camera Babuino, Crossing Condotti Roma",
+    "en": "Folding tray table and wall lamp, Babuino room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_08.jpg": {
+    "it": "Lampada vintage sotto il soffitto a cassettoni in legno, Crossing Condotti Roma",
+    "en": "Vintage lamp beneath the wooden coffered ceiling, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_09.jpg": {
+    "it": "Camera Spagna con baldacchino in tessuto e panca ai piedi del letto, Crossing Condotti Roma",
+    "en": "Spagna room with fabric canopy and bench at the foot of the bed, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_10.jpg": {
+    "it": "Poltrona Shell e lampada vintage a tre bracci, camera Condotti, Crossing Condotti Roma",
+    "en": "Shell chair and vintage three-arm lamp, Condotti room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_11.jpg": {
+    "it": "Poltrone in velluto rosso e viola vicino alla finestra, camera Frattina, Crossing Condotti Roma",
+    "en": "Red and purple velvet armchairs by the window, Frattina room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_12.jpg": {
+    "it": "Camera Frattina con cassettiera antica e stampe incorniciate, Crossing Condotti Roma",
+    "en": "Frattina room with antique chest of drawers and framed prints, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_13.jpg": {
+    "it": "Letto con soffitto in legno e ritratto antico di donna, camera Margutta, Crossing Condotti Roma",
+    "en": "Bed beneath a wooden ceiling and antique portrait of a lady, Margutta room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_14.jpg": {
+    "it": "Letto matrimoniale sotto un ritratto antico con cornice dorata, camera Borgognona, Crossing Condotti Roma",
+    "en": "Double bed beneath an antique portrait in a gilded frame, Borgognona room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_15.jpg": {
+    "it": "Testa di Moro in ceramica nera siciliana, Crossing Condotti Roma",
+    "en": "Black Sicilian ceramic Moor's head vase, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_16.jpg": {
+    "it": "Chiffonier antico in piuma di mogano e poltrona Acapulco, Crossing Condotti Roma",
+    "en": "Antique mahogany feather chiffonier and Acapulco chair, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_17.jpg": {
+    "it": "Chat & Relax Area con divani grigi e dipinto antico, Crossing Condotti Roma",
+    "en": "Chat & Relax Area with grey sofas and antique painting, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_18.jpg": {
+    "it": "Lampada a sospensione Multi Lite su parete scura, camera Carrozze, Crossing Condotti Roma",
+    "en": "Multi Lite pendant lamp against a dark wall, Carrozze room, Crossing Condotti Rome"
+  },
+  "gallery/gallery_c3_19.jpg": {
+    "it": "Scala verso il soppalco verde, Crossing Corso, Roma",
+    "en": "Staircase up to the green mezzanine, Crossing Corso, Rome"
+  },
+  "home_01.jpg": {
+    "it": "Via Condotti con la scalinata di Trinità dei Monti e Piazza di Spagna fiorita, Roma",
+    "en": "Via Condotti with the Trinità dei Monti steps and Piazza di Spagna in bloom, Rome"
+  },
+  "home_02.jpg": {
+    "it": "Donna sorridente in una via del centro storico di Roma",
+    "en": "Smiling woman in a street in Rome's historic centre"
+  },
+  "home_03.jpg": {
+    "it": "Cuscini bianchi e vaso di fiori sul comodino, Crossing Condotti boutique hotel a Roma",
+    "en": "White pillows and a vase of flowers on the bedside table, Crossing Condotti boutique hotel in Rome"
+  },
+  "home_04.jpg": {
+    "it": "Opera materica nera incorniciata, Crossing Condotti boutique hotel a Roma",
+    "en": "Framed black textured artwork, Crossing Condotti boutique hotel in Rome"
+  },
+  "home_hero.jpg": {
+    "it": "Chat & Relax Area con scrivania antica e divano, Crossing Condotti boutique hotel a Roma",
+    "en": "Chat & Relax Area with antique desk and sofa, Crossing Condotti boutique hotel in Rome"
+  },
+  "home_l_01.jpg": {
+    "it": "Camera con travi a vista e due finestre su via Condotti, Crossing Condotti boutique hotel a Roma",
+    "en": "Room with exposed beams and two windows, Crossing Condotti boutique hotel in Rome"
+  },
+  "home_l_02.jpg": {
+    "it": "Letto con testiera in tessuto accanto a una libreria nera, Crossing Condotti boutique hotel a Roma",
+    "en": "Bed with fabric headboard next to a black bookcase, Crossing Condotti boutique hotel in Rome"
+  },
+  "location_hero.jpg": {
+    "it": "Via Condotti con vista sulla scalinata di Trinità dei Monti, Roma",
+    "en": "Via Condotti looking towards the Trinità dei Monti steps, Rome"
+  },
+  "location_map.jpg": {
+    "it": "Mappa illustrata del centro di Roma con la posizione di Crossing Condotti",
+    "en": "Illustrated map of central Rome showing the location of Crossing Condotti"
+  },
+  "margutta_01.jpg": {
+    "it": "Junior Suite Margutta con letto, soffitto in legno e ritratto antico, Crossing Condotti Roma",
+    "en": "Margutta Junior Suite with bed, wooden ceiling and antique portrait, Crossing Condotti Rome"
+  },
+  "margutta_02.jpg": {
+    "it": "Camera Margutta con porta aperta sul terrazzino, Crossing Condotti Roma",
+    "en": "Margutta room with door open onto the small terrace, Crossing Condotti Rome"
+  },
+  "margutta_03.jpg": {
+    "it": "Vista sulla camera Margutta con lampada a sospensione, Crossing Condotti Roma",
+    "en": "View into the Margutta room with pendant lamp, Crossing Condotti Rome"
+  },
+  "margutta_04.jpg": {
+    "it": "Angolo colazione con macchina del caffè e dolci, camera Margutta, Crossing Condotti Roma",
+    "en": "Breakfast corner with coffee machine and pastries, Margutta room, Crossing Condotti Rome"
+  },
+  "margutta_05.jpg": {
+    "it": "Zona giorno con poltrona, lampada in ottone e divano, camera Margutta, Crossing Condotti Roma",
+    "en": "Sitting area with armchair, brass lamp and sofa, Margutta room, Crossing Condotti Rome"
+  },
+  "margutta_06.jpg": {
+    "it": "Letto davanti a una finestra ad arco con persiana in legno, camera Margutta, Crossing Condotti Roma",
+    "en": "Bed in front of an arched window with wooden shutter, Margutta room, Crossing Condotti Rome"
+  },
+  "margutta_10.jpg": {
+    "it": "Ritratto antico a olio di una dama, camera Margutta, Crossing Condotti Roma",
+    "en": "Antique oil portrait of a lady, Margutta room, Crossing Condotti Rome"
+  },
+  "montenapoleone.jpg": {
+    "it": "Via del centro di Milano vista dall'alto",
+    "en": "A street in central Milan seen from above"
+  },
+  "servizi.jpg": {
+    "it": "Cuscini in lino bianco sul letto, Crossing Condotti Roma",
+    "en": "White linen pillows on the bed, Crossing Condotti Rome"
+  },
+  "sistina_01.jpg": {
+    "it": "Poltrona Acapulco e lampada Gräshoppa vicino alla finestra, camera Sistina, Crossing Condotti Roma",
+    "en": "Acapulco chair and Gräshoppa floor lamp by the window, Sistina room, Crossing Condotti Rome"
+  },
+  "sistina_02.jpg": {
+    "it": "Camera Sistina con chiffonier antico in mogano e tende lunghe, Crossing Condotti Roma",
+    "en": "Sistina room with antique mahogany chiffonier and long curtains, Crossing Condotti Rome"
+  },
+  "sistina_03.jpg": {
+    "it": "Letto con testiera in tessuto e libreria nera, camera Sistina, Crossing Condotti Roma",
+    "en": "Bed with fabric headboard and black bookcase, Sistina room, Crossing Condotti Rome"
+  },
+  "sistina_04.jpg": {
+    "it": "Testa di Moro in ceramica nera siciliana, camera Sistina, Crossing Condotti Roma",
+    "en": "Black Sicilian ceramic Moor's head vase, Sistina room, Crossing Condotti Rome"
+  },
+  "sistina_05.jpg": {
+    "it": "Cuscini bianchi sul letto della camera Sistina, Crossing Condotti Roma",
+    "en": "White pillows on the bed in the Sistina room, Crossing Condotti Rome"
+  },
+  "sistina_06.jpg": {
+    "it": "Armadio con macchina del caffè e set di cortesia, camera Sistina, Crossing Condotti Roma",
+    "en": "Cabinet with coffee machine and welcome set, Sistina room, Crossing Condotti Rome"
+  },
+  "sistina_07.jpg": {
+    "it": "Letto tra due librerie nere sotto un ritratto antico, camera Sistina, Crossing Condotti Roma",
+    "en": "Bed between two black bookcases beneath an antique portrait, Sistina room, Crossing Condotti Rome"
+  },
+  "sistina_08.jpg": {
+    "it": "Particolare di un gong in metallo con centro dorato, camera Sistina, Crossing Condotti Roma",
+    "en": "Detail of a metal gong with a gold centre, Sistina room, Crossing Condotti Rome"
+  },
+  "spagna_01.jpg": {
+    "it": "Camera Spagna con baldacchino in tessuto e ritratto antico, Crossing Condotti Roma",
+    "en": "Spagna room with fabric canopy and antique portrait, Crossing Condotti Rome"
+  },
+  "spagna_02.jpg": {
+    "it": "Letto a baldacchino e specchio a sole dorato, camera Spagna, Crossing Condotti Roma",
+    "en": "Canopy bed and gold sunburst mirror, Spagna room, Crossing Condotti Rome"
+  },
+  "spagna_03.jpg": {
+    "it": "Panca nera con libro fotografico e ciotola, camera Spagna, Crossing Condotti Roma",
+    "en": "Black bench with photography book and bowl, Spagna room, Crossing Condotti Rome"
+  },
+  "spagna_04.jpg": {
+    "it": "Cassettiera antica in mogano e TV vicino alla finestra, camera Spagna, Crossing Condotti Roma",
+    "en": "Antique mahogany chest of drawers and TV by the window, Spagna room, Crossing Condotti Rome"
+  },
+  "spagna_05.jpg": {
+    "it": "Ritratto antico di un signore con cornice dorata, camera Spagna, Crossing Condotti Roma",
+    "en": "Antique portrait of a gentleman in a gilded frame, Spagna room, Crossing Condotti Rome"
+  },
+  "spagna_08.jpg": {
+    "it": "Specchio a sole dorato di design vintage, camera Spagna, Crossing Condotti Roma",
+    "en": "Vintage gold sunburst mirror, Spagna room, Crossing Condotti Rome"
+  },
+  "spagna_09.jpg": {
+    "it": "Lampada a sospensione Wireflow di Arik Levy, camera Spagna, Crossing Condotti Roma",
+    "en": "Arik Levy Wireflow pendant lamp, Spagna room, Crossing Condotti Rome"
+  },
+  "spagna_10.jpg": {
+    "it": "Opera materica nera dell'artista Wetfloor, camera Spagna, Crossing Condotti Roma",
+    "en": "Black textured artwork by Wetfloor, Spagna room, Crossing Condotti Rome"
+  },
+  "thumb_babuino.jpg": {
+    "it": "Camera Babuino, Crossing Condotti Roma",
+    "en": "Babuino room, Crossing Condotti Rome"
+  },
+  "thumb_borghese.jpg": {
+    "it": "Suite Borghese con angolo cucina, Crossing Condotti Roma",
+    "en": "Borghese suite with kitchenette, Crossing Condotti Rome"
+  },
+  "thumb_borgognona.jpg": {
+    "it": "Camera Borgognona, Crossing Condotti Roma",
+    "en": "Borgognona room, Crossing Condotti Rome"
+  },
+  "thumb_carrozze.jpg": {
+    "it": "Camera Carrozze, Crossing Condotti Roma",
+    "en": "Carrozze room, Crossing Condotti Rome"
+  },
+  "thumb_chat.jpg": {
+    "it": "Chat & Relax Area, Crossing Condotti Roma",
+    "en": "Chat & Relax Area, Crossing Condotti Rome"
+  },
+  "thumb_condotti.jpg": {
+    "it": "Camera Condotti, Crossing Condotti Roma",
+    "en": "Condotti room, Crossing Condotti Rome"
+  },
+  "thumb_corso.jpg": {
+    "it": "Appartamento Crossing Corso, Roma",
+    "en": "Crossing Corso apartment, Rome"
+  },
+  "thumb_frattina.jpg": {
+    "it": "Camera Frattina, Crossing Condotti Roma",
+    "en": "Frattina room, Crossing Condotti Rome"
+  },
+  "thumb_margutta.jpg": {
+    "it": "Junior Suite Margutta, Crossing Condotti Roma",
+    "en": "Margutta Junior Suite, Crossing Condotti Rome"
+  },
+  "thumb_sistina.jpg": {
+    "it": "Camera Sistina, Crossing Condotti Roma",
+    "en": "Sistina room, Crossing Condotti Rome"
+  },
+  "thumb_spagna.jpg": {
+    "it": "Camera Spagna, Crossing Condotti Roma",
+    "en": "Spagna room, Crossing Condotti Rome"
+  },
+  "thumb_vittoria.jpg": {
+    "it": "Master Room Vittoria, Crossing Condotti Roma",
+    "en": "Vittoria Master Room, Crossing Condotti Rome"
+  },
+  "vittoria_01.jpg": {
+    "it": "Vista sul soggiorno con divano in velluto verde, camera Vittoria, Crossing Condotti Roma",
+    "en": "View into the sitting room with green velvet sofa, Vittoria room, Crossing Condotti Rome"
+  },
+  "vittoria_02.jpg": {
+    "it": "Camera Vittoria con letto matrimoniale, poltrona e ritratto antico, Crossing Condotti Roma",
+    "en": "Vittoria room with double bed, armchair and antique portrait, Crossing Condotti Rome"
+  },
+  "vittoria_03.jpg": {
+    "it": "Angolo cucina con bancone bianco e sgabelli, camera Vittoria, Crossing Condotti Roma",
+    "en": "Kitchenette with white counter and stools, Vittoria room, Crossing Condotti Rome"
+  },
+  "vittoria_04.jpg": {
+    "it": "Divano in velluto verde sotto stampe incorniciate, camera Vittoria, Crossing Condotti Roma",
+    "en": "Green velvet sofa beneath framed prints, Vittoria room, Crossing Condotti Rome"
+  },
+  "vittoria_05.jpg": {
+    "it": "Bancone bianco con lampada da parete e piante, camera Vittoria, Crossing Condotti Roma",
+    "en": "White counter with wall lamp and plants, Vittoria room, Crossing Condotti Rome"
+  },
+  "vittoria_06.jpg": {
+    "it": "Due ritratti di famiglia antichi con cornici dorate, camera Vittoria, Crossing Condotti Roma",
+    "en": "Two antique family portraits in gilded frames, Vittoria room, Crossing Condotti Rome"
+  },
+  "welcome_en_01.jpg": {
+    "it": "Biglietto \"Welcome to Crossing Condotti\" scritto a mano",
+    "en": "Handwritten \"Welcome to Crossing Condotti\" card"
+  }
+}

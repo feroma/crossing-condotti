@@ -2,11 +2,10 @@
 let development = process.env.NODE_ENV !== 'production'
 
 
-let base = development ? '/' : '/crossing-condotti/'
-let baseURL = development  ? "http://data-crossing-condotti.local/" : 'https://www.stage72.info/crossing-condotti/api/'
-// let base = development ? '/' : '/cm_dev/'
-// let baseURL = development  ? "http://data-crossing-condotti.local/" : 'https://www.stage72.info/cm_dev/api/'
-import axios from 'axios'
+// Il sito è alla radice di www.crossingcondotti.it
+let base = '/'
+// Le immagini stanno in static/photos (stesse sottocartelle del vecchio _repo su stage72)
+let imageBaseUrl = development ? '/photos' : 'https://www.crossingcondotti.it/photos'
 export default {
   // Global page headers: https://go.nuxtjs.dev/config-head
   head: {
@@ -44,7 +43,6 @@ export default {
 
   // Plugins to run before rendering page: https://go.nuxtjs.dev/config-plugins
   plugins: [
-    '~/plugins/axios',
     '~/plugins/commons',
     { src: '~plugins/v-calendar.js', ssr: false, mode: 'client' },
     {
@@ -63,16 +61,12 @@ export default {
 
   // Modules: https://go.nuxtjs.dev/config-modules
   modules: [
-    // https://go.nuxtjs.dev/axios
-    '@nuxtjs/axios',
     '@nuxtjs/robots',
     '@nuxtjs/sitemap'
   ],
 
-  // Axios module configuration: https://go.nuxtjs.dev/config-axios
-  axios: {
-    // Workaround to avoid enforcing hard-coded localhost:3000: https://github.com/nuxt-community/axios-module/issues/308
-    baseURL: baseURL,
+  env: {
+    imageBaseUrl
   },
 
   // Build Configuration: https://go.nuxtjs.dev/config-build
@@ -83,6 +77,10 @@ export default {
   },
   router: {
     base
+  },
+  // Le camere nascoste dagli elenchi (hide: true) non vengono trovate dal crawler: le genero comunque
+  generate: {
+    routes: ['/borgognona', '/it/borgognona']
   },
   robots: [
     {

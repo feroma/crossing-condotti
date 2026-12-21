@@ -1,0 +1,220 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section mb-lg-gutter"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Chat &amp; Relax Area"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Common Room</p>"
+                    },
+                    "image": {
+                        "filename": "chat_01.jpg",
+                        "description": "Chat &amp; Relax Area | Common Room",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Relax and feel at home."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Condotti is your home away from home, whether you are in Rome for work or pleasure you will find calm reprieve in the lounge area. Relax with a cup of tea or coffee. At Crossing Condotti you always have somewhere to sit back, put your feet up and chat with a friend or read a book.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\"> Quality surrounds!</span>",
+                    "class": "sentence-wrapper bordered-top"
+                },
+                {
+                    "filename": "chat_03.jpg",
+                    "description": "Chat &amp; Relax Area | Common Room"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "chat_04.jpg",
+                    "description": "Chat &amp; Relax Area | Common Room"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\"> No ordinary \"boutique hotel\".<br>The magic behind the door.</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "chat_05.jpg",
+                    "description": "Chat &amp; Relax Area | Common Room"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Room Size",
+                    "html": "<p>35 sqm</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Drinks, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Separate Kitchenette</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "chat_06.jpg",
+                    "description": "Chat &amp; Relax Area | Common Room",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "chat_07.jpg",
+                    "description": "Chat &amp; Relax Area | Common Room",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Make yourself at home with unlimited access to the kitchenette.<br>Help yourself to hot drinks, snacks and cold drinks or ask your concierge to prepare it for you</span>",
+                    "class": "sentence-wrapper pb-gutter half-height  bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In this room",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 70,
+                    "description": "Piero Fornasetti<br />Wall Paper<br />Cole &amp; Son",
+                    "filename": "ART_ELEMENTS_65.svg"
+                },
+                {
+                    "id": 72,
+                    "description": "Le Corbusier<br />Lampe De Marseille<br />(1950s)",
+                    "filename": "ART_ELEMENTS_67.svg"
+                },
+                {
+                    "id": 73,
+                    "description": "Jaime Hayon<br />Palette Table jh7<br />(2015)",
+                    "filename": "ART_ELEMENTS_68.svg"
+                },
+                {
+                    "id": 75,
+                    "description": "Mahogany Feather Desk and Sideboard<br />Sicily - (1800)",
+                    "filename": "ART_ELEMENTS_70.svg"
+                },
+                {
+                    "id": 74,
+                    "description": "Plinio Il Giovane<br />Sofas<br />Milan",
+                    "filename": "ART_ELEMENTS_69.svg"
+                },
+                {
+                    "id": 71,
+                    "description": "Nicholai Wiig Hansen<br />Night Owl Table Lamp<br />(2016)",
+                    "filename": "ART_ELEMENTS_66.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "An artist for you: <em>Beatrice Spadea</em>"
+            },
+            "image": {
+                "filename": "chat_08.jpg",
+                "description": "The artist for you: Beatrice Spada",
+                "class": ""
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Looking for something else?",
+            "body": "Try another room"
+        }
+    ],
+    "title": "Chat & Relax Area | Crossing Condotti",
+    "meta": {
+        "image": "crossing_chat_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Discover the Chat & Relax Area of Crossing Condotti, in a historic palazzo near the Spanish Steps. Refined interiors, design and comfort in the heart of Rome.",
+        "og:title": "Chat & Relax Area | Crossing Condotti",
+        "og:image": "crossing_chat_condotti.jpg",
+        "og:description": "Discover the Chat & Relax Area of Crossing Condotti, in a historic palazzo near the Spanish Steps. Refined interiors, design and comfort in the heart of Rome."
+    }
+}

@@ -1,0 +1,194 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "The Ins and Outs of our non-hotel."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "servizi.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 pt-lg-4"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": "This Is Not a Hotel."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Our property is a boutique guesthouse which is a methodology that we know and love. We don’t have a gym, a restaurant, room service or a business centre.<p>\r\n<p>What we offer guests is lodgings inspired by, and filled with, contemporary art, classic and modern design, antiques and family heirlooms, and sophisticated wallcoverings and colour pallets.<p>\r\n<p>Our concierge are not just problem solvers but Roman enthusiasts, excited to help you get the most out of your trip to Rome. While we don’t have a business centre if you need something printed or scanned, the lifestyle team will happily assist. </p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "service-intro-section",
+                "py-1",
+                "py-lg-3"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h2",
+                        "class": "text-white text-center mb-0",
+                        "content": "Here’s how it works."
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "facilities.jpg",
+                        "description": "",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "no-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white   py-1 py-sm-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>We do not have a main entrance that opens directly onto the main street, instead we have a beautiful Roman entranceway just around the corner from Via dei Condotti. The stairwell (no elevator sorry!) leads you up to the first and second floors of a historic building just a stone’s throw from Piazza di Spagna.</p>\r\n<p>You will see a silver plaque with the Crossing Condotti logo on the wall. Ring the bell and our concierge team will let you in and greet you right away!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "service-table-section bg-white  py-1 py-sm-3 pb-3"
+            ],
+            "items": [
+                {
+                    "layout": "table",
+                    "items": [
+                        {
+                            "title": "We’re here to welcome you and see you off",
+                            "body": "<p>Check-in from 2pm</p>\r\n<p>Check-out by 11am</p>\r\n<p>Early check-in and late check-out gladly granted on request when available (who doesn’t love a sleep in?).</p>"
+                        },
+                        {
+                            "title": "Bags & Luggage",
+                            "body": "<p>When you arrive or depart you are welcome to leave your bags with us in our storage area. We will take special care to look after them so that you can make the most of your time exploring Rome without having to worry about your belongings.</p>"
+                        },
+                        {
+                            "title": "Reception & Concierge",
+                            "body": "<p>Whether you need assistance making reservations, local tips, information or just to chat about your holiday, our concierge team Gérald and Francesco are happy to help. The team are available onsite in person from 8:30am – 6:30pm and by phone afterhours.</p>\r\n<p>In preparation for your trip, let Gérald and Francesco know when you will arrive and they will arrange your check-in. In case of afterhours check-in you simply need to warn the team ahead of time and they will organize to be there to greet you upon arrival.</p>"
+                        },
+                        {
+                            "title": "Drinks & Snacks",
+                            "body": "<p>Crossing Condotti is all about you having the trip that you want. We don’t have a restaurant or a café, but we do have a 24/7 kitchenette always fully stocked with soft drinks, hot drinks, coffee and sweet snacks. All items are complimentary and replenished daily. Guests can help themselves any time on the house. If you’re jetlagged or just fancy a soft drink and a piece of tart, the kitchenette is always open. All rooms have a complimentary refreshment tray with a kettle, a variety of tea bags and biscuits.</p>\r\n<p>The Double Deluxe, Junior Suite and Master Rooms have their own kitchenette for extra convenience. The Crossing Corso Apartment has its own fully equipped kitchen.</p>"
+                        },
+                        {
+                            "title": "Housekeeping & Laundry Facilities",
+                            "body": "<p>Fatima and Gina are in charge of housekeeping at Crossing Condotti. They make sure the rooms are always spick and span, changing the towels daily and bedlinen every other day.</p><p>Flat iron/ironing board are at Guests complete disposal in each room. Our staff will be always happy to organize the washing service that a professional laundry we work with offers to our Guests.</p>"
+                        },
+                        {
+                            "title": "Tech Extras",
+                            "body": "<p>We offer free WI-FI throughout the property and every guest room has an LCD television with Sky Sport and Cinema channels.</p><p>In the Double Deluxe, Junior Suite and Master Rooms we have installed a Bluetooth charging iPad/iPhone docking station which is available for guests to use during their stay. </p>"
+                        },
+                        {
+                            "title": "House Rules",
+                            "body": "<p>Cots and extra beds for adults and children are available on request at no extra cost.</p>\r\n<p>Small pets are welcome to stay with you upon prior request to our concierge team.</p>\r\n<p>Crossing Condotti is a 100% smoke free property.</p>"
+                        },
+                        {
+                            "title": "Family Friendly",
+                            "body": "<p>To make it a fun and comfortable trip for the whole family we have prepared a few of our rooms especially for families. When travelling with kids we recommend the Deluxe Room, Junior Suite, Master Room and the Penthouse.<br>\r\nIf you prefer separate spaces we have two superior rooms (Frattina and Carrozze) which are interconnecting and can be booked together and a high-end fully equipped apartment (Crossing Corso) which is just around the corner from the main Crossing Condotti building.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Features and Amenities",
+            "items1": [
+                "Queen (180cm)/twin size beds",
+                "Non-Allergenic Simmons mattress and pillows",
+                "Flat iron/ironing board",
+                "36\"-43\" LCD TV with SKY sports and movie channels",
+                "Direct telephone line",
+                "Free Wi-Fi"
+            ],
+            "items2": [
+                "Individual air-conditioning and heating control",
+                "Bathroom with tub-shower*",
+                "L'Occitane toiletry amenities",
+                "Slippers & Bathrobes",
+                "Hairdryer",
+                "Laptop safe"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>In-room complimentary refreshment tray with a kettle, a variety of tea bags and biscuits</p>\r\n<p>Free use of the shared kitchenette with sweet snacks, Nespresso coffee/cappuccino machine, fridge that is always fully stocked with soft drinks</p>\r\n<p>The Double Deluxe, Junior Suite and Master Rooms have their own kitchenette for extra convenience while the Crossing Corso Apartment has its own fully equipped kitchen\r\n</p>\r\n<p>*The Double Deluxe has a walk-in shower with chromotherapy by Antonio Lupi while the Junior Suite and the Master Rooms have a shower and Turkish bath complete with LED lights for chromotherapy</p>"
+            }
+        }
+    ],
+    "title": "Services & Amenities in Rome | Crossing Condotti",
+    "meta": {
+        "description": "Discover all the services of Crossing Condotti: concierge, luggage storage, kitchenette, daily housekeeping and in-room comforts, in Rome’s historic centre.",
+        "og:title": "Services & Amenities in Rome | Crossing Condotti",
+        "og:description": "Discover all the services of Crossing Condotti: concierge, luggage storage, kitchenette, daily housekeeping and in-room comforts, in Rome’s historic centre."
+    }
+}

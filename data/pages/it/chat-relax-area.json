@@ -1,0 +1,220 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section mb-lg-gutter"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Chat &amp; Relax Area"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Una zona comune … tutt’altro che ordinaria</p>"
+                    },
+                    "image": {
+                        "filename": "chat_01.jpg",
+                        "description": "Chat &amp; Relax Area | Area Comune",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Relax e comfort, come a casa."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Condotti è la vostra casa lontano da casa. Che siate a Roma per lavoro o per piacere, nella lounge troverete un’atmosfera di assoluta tranquillità. Rilassatevi con una buona tazza di tè o di caffè: al Crossing Condotti c’è sempre un angolo dove rilassarsi, staccare la spina e godersi una piacevole chiacchierata con un amico o la lettura di un buon libro.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">La qualità in ogni dettaglio</span>",
+                    "class": "sentence-wrapper bordered-top"
+                },
+                {
+                    "filename": "chat_03.jpg",
+                    "description": "Chat &amp; Relax Area | Area Comune"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "chat_04.jpg",
+                    "description": "Chat &amp; Relax Area | Area Comune"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Tutt’altro che un semplice boutique hotel! La magia che si svela oltre la soglia.</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "chat_05.jpg",
+                    "description": "Chat &amp; Relax Area | Area Comune"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>35mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Kitchenette separata</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "chat_06.jpg",
+                    "description": "Chat &amp; Relax Area | Area Comune",
+                    "class": "full-height"
+                },
+                {
+                    "filename": "chat_07.jpg",
+                    "description": "Chat &amp; Relax Area | Area Comune",
+                    "class": "pb-gutter half-height"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Sentitevi come a casa, con accesso illimitato alla kitchenette. Godetevi liberamente bevande calde, snack e drink freschi, oppure chiedete al vostro Concierge di prepararli per voi.</span>",
+                    "class": "sentence-wrapper pb-gutter half-height  bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 70,
+                    "description": "Piero Fornasetti<br />Carta da parati<br />Cole &amp; Son",
+                    "filename": "ART_ELEMENTS_65.svg"
+                },
+                {
+                    "id": 72,
+                    "description": "Le Corbusier<br />Lampe De Marseille<br />(anni ’50)",
+                    "filename": "ART_ELEMENTS_67.svg"
+                },
+                {
+                    "id": 73,
+                    "description": "Jaime Hayon<br />Tavolino Palette JH7<br />(2015)",
+                    "filename": "ART_ELEMENTS_68.svg"
+                },
+                {
+                    "id": 75,
+                    "description": "Credenza in piuma di mogano<br />Sicilia - (1800)",
+                    "filename": "ART_ELEMENTS_70.svg"
+                },
+                {
+                    "id": 74,
+                    "description": "Plinio Il Giovane<br />Divani<br />Milano",
+                    "filename": "ART_ELEMENTS_69.svg"
+                },
+                {
+                    "id": 71,
+                    "description": "Nicholai Wiig Hansen<br />Lampada da tavolo<br />(2016)",
+                    "filename": "ART_ELEMENTS_66.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "L’arte di <em>Beatrice Spadea</em>"
+            },
+            "image": {
+                "filename": "chat_08.jpg",
+                "description": "L’arte di Beatrice Spadea",
+                "class": ""
+            }
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Chat & Relax Area | Crossing Condotti",
+    "meta": {
+        "image": "crossing_chat_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la Chat & Relax Area del Crossing Condotti, all’interno di un palazzo storico vicino a Piazza di Spagna. Ambienti ricercati, design e comfort nel cuore di Roma.",
+        "og:title": "Chat & Relax Area | Crossing Condotti",
+        "og:image": "crossing_chat_condotti.jpg",
+        "og:description": "Scoprite la Chat & Relax Area del Crossing Condotti, all’interno di un palazzo storico vicino a Piazza di Spagna. Ambienti ricercati, design e comfort nel cuore di Roma."
+    }
+}

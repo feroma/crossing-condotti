@@ -1,0 +1,295 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Borghese"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Penthouse Suite</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "borghese_01.jpg",
+                        "description": "Borghese | Penthouse Suite",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "In famiglia o in viaggio con amici?"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Perfetta per famiglie o piccoli gruppi, questa soluzione unisce il comfort di un appartamento privato all'eleganza e all'atmosfera di una dimora boutique. La Penthouse Suite Borghese nasce dalla combinazione di due camere – la Master Room Vittoria e la Matrimoniale Deluxe Sistina – trasformandosi in un ambiente spazioso, accogliente e completamente attrezzato, pensato per vivere il soggiorno con la libertà e la privacy di una vera residenza romana.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid5",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block _py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_02.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                },
+                {
+                    "filename": "borghese_03.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                }
+            ]
+        },
+        {
+            "layout": "grid1",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_04.jpg",
+                    "description": "Borghese | Penthouse Suite",
+                    "class": "full-height"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Due kitchenette private – di cui una con il proprio bancone – pensate per uno snack, una pausa caffè o un calice di vino da gustare al rientro, dopo una passeggiata tra le vie di Roma.</span>",
+                    "class": "sentence-wrapper pb-gutter half-height"
+                },
+                {
+                    "filename": "borghese_05.jpg",
+                    "description": "Borghese | Penthouse Suite",
+                    "class": "pb-gutter half-height"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>6 Adulti</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>80mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Area living con 2x Bar-Kitchenette, Hammam + 2x Cromoterapia</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_06.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Qui il comfort è di casa!</span>",
+                    "class": "sentence-wrapper bordered-top"
+                },
+                {
+                    "filename": "borghese_07.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "borghese_08.jpg",
+                    "description": "Borghese | Penthouse Suite"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Concedetevi un’esperienza di puro benessere. La Penthouse Suite dispone di due bagni con docce emozionali, cromoterapia e bagno turco: un invito a rallentare e ritrovare il proprio equilibrio dopo una giornata tra musei, vicoli e le meraviglie di Roma.</span>",
+                    "class": "sentence-wrapper  bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Borghese Penthouse Suite  - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 61,
+                    "description": "Chiffonier in piuma di mogano<br />Sicilia<br />(1800)",
+                    "filename": "ART_ELEMENTS_28.svg"
+                },
+                {
+                    "id": 51,
+                    "description": "Paola Navone<br />Divano letto Ghost<br />Gervasoni",
+                    "filename": "ART_ELEMENTS_25.svg"
+                },
+                {
+                    "id": 53,
+                    "description": "Secretaire in piuma di mogano<br />Sicilia<br />(1700)",
+                    "filename": "ART_ELEMENTS_27.svg"
+                },
+                {
+                    "id": 59,
+                    "description": "Boqa<br />Poltrona Acapulco<br />(anni ’50)",
+                    "filename": "ART_ELEMENTS_23.svg"
+                },
+                {
+                    "id": 52,
+                    "description": "Bernard Schottlander<br />Lampada DCW Mantis<br />(1951)",
+                    "filename": "ART_ELEMENTS_26.svg"
+                },
+                {
+                    "id": 60,
+                    "description": "Greta Grossman<br />Lampada da terra Gräshoppa<br />(1947)",
+                    "filename": "ART_ELEMENTS_24.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Dettagli in bianco e nero</em>"
+            },
+            "image": {
+                "filename": "borghese_09.jpg",
+                "description": "Dettagli in bianco e nero",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm)",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 40” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile",
+                "Accesso gratuito a internet Wi-Fi",
+                "Docking station Sonoro per iPod/iPhone con sistema audio Bluetooth e ricarica universale",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "2x Bar kitchenette con bevande analcoliche gratuite",
+                "Macchina da caffè Nespresso con funzione cappuccino"
+            ],
+            "items2": [
+                "Bollitore con selezione di tè e biscottini",
+                "Bancone snack",
+                "Area living con divano letto Gervasoni",
+                "Extra TV LCD 40” con SKY canali sport e cinema",
+                "2x Bagni",
+                "Bagno 1 con doccia e hammam con illuminazione LED per la cromoterapia",
+                "Bagno 2 con doccia con cromoterapia",
+                "Linea cortesia L’Occitane",
+                "Ciabatte e Accappatoi",
+                "Asciugacapelli",
+                "Scaldasalviette"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Borghese Penthouse Suite a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_borghese_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Penthouse Suite “Borghese” del Crossing Condotti, nel cuore di Roma. Per famiglie e amici, fino a 6 adulti.",
+        "og:title": "Borghese Penthouse Suite a Roma | Crossing Condotti",
+        "og:image": "crossing_borghese_condotti.jpg",
+        "og:description": "Scoprite la camera Penthouse Suite “Borghese” del Crossing Condotti, nel cuore di Roma. Per famiglie e amici, fino a 6 adulti."
+    }
+}

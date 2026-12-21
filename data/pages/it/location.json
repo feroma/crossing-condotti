@@ -1,0 +1,183 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "Circondati da Roma, nel centro della Città Eterna"
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "location_hero.jpg",
+                        "description": "Crossing Condotti, tra Piazza di Spagna e Via dei Condotti",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 _py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Lasciatevi conquistare dal glamour, dalla storia e da una generosa dose di Dolce Vita."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Condotti si trova proprio dietro l’angolo rispetto alla celebre via dello shopping di lusso da cui prende il nome, con Piazza di Spagna a pochi passi, tra i caratteristici sampietrini del centro storico di Roma.<br><br>\nUsciti dal portone ci si ritrova immersi in un quartiere in cui il lusso delle boutique si intreccia con gli atelier e gli studi d’arte di Via Margutta.<br><br>\nPer chi ama perdersi tra storia e bellezza, la Fontana di Trevi, il Pantheon e Piazza Navona sono tutti facilmente raggiungibili, senza bisogno di una mappa. Lasciate che sia la Città Eterna a farvi da guida per scoprire, passo dopo passo, le meraviglie dell’antica Roma.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "googlemaps-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Aprite Google Maps",
+                        "href": "https://www.google.com/maps/place/Crossing+Condotti/@41.9057825,12.4787535,17z/data=!3m1!4b1!4m7!3m6!1s0x132f6055aaa744fb:0xaf180f3e13def956!5m1!1s2018-09-30!8m2!3d41.9057785!4d12.4809422",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 text-center mb-2",
+                "content": "Roma è una città ben collegata: ecco come arrivare da noi."
+            },
+            "class": [
+                "where-section bg-white py-3 _py-lg-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Roma è una città ben collegata: ecco come arrivare da noi."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": ""
+                    }
+                },
+                {
+                    "layout": "accordion",
+                    "items": [
+                        {
+                            "title": "In aereo",
+                            "icon": "icons/where_icon_1.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>L'aeroporto di <strong>Roma Fiumicino Leonardo da Vinci</strong> dista 30 km dal centro città. Per raggiungere il Crossing Condotti potete scegliere tra queste diverse possibilità:</p>\n<ul>\n<li><strong>Auto con autista privato</strong><br>Se lo desiderate, saremo lieti di organizzare il vostro trasferimento, previa richiesta prima dell’arrivo.</li>\n<li><strong>Taxi</strong><br>La tariffa è di 55 euro, più 1 euro per ogni bagaglio.</li>\n<li><strong>Mezzi pubblici</strong><br>Il treno Leonardo Express collega l’aeroporto alla stazione di Roma Termini, con partenze ogni 30 minuti e un costo di 14 euro a persona.<br>\nDa Termini è possibile proseguire in taxi (con una tariffa indicativa tra i 12 e i 18 euro) oppure in metropolitana, prendendo la linea A in direzione Battistini fino a Spagna, la cui uscita si trova a soli 100 metri dal Crossing Condotti. Il biglietto della metropolitana costa 1,50 euro.</li>\n</ul>"
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Icona di un aereo"
+                        },
+                        {
+                            "title": "In treno",
+                            "icon": "icons/where_icon_2.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>Come raggiungere il Crossing Condotti dalla stazione di Roma Termini, che dista 2,1 km:</p>\n<ul>\n<li><strong>Auto con autista privato</strong><br>Se lo desiderate, saremo lieti di organizzare il vostro trasferimento, previa richiesta prima dell’arrivo.</li>\n<li><strong>Taxi</strong><br>Il costo indicativo è compreso tra i 12 e i 18 euro.</li>\n<li><strong>Mezzi pubblici</strong><br>Metro: il biglietto costa 1,50 euro. Prendete la linea A, direzione Battistini, fino alla fermata Spagna, la cui uscita si trova a soli 100 metri dal Crossing Condotti.<br>\nAutobus: il biglietto costa 1,50 euro. Prendete la linea ATAC 492 fino alla fermata di Piazza San Silvestro, che dista circa 450 metri dal Crossing Condotti.</li>\n</ul>"
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Icona di un treno"
+                        },
+                        {
+                            "title": "In auto",
+                            "icon": "icons/where_icon_3.svg",
+                            "open": false,
+                            "content": [
+                                {
+                                    "layout": "default",
+                                    "tag": "div",
+                                    "column": "col-12",
+                                    "title": {
+                                        "tag": "h2",
+                                        "class": "h3 text-gray-5 mb-3 mb-md-4",
+                                        "content": ""
+                                    },
+                                    "body": {
+                                        "class": "text-gray-5",
+                                        "html": "<p>Crossing Condotti si trova in una zona a traffico limitato (ZTL), con divieto di accesso dalle 6:30 alle 19:00. A chi arriva in auto, consigliamo di lasciare il veicolo al parcheggio di Villa Borghese (20 euro al giorno) o a quello di Ludovisi (18 euro al giorno).</p>"
+                                    }
+                                }
+                            ],
+                            "icon_alt": "Icona di un’auto"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "title": "Dove Siamo a Roma | Crossing Condotti",
+    "meta": {
+        "description": "Soggiornate nel cuore di Roma, tra Piazza di Spagna e Via dei Condotti. Scoprite i luoghi più iconici della città partendo dal Crossing Condotti.",
+        "og:title": "Dove Siamo a Roma | Crossing Condotti",
+        "og:description": "Soggiornate nel cuore di Roma, tra Piazza di Spagna e Via dei Condotti. Scoprite i luoghi più iconici della città partendo dal Crossing Condotti."
+    }
+}

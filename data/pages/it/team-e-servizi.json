@@ -1,0 +1,194 @@
+{
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-0",
+                        "content": "In & Out del nostro non-hotel"
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "servizi.jpg",
+                        "description": "In & Out del Crossing Condotti",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "mobile-bottom-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 pt-lg-4"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": "Non Siamo un Hotel."
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Crossing Condotti è una boutique accommodation nel cuore di Roma, un modo di intendere l’ospitalità che conosciamo bene e che amiamo. Non troverete una palestra, un ristorante, il servizio in camera o un business centre (ma se avete bisogno di stampare o scannerizzare un documento, il nostro lifestyle team sarà lieto di aiutarvi!).</p><p>Quello che vi offriamo è un soggiorno in ambienti ricchi di personalità, ispirati all'arte contemporanea, al design classico e moderno, all'antiquariato e ai ricordi di famiglia. Il tutto arricchito da carte da parati ricercate e da palette cromatiche sofisticate.</p><p>Il nostro team non si limita a risolvere piccoli imprevisti: Gérald e Francesco sono grandi appassionati di Roma e saranno felici di condividere con voi consigli, indirizzi e suggerimenti per vivere al meglio il vostro soggiorno nella Città Eterna.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "service-intro-section",
+                "py-1",
+                "py-lg-3"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h2",
+                        "class": "text-white text-center mb-0",
+                        "content": "Ecco Come Funziona"
+                    },
+                    "body": {
+                        "class": "text-white text-center",
+                        "html": ""
+                    },
+                    "image": {
+                        "filename": "facilities.jpg",
+                        "description": "In & Out del Crossing Condotti",
+                        "class": "patina-1"
+                    },
+                    "class": [
+                        "no-arrow"
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white   py-1 py-sm-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h3 text-sans text-center text-gray-5 mb-2 mb-md-3",
+                        "content": ""
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Non abbiamo un ingresso direttamente affacciato sulla strada principale. Ci troverete proprio dietro l'angolo di Via dei Condotti, oltrepassando un suggestivo portone romano. Una scala (ci dispiace, non abbiamo l'ascensore!) conduce al primo e al secondo piano di un palazzo storico, a pochi passi da Piazza di Spagna.</p><p>Una volta arrivati, troverete una targa argentata con il logo del Crossing Condotti sulla parete. Suonate il campanello: il nostro team Concierge vi aprirà e sarà subito pronto ad accogliervi!</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "service-table-section bg-white  py-1 py-sm-3 pb-3"
+            ],
+            "items": [
+                {
+                    "layout": "table",
+                    "items": [
+                        {
+                            "title": "Siamo qui per darvi il benvenuto",
+                            "body": "<p>Check-in: dalle 14:00</p><p>Check-out: entro le 11:00</p><p>Su richiesta, early check-in e late check-out sono disponibili, quando è possibile (chi non ama dormire un po' di più?).</p>"
+                        },
+                        {
+                            "title": "Bagagli e deposito",
+                            "body": "<p>Al vostro arrivo o prima della partenza, potete lasciare i bagagli nel nostro deposito. Ci prenderemo cura dei vostri effetti personali, così potrete godervi qualche ora alla scoperta di Roma, senza dovervi trascinare le valigie!</p>"
+                        },
+                        {
+                            "title": "Reception & Concierge",
+                            "body": "<p>Che abbiate bisogno di aiuto per prenotare un ristorante, cerchiate qualche consiglio su cosa vedere o vogliate semplicemente informazioni sulla città, Gérald e Francesco saranno felici di aiutarvi.</p><p>Il nostro team rimane a disposizione, in lounge, tutti i giorni, dalle 8:30 alle 18:30 ed è raggiungibile telefonicamente anche al di fuori di questi orari.</p><p>Se prevedete di arrivare oltre l'orario, sarà sufficiente avvisarci con qualche giorno di anticipo. Il nostro team si organizzerà per accogliervi al meglio.</p>"
+                        },
+                        {
+                            "title": "Bevande & Snack",
+                            "body": "<p>Al Crossing Condotti siete voi a scegliere come vivere il vostro soggiorno. Non abbiamo un ristorante o una caffetteria, ma abbiamo pensato a una kitchenette sempre a vostra disposizione, 24 ore su 24, con bibite fresche, bevande calde, caffè e snack dolci. Tutto è gratuito e viene rifornito quotidianamente: potete servirvi liberamente in qualsiasi momento!</p><p>In tutte le camere troverete poi un vassoio cortesia con bollitore, una selezione di tè, tisane e biscotti, anch’essi disponibili gratuitamente e riforniti ogni giorno.</p><p>La Matrimoniale Deluxe, la Junior Suite e la Master Room dispongono inoltre di una kitchenette privata, per offrirvi un comfort ulteriore. Il Crossing Corso Apartment, a 400 metri dalla struttura principale, ha invece una cucina completamente attrezzata.</p>"
+                        },
+                        {
+                            "title": "Pulizia & Lavanderia",
+                            "body": "<p>Fatima e Gina si occupano della pulizia e della cura delle camere del Crossing Condotti. Gli asciugamani vengono cambiati ogni giorno, mentre la biancheria da letto ogni due giorni.</p><p>In ogni camera troverete un ferro e un asse da stiro a vostra disposizione. Il nostro staff sarà inoltre felice di organizzare per voi il servizio di lavanderia, affidato a una tintoria professionale con cui collaboriamo.</p>"
+                        },
+                        {
+                            "title": "Supporti Tecnologici",
+                            "body": "<p>Wi-Fi gratuito ovunque. Ogni camera dispone di una TV LCD con canali Sky Sport e Cinema, così non perderete nemmeno un appuntamento con i vostri programmi preferiti!</p><p>Nella Matrimoniale Deluxe, nella Junior Suite e nella Master Room troverete anche una docking station Bluetooth con funzione di ricarica per iPad e iPhone.</p>"
+                        },
+                        {
+                            "title": "Regole della Casa",
+                            "body": "<p>Culle e letti aggiuntivi per adulti e bambini sono disponibili gratuitamente su richiesta.</p><p>Animali domestici di piccola taglia sono i benvenuti, previa richiesta al nostro team.</p><p>Non è consentito fumare all'interno della struttura.</p>"
+                        },
+                        {
+                            "title": "Family Friendly",
+                            "body": "<p>Viaggiare in famiglia è bellissimo, ma sappiamo che avere un po' di spazio in più può fare la differenza!</p><p>Al Crossing Condotti abbiamo alcune camere particolarmente adatte a chi viaggia con bambini: vi consigliamo la Matrimoniale Deluxe, la Junior Suite, la Master Room e la Penthouse Suite.</p><p>Se preferite avere ambienti separati, potete prenotare le due camere Superior Frattina e Carrozze, comunicanti tra loro. In alternativa, il Crossing Corso Apartment è un appartamento completamente attrezzato e situato a pochi passi dalla struttura principale: la soluzione ideale per chi desidera più spazio, privacy e indipendenza durante il soggiorno a Roma.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto queen size (180 cm) o due letti singoli",
+                "Materassi e cuscini anallergici Simmons",
+                "Ferro e asse da stiro",
+                "TV LCD da 36\"-43\" con canali Sky Sport e Cinema",
+                "Telefono con linea esterna diretta",
+                "Wi-Fi gratuito"
+            ],
+            "items2": [
+                "Aria condizionata e riscaldamento con regolazione autonoma",
+                "Bagno con vasca e doccia*",
+                "Set di cortesia L'Occitane",
+                "Pantofole e accappatoi",
+                "Asciugacapelli",
+                "Cassaforte per computer portatili"
+            ],
+            "body": {
+                "class": "text-gray-5 text-center",
+                "html": "<p>Vassoio cortesia in camera con bollitore, selezione di tè, tisane e biscotti, riforniti quotidianamente.</p><p>Accesso gratuito alla kitchenette comune, con snack dolci, macchina Nespresso per caffè e cappuccino e frigorifero sempre dotato di bibite fresche.</p><p>La Matrimoniale Deluxe, la Junior Suite e la Master Room dispongono inoltre di una kitchenette privata mentre l’appartamento Crossing Corso offre una cucina completamente attrezzata.</p><p>*La Matrimoniale Deluxe dispone di una doccia walk-in con cromoterapia firmata Antonio Lupi. La Junior Suite e la Master Room sono invece dotate di doccia e bagno turco con illuminazione LED per la cromoterapia.</p>"
+            }
+        }
+    ],
+    "title": "Servizi e Comfort a Roma | Crossing Condotti",
+    "meta": {
+        "description": "Scoprite tutti i servizi del Crossing Condotti: concierge, deposito bagagli, kitchenette, pulizia quotidiana e comfort in camera, nel centro storico di Roma.",
+        "og:title": "Servizi e Comfort a Roma | Crossing Condotti",
+        "og:description": "Scoprite tutti i servizi del Crossing Condotti: concierge, deposito bagagli, kitchenette, pulizia quotidiana e comfort in camera, nel centro storico di Roma."
+    }
+}

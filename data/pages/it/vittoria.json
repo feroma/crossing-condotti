@@ -1,0 +1,261 @@
+{
+    "options": {
+        "hideCollection": true
+    },
+    "sections": [
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "intro-section mb-lg-gutter"
+            ],
+            "items": [
+                {
+                    "layout": "hero",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6 col-lg-4",
+                    "title": {
+                        "tag": "h1",
+                        "class": "text-white text-center mb-2",
+                        "content": "Vittoria"
+                    },
+                    "body": {
+                        "class": "h5 text-center text-white text-uppercase",
+                        "html": "<p>Master Room</p><p class=\"text-undercase\">Casa Crossing</p>"
+                    },
+                    "image": {
+                        "filename": "vittoria_01.jpg",
+                        "description": "Vittoria | Master Room",
+                        "class": "patina-1"
+                    },
+                    "book_row": true
+                }
+            ]
+        },
+        {
+            "layout": "container",
+            "tag": "section",
+            "class": [
+                "description-section bg-white  py-3 py-sm-5"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12 col-sm-6",
+                    "title": {
+                        "tag": "h2",
+                        "class": "h2 text-center text-gray-5 mb-3 mb-md-4",
+                        "content": "Il vostro angolo privato"
+                    },
+                    "body": {
+                        "class": "text-center text-gray-5",
+                        "html": "<p>Più di una camera, una piccola dimora nel cuore del quartiere più elegante della città. Uno spazio ideale anche per soggiorni più lunghi, dove vivere Roma con la libertà e il comfort di una residenza privata. L'ampia zona living invita a prendersi il proprio tempo: leggere in poltrona, rilassarsi sul divano o semplicemente godersi l’atmosfera di casa lontano da casa. La kitchenette privata, con il suo bancone snack, è sempre a disposizione per preparare un tè o un caffè e concedersi, in ogni momento della giornata, una pausa accompagnata da una selezione di dolci artigianali.</p>"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "grid4",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "vittoria_02.jpg",
+                    "description": "Vittoria | Master Room"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Sfogliate un libro, pianificate la giornata o rivivete le emozioni del tempo trascorso a Roma. Poi, semplicemente, rilassatevi.</span>",
+                    "class": "sentence-wrapper bordered-top bordered-bottom"
+                }
+            ]
+        },
+        {
+            "layout": "features",
+            "tag": "section",
+            "class": [
+                "features-section bg-white "
+            ],
+            "items": [
+                {
+                    "title": "Ospiti",
+                    "html": "<p>4 Adulti</p>"
+                },
+                {
+                    "title": "Dimensioni",
+                    "html": "<p>40mq</p>"
+                },
+                {
+                    "title": "Always Free",
+                    "html": "<p>Bevande, Snacks, Wi-Fi</p>"
+                },
+                {
+                    "title": "Plus",
+                    "html": "<p>Area living con Bar-Kitchenette, Hammam con luci LED per la cromoterapia</p>"
+                }
+            ]
+        },
+        {
+            "layout": "grid0",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white py-sm-gutter _d-none _d-sm-block"
+            ],
+            "items": [
+                {
+                    "filename": "vittoria_03.jpg",
+                    "description": "Vittoria | Master Room"
+                }
+            ]
+        },
+        {
+            "layout": "grid3",
+            "tag": "section",
+            "class": [
+                "photo-section bg-white _d-none _d-sm-block py-sm-gutter"
+            ],
+            "items": [
+                {
+                    "filename": "vittoria_04.jpg",
+                    "description": "Vittoria | Master Room"
+                },
+                {
+                    "html": "<span class=\"h4 d-block text-serif text-gray-5 _mb-3 _mb-md-4\">Il piacere di una pausa!</span>",
+                    "class": "sentence-wrapper bordered-bottom"
+                },
+                {
+                    "filename": "vittoria_05.jpg",
+                    "description": "Vittoria | Master Room"
+                }
+            ]
+        },
+        {
+            "layout": "default",
+            "tag": "section",
+            "class": [
+                "planimetry-section bg-white py-3"
+            ],
+            "items": [
+                {
+                    "layout": "default",
+                    "tag": "div",
+                    "column": "col-12",
+                    "cta": {
+                        "label": "Planimetria",
+                        "href": "/planimetrie/Vittoria  Master Room - Floor Plan.jpg",
+                        "class": "text-center",
+                        "target": "_blank"
+                    }
+                }
+            ]
+        },
+        {
+            "layout": "furnitures",
+            "tag": "section",
+            "class": [
+                "furniture-section bg-white  py-2 py-sm-5"
+            ],
+            "title": "In questa stanza",
+            "items_class": "d-flex p-1 p-sm-2 p-xl-3 flex-sm-column align-items-center justify-content-sm-center",
+            "img_class": "pr-2  pr-sm-0 pb-sm-1",
+            "p_class": "text-sm-center mb-0",
+            "items": [
+                {
+                    "id": 51,
+                    "description": "Paola Navone<br />Divano letto Ghost<br />Gervasoni",
+                    "filename": "ART_ELEMENTS_25.svg"
+                },
+                {
+                    "id": 53,
+                    "description": "Secretaire in piuma di mogano<br />Sicilia<br />(1700)",
+                    "filename": "ART_ELEMENTS_27.svg"
+                },
+                {
+                    "id": 49,
+                    "description": "Michele De Lucchi<br />Sospensione Acquatinta<br />Produzione Privata",
+                    "filename": "ART_ELEMENTS_10.svg"
+                },
+                {
+                    "id": 52,
+                    "description": "Bernard Schottlander<br />Lampada da parete DCW Mantis<br />(1951)",
+                    "filename": "ART_ELEMENTS_26.svg"
+                },
+                {
+                    "id": 50,
+                    "description": "Marco Riccardi<br />Lampada da terra",
+                    "filename": "ART_ELEMENTS_11.svg"
+                }
+            ]
+        },
+        {
+            "layout": "art",
+            "class": [
+                "py-3"
+            ],
+            "tag": "section",
+            "title": {
+                "tag": "h2",
+                "class": "text-gray-5 mb-2",
+                "html": "<em>Ritratti di una collezione privata</em>"
+            },
+            "image": {
+                "filename": "vittoria_06.jpg",
+                "description": "Ritratti di una collezione privata",
+                "class": ""
+            }
+        },
+        {
+            "layout": "amenities",
+            "class": [
+                "amenities-section bg-white  py-2 py-sm-5"
+            ],
+            "tag": "section",
+            "title": "Dotazioni e servizi",
+            "items1": [
+                "Letto matrimoniale (180cm)",
+                "Materasso e cuscini anallergici Simmons",
+                "Asse e ferro da stiro",
+                "TV LCD 40” con SKY canali sport e cinema",
+                "Telefono con linea esterna diretta",
+                "Cassaforte per computer portatile",
+                "Accesso gratuito a internet Wi-Fi",
+                "Docking station Sonoro per iPod/iPhone con sistema audio Bluetooth e ricarica universale",
+                "Riscaldamento e aria condizionata con regolazione autonoma",
+                "Bar kitchenette con bevande analcoliche gratuite"
+            ],
+            "items2": [
+                "Bancone snack",
+                "Macchina da caffè Nespresso con funzione cappuccino",
+                "Bollitore con selezione di tè e biscottini",
+                "Area living con divano letto Gervasoni",
+                "Extra TV LCD 40” con SKY canali sport e cinema",
+                "Doccia e bagno turco con illuminazione LED per la cromoterapia",
+                "Linea cortesia L’Occitane",
+                "Ciabatte e Accappatoi",
+                "Asciugacapelli",
+                "Scaldasalviette"
+            ]
+        },
+        {
+            "layout": "room-list",
+            "class": [
+                "room-list-section bg-white py-2"
+            ],
+            "tag": "section",
+            "title": "Vorresti qualcos’altro?",
+            "body": "Esplora altre camere"
+        }
+    ],
+    "title": "Vittoria Master Room a Roma | Crossing Condotti",
+    "meta": {
+        "image": "crossing_vittoria_condotti.jpg",
+        "image_width": 1200,
+        "image_height": 627,
+        "description": "Scoprite la camera Master Room “Vittoria” del Crossing Condotti, nel cuore di Roma. Ampia zona living, kitchenette e hammam.",
+        "og:title": "Vittoria Master Room a Roma | Crossing Condotti",
+        "og:image": "crossing_vittoria_condotti.jpg",
+        "og:description": "Scoprite la camera Master Room “Vittoria” del Crossing Condotti, nel cuore di Roma. Ampia zona living, kitchenette e hammam."
+    }
+}
